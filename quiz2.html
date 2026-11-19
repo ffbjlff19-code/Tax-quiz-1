@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اختبار الضرائب 2.2 و5</title>
+<meta name="description" content="اختبار تفاعلي من 3 مستويات (15 سؤالاً لكل مستوى) على الوحدة 2.2 والوحدة 5 من شهادة أخصائي ضرائب في دولة قطر، مع شرح الإجابات ودليل مراجعة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اختبار الضرائب 2.2 و5 · شهادة أخصائي ضرائب في دولة قطر">
+<meta property="og:description" content="3 مستويات × 15 سؤالاً، أسئلة تتغير في كل محاولة، مع الشرح ودليل المراجعة والقوانين.">
+<meta name="theme-color" content="#8A1538">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238A1538'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Tahoma,Arial'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: an exam booklet; one reading column (≈860px), a home screen with the study guide and three level cards, one question per screen with a numbered answer sheet, then a marked review */
+:root{
+  --bg:#F5F3F1; --surface:#FFFFFF; --sunken:#EEEAE6; --ink:#211A1D; --muted:#625860; --line:#E0D8D3;
+  --accent:#8A1538; --accent-ink:#FFFFFF; --accent-soft:#F4E6EB; --gold:#A8854A; --gold-soft:#F6EEDF;
+  --ok:#1E6E4C; --ok-soft:#E3F1EA; --bad:#AE2A22; --bad-soft:#FBE8E5;
+  --f-display:"Noto Kufi Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --f-body:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141113; --surface:#1D181B; --sunken:#272125; --ink:#F2ECEF; --muted:#B8ADB3; --line:#3A3136;
+    --accent:#E07D98; --accent-ink:#1C0A11; --accent-soft:#3A1C27; --gold:#D9B97E; --gold-soft:#33291A;
+    --ok:#66CB9F; --ok-soft:#163327; --bad:#FF8E84; --bad-soft:#3E1A17;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141113; --surface:#1D181B; --sunken:#272125; --ink:#F2ECEF; --muted:#B8ADB3; --line:#3A3136;
+  --accent:#E07D98; --accent-ink:#1C0A11; --accent-soft:#3A1C27; --gold:#D9B97E; --gold-soft:#33291A;
+  --ok:#66CB9F; --ok-soft:#163327; --bad:#FF8E84; --bad-soft:#3E1A17;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.8}
+.page{direction:rtl;text-align:right;max-width:860px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.35;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.screen{display:grid;gap:22px}
+
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 18px;cursor:pointer;font-weight:600;font-size:.95rem}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.link{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.85rem;padding:0}
+
+/* home */
+.hero{display:grid;gap:4px}
+.eyebrow{font-size:.8rem;font-weight:600;color:var(--gold)}
+.hero h1{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:700}
+.guide-cta{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:right;background:var(--gold-soft);border:0;border-radius:14px;padding:14px 18px;cursor:pointer;font-family:var(--f-display);font-size:1.1rem;font-weight:600;color:var(--ink)}
+.guide-cta:hover{filter:brightness(.98)}
+.guide-cta .arr{color:var(--gold);font-size:1.3rem;line-height:1}
+.levels{display:grid;gap:10px}
+.lv{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.lv .n{font-family:var(--f-display);font-weight:700;font-size:2rem;line-height:1;color:var(--accent);width:1.1em;text-align:center}
+.lv h2{font-size:1.15rem}
+.lv h2 small{font-family:var(--f-body);font-size:.75rem;font-weight:600;color:var(--gold);background:var(--gold-soft);border-radius:6px;padding:1px 8px;margin-inline-start:10px;vertical-align:middle;white-space:nowrap}
+.lv .act{display:flex;align-items:center;gap:10px}
+.lv .info{display:grid;gap:2px}
+.lv .info p{font-size:.9rem;color:var(--muted);line-height:1.7}
+.lv .st{font-size:.82rem;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.st.lock{background:var(--sunken);color:var(--muted)}
+.st.done{background:var(--ok-soft);color:var(--ok)}
+.lv.locked{opacity:.65}
+.lv.locked .n{color:var(--muted)}
+@media (max-width:420px){.lv{grid-template-columns:auto 1fr}.lv .act{grid-column:1/-1;justify-content:space-between}}
+.tt{font-size:.74rem;font-weight:700;border-radius:6px;padding:0 8px;white-space:nowrap}
+.tt.calc{background:var(--gold-soft);color:var(--gold)}
+.tt.concept{background:var(--accent-soft);color:var(--accent)}
+.tt.class{background:var(--ok-soft);color:var(--ok)}
+.tt.src{background:var(--sunken);color:var(--muted)}
+
+/* guide */
+.ghead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ghead h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface);flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:9px 14px;cursor:pointer;font-size:.9rem}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.gtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.gtools input{flex:1 1 220px;min-width:0;font:inherit;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.focus{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:f}
+.focus li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.focus li::before{counter-increment:f;content:counter(f);grid-row:span 3;font-family:var(--f-display);font-weight:700;font-size:1.7rem;color:var(--accent);line-height:1.1;min-width:1.2em;text-align:center}
+.focus h3{font-size:1.05rem}
+.focus .rule{font-size:.94rem}
+.eg{background:var(--sunken);border-radius:10px;padding:8px 12px;font-size:.9rem;line-height:1.75}
+.eg::before{content:"مثال مبسط: ";font-weight:700;color:var(--gold)}
+.focus .eg{grid-column:2}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.nums div{background:var(--accent-soft);border-radius:10px;padding:8px 10px;display:grid;gap:2px;align-content:start}
+.nums b{font-family:var(--f-display);font-size:1.15rem;color:var(--accent);line-height:1.3}
+.nums span{font-size:.8rem;line-height:1.5;color:var(--ink)}
+#guide>.seg{justify-self:start}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.term .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.term h3{font-size:1.05rem;color:var(--accent)}
+.term p{font-size:.93rem}
+.gempty{color:var(--muted)}
+.laws{display:grid;gap:14px}
+.law{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:12px}
+.lawh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lawh h3{font-size:1.1rem;color:var(--accent);flex:1 1 220px;min-width:0}
+.lawd{font-size:.93rem;color:var(--muted);line-height:1.75}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px}
+.chip{text-align:right;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 12px;cursor:pointer;display:grid;gap:2px;align-content:start}
+.chip:hover{border-color:var(--accent)}
+@media (max-width:520px){.chips{grid-template-columns:1fr 1fr}.law{padding:14px}}
+.chip b{font-family:var(--f-display);font-size:.9rem;color:var(--accent);font-weight:600}
+.chip span{font-size:.8rem;color:var(--muted);line-height:1.5}
+.chip[aria-expanded="true"]{background:var(--accent);border-color:var(--accent)}
+.chip[aria-expanded="true"] b,.chip[aria-expanded="true"] span{color:var(--accent-ink)}
+.artpanel{background:var(--bg);border-inline-start:4px solid var(--accent);border-radius:10px;padding:12px 14px;display:grid;gap:8px}
+.artpanel h4{margin:0;font-family:var(--f-display);font-size:1rem;font-weight:600;color:var(--ink)}
+.artpanel p{font-size:.94rem;line-height:1.8}
+.art{font-family:var(--f-display);font-weight:700;font-size:.88rem;color:var(--accent-ink);background:var(--accent);border-radius:8px;padding:1px 10px;white-space:nowrap}
+
+/* quiz */
+.qhead{display:grid;gap:10px}
+.qhead .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.qhead h2{font-size:1.25rem}
+.qhead h2 small{font-family:var(--f-body);font-size:.75rem;font-weight:600;color:var(--gold);background:var(--gold-soft);border-radius:6px;padding:1px 8px;margin-inline-start:10px;vertical-align:middle;white-space:nowrap}
+.bar{height:8px;background:var(--sunken);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.sheet{display:flex;flex-wrap:wrap;gap:6px}
+.sheet button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:600;font-size:.88rem;font-variant-numeric:tabular-nums}
+.sheet button.ans{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.sheet button.cur{outline:2px solid var(--accent);outline-offset:1px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:16px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.card .meta .qn{font-family:var(--f-display);font-weight:600;color:var(--muted);font-size:.92rem;margin-inline-end:4px}
+.card .stem{font-size:1.08rem;font-weight:500;line-height:1.85}
+.data{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:4px}
+.data td{border-bottom:1px dashed var(--line);padding:4px 2px;vertical-align:top}
+.data td:last-child{text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr;padding-inline-start:10px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;text-align:right;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 14px;cursor:pointer;line-height:1.7}
+.opt:hover{border-color:var(--accent)}
+.opt .l{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);font-family:var(--f-display);font-weight:600;background:var(--surface)}
+.opt[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt[aria-checked="true"] .l{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.nav .hint{font-size:.85rem;color:var(--muted)}
+
+/* results */
+.score{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.ring{grid-row:span 3;width:120px;height:120px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--sunken) 0)}
+.ring div{width:94px;height:94px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center;line-height:1.15}
+.ring b{font-family:var(--f-display);font-size:1.7rem}
+.ring small{font-size:.78rem;color:var(--muted)}
+.score h2{font-size:1.35rem}
+.verdict{font-size:.86rem;font-weight:700;border-radius:999px;padding:2px 12px;width:max-content;max-width:100%}
+.verdict.pass{background:var(--ok-soft);color:var(--ok)}
+.verdict.fail{background:var(--bad-soft);color:var(--bad)}
+.bytype{display:flex;flex-wrap:wrap;gap:8px}
+.bytype span{font-size:.84rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:2px 10px}
+@media (max-width:520px){.score{grid-template-columns:1fr;justify-items:start}.ring{grid-row:auto}}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.filter{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.filter h3{font-size:1.15rem}
+.rv{display:grid;gap:12px}
+.ri{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:10px;border-inline-start:5px solid var(--ok)}
+.ri.wrong{border-inline-start-color:var(--bad)}
+.ri .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ri .qn{font-family:var(--f-display);font-weight:600;font-size:.92rem}
+.ri .mark{font-size:.78rem;font-weight:700;border-radius:999px;padding:0 10px}
+.ri .mark.y{background:var(--ok-soft);color:var(--ok)}
+.ri .mark.n{background:var(--bad-soft);color:var(--bad)}
+.ri .stem{font-weight:500}
+.ans{display:grid;gap:6px}
+.ans div{display:grid;grid-template-columns:auto 1fr;gap:8px;border-radius:10px;padding:6px 10px;font-size:.93rem}
+.ans .yours.bad{background:var(--bad-soft)}
+.ans .right{background:var(--ok-soft)}
+.ans b{font-size:.8rem;white-space:nowrap;padding-top:2px}
+.ans .yours.bad b{color:var(--bad)}
+.ans .right b{color:var(--ok)}
+.ex{font-size:.93rem;line-height:1.85;background:var(--bg);border-radius:10px;padding:10px 12px}
+.ex b.h{color:var(--accent)}
+.ref{font-size:.8rem;color:var(--muted)}
+.ref::before{content:"المرجع: ";font-weight:700;color:var(--gold)}
+.final{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;gap:10px}
+.final table{width:100%;border-collapse:collapse;font-size:.93rem}
+.final td,.final th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+.final th{font-size:.8rem;color:var(--muted);font-weight:600}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="page" dir="rtl" lang="ar">
+
+<!-- HOME -->
+<section class="screen" id="home">
+  <header class="hero">
+    <div class="eyebrow">الوحدة 2.2 · الوحدة 5</div>
+    <h1>اختبار الضرائب</h1>
+  </header>
+  <button class="guide-cta" type="button" id="open-guide"><span>دليل المراجعة</span><span class="arr" aria-hidden="true">←</span></button>
+  <div class="levels" id="levels"></div>
+  <div><button class="link" type="button" id="reset">مسح التقدّم</button></div>
+</section>
+
+<!-- GUIDE -->
+<section class="screen" id="guide" hidden>
+  <div class="ghead">
+    <h1>دليل المراجعة</h1>
+    <button class="btn" type="button" id="g-back">الرجوع</button>
+  </div>
+  <div class="seg" role="group" aria-label="أقسام الدليل">
+    <button type="button" id="tab-focus" aria-pressed="true">أهم العناصر</button>
+    <button type="button" id="tab-terms" aria-pressed="false">المصطلحات</button>
+    <button type="button" id="tab-laws" aria-pressed="false">القوانين والمواد</button>
+  </div>
+  <div id="pane-focus"><ol class="focus" id="focus"></ol></div>
+  <div id="pane-laws" hidden>
+    <div class="laws" id="laws"></div>
+  </div>
+  <div id="pane-terms" hidden>
+    <div class="gtools">
+      <input id="g-q" type="search" placeholder="ابحث عن مصطلح" aria-label="ابحث عن مصطلح" autocomplete="off">
+      <div class="seg" role="group" aria-label="تصفية حسب الوحدة">
+        <button type="button" data-u="all" aria-pressed="true">الكل</button>
+        <button type="button" data-u="M22" aria-pressed="false">الوحدة 2.2</button>
+        <button type="button" data-u="M5" aria-pressed="false">الوحدة 5</button>
+      </div>
+    </div>
+    <div class="terms" id="terms" style="margin-top:14px"></div>
+    <p class="gempty" id="g-empty" hidden>لا توجد نتائج.</p>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="screen" id="quiz" hidden>
+  <div class="qhead">
+    <div class="row">
+      <h2 id="q-title"></h2>
+      <button class="btn" type="button" id="q-home">الرجوع</button>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="q-bar"></i></div>
+    <div class="sheet" id="q-sheet" role="navigation" aria-label="ورقة الإجابة"></div>
+  </div>
+  <article class="card" aria-live="polite">
+    <div class="meta" id="q-meta"></div>
+    <div class="stem" id="q-stem"></div>
+    <div class="opts" id="q-opts" role="radiogroup"></div>
+  </article>
+  <div class="nav">
+    <div style="display:flex;gap:10px">
+      <button class="btn" type="button" id="q-prev">السابق</button>
+      <button class="btn" type="button" id="q-next">التالي</button>
+    </div>
+    <span class="hint" id="q-hint"></span>
+    <button class="btn primary" type="button" id="q-finish">إنهاء وعرض الإجابات</button>
+  </div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="result" hidden>
+  <div class="score" id="r-score"></div>
+  <div class="final" id="r-final" hidden></div>
+  <div class="actions" id="r-actions"></div>
+  <div class="filter">
+    <h3>الإجابات والشرح</h3>
+    <label style="font-size:.9rem;display:flex;gap:6px;align-items:center"><input type="checkbox" id="r-wrong"> الأخطاء فقط</label>
+  </div>
+  <div class="rv" id="r-list"></div>
+</section>
+
+</div>
+
+<script>
+(function(){
+try{document.documentElement.lang='ar';document.documentElement.dir='rtl';}catch(e){}
+
+/* ================= helpers ================= */
+var TYPE={calc:'حسابي',concept:'تعريف ومفهوم',class:'تصنيف'};
+var SRC={M22:'الوحدة 2.2',M5:'الوحدة 5'};
+function R(a,b){return a+Math.floor(Math.random()*(b-a+1));}
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function F(n){return Math.round(n).toLocaleString('en-US');}
+function M(n){return Math.round(n)===0?'لا شيء (صفر)':F(n)+' ريال';}
+function shuffle(n){var a=[];for(var i=0;i<n;i++)a.push(i);for(var j=n-1;j>0;j--){var k=Math.floor(Math.random()*(j+1));var t=a[j];a[j]=a[k];a[k]=t;}return a;}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function S(id,t,s,q,o,ex,ref){return {id:id,t:t,s:s,q:q,o:o,ex:ex,ref:ref};}
+function T(id,t,s,ref,gen){return {id:id,t:t,s:s,ref:ref,gen:gen};}
+
+/* ================= date helpers ================= */
+var MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function UD(y,m,d){return new Date(Date.UTC(y,m,d));}
+function DT(d){return d.getUTCDate()+' '+MON[d.getUTCMonth()]+' '+d.getUTCFullYear();}
+function ADD(d,n){return new Date(d.getTime()+n*86400000);}
+function EOM(y,m){return new Date(Date.UTC(y,m+1,0));}
+function P(n){return (Math.round(n*100)/100)+'%';}
+
+/* ================= LEVEL 1 bank ================= */
+var B1=[
+S('1c1','concept','M22','ما المهلة المحددة لتسجيل المكلف لدى الهيئة العامة للضرائب؟',
+ ['خلال 60 يوماً من أسبق التواريخ: موافقة بدء النشاط، أو القيد في السجل التجاري، أو أول يوم لتحقق الدخل','خلال 30 يوماً من تقديم أول إقرار ضريبي','خلال 4 أشهر من نهاية السنة الضريبية الأولى','عند أول طلب تقدّمه الهيئة للمكلف فقط'],
+ 'التسجيل خلال <b>60 يوماً</b> تُحسب من <b>أسبق</b> ثلاثة تواريخ: موافقة بدء النشاط، أو القيد في السجل التجاري، أو أول يوم لتحقق الدخل. ولا يُنتظر أول إقرار أو طلب من الهيئة، وللهيئة أن تسجّل المكلف من تلقاء نفسها.',
+ 'الوحدة 2.2 · الامتثال لضريبة الدخل (المادة 25 من اللائحة التنفيذية)'),
+S('1c2','concept','M22','ما المهلة القانونية لتقديم الإقرار الضريبي السنوي؟',
+ ['خلال 4 أشهر من انتهاء السنة الضريبية','خلال 60 يوماً من انتهاء السنة الضريبية','خلال 6 أشهر من انتهاء السنة الضريبية','خلال 30 يوماً من انتهاء السنة الضريبية'],
+ 'يُقدَّم الإقرار خلال <b>4 أشهر</b> من انتهاء السنة الضريبية (المادة 29 من اللائحة). أما <b>6 أشهر</b> فمهلة الورثة من تاريخ الوفاة، و<b>30 يوماً</b> مهلة إقرار الأرباح الرأسمالية.',
+ 'الوحدة 2.2 · الامتثال لضريبة الدخل (المادة 11 من القانون والمادة 29 من اللائحة)'),
+S('1c3','concept','M22','ما مدة الاحتفاظ بالدفاتر والسجلات والمستندات المؤيدة للإقرار؟',
+ ['10 سنوات من نهاية السنة الضريبية التي تخصها','5 سنوات من تاريخ تقديم الإقرار','3 سنوات من نهاية السنة الضريبية','حتى صدور قرار الربط فقط'],
+ 'يحتفظ المكلف بالدفاتر والسجلات والمستندات <b>10 سنوات</b> من نهاية السنة الضريبية التي تخصها، ويجوز حفظها إلكترونياً وفق ضوابط الهيئة. و<b>5 سنوات</b> هي حد تعديل الإقرار بما يخفّض الضريبة، لا مدة الحفظ.',
+ 'الوحدة 2.2 · الامتثال لضريبة الدخل'),
+S('1c4','concept','M22','خلال أي مدة يحق للمكلف الاعتراض على قرار الربط الضريبي؟',
+ ['30 يوماً من تاريخ إخطاره بقرار الربط','60 يوماً من تاريخ إخطاره بقرار الربط','15 يوماً من تاريخ إخطاره بقرار الربط','90 يوماً من تاريخ إخطاره بقرار الربط'],
+ 'الاعتراض خلال <b>30 يوماً</b> من الإخطار بالربط، وإذا فاتت المهلة يصبح الربط <b>نهائياً وواجب الأداء</b>. أما 60 يوماً فهي مدة بت الهيئة في الاعتراض، ومدة الطعن أمام الدائرة الإدارية الاستئنافية.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات'),
+S('1c5','concept','M22','متى تلجأ الهيئة العامة للضرائب إلى «الربط التقديري»؟',
+ ['عند عدم تقديم الإقرار أو المستندات، أو عدم كفاية السجلات لتحديد الدخل الحقيقي','عندما يقدّم المكلف إقراره كاملاً ومؤيداً بالمستندات','عندما يطلب المكلف تمديد مهلة الإقرار','عند كل فحص ضريبي شامل مهما كانت نتيجته'],
+ 'الربط التقديري يُستخدم عند <b>غياب الإقرار أو المستندات</b> أو عدم كفاية السجلات، فتقدّر الهيئة الدخل من البيانات المتاحة وحالات المثل. أما الإقرار الكامل الواضح فيُعتمد كما هو، وإذا عُدّل بعد الفحص فهو <b>ربط معدل</b>.',
+ 'الوحدة 2.2 · الفحص والربط الضريبي'),
+S('1c6','concept','M22','ما المقصود بـ «مبدأ المنافسة الكاملة» (السعر المحايد) في أسعار التحويل؟',
+ ['أن تتم معاملات الأطراف المرتبطة بالشروط والأسعار نفسها التي يتفق عليها طرفان مستقلان في ظروف مماثلة','أن تحدد الهيئة سعراً موحداً لكل سلعة في السوق','أن تُسعَّر المعاملات بين الأطراف المرتبطة بالتكلفة دون أي ربح','أن تتساوى أرباح شركات المجموعة في جميع الدول'],
+ 'السؤال الجوهري: <b>هل كانت شركة مستقلة ستقبل السعر والشروط نفسها في ظروف مماثلة؟</b> والنتيجة غالباً <b>نطاق</b> منطقي من الأسعار أو الهوامش، لا سعر واحد. ولا يعني المبدأ تسعيراً بالتكلفة أو تساوي الأرباح.',
+ 'الوحدة 2.2 · أسعار التحويل'),
+S('1c7','concept','M5','أي التعريفات التالية ينطبق على «التخطيط الضريبي»؟',
+ ['تنظيم الأنشطة والمعاملات بصورة مشروعة لتحقيق الكفاءة الضريبية والاستفادة من المزايا التي يتيحها القانون','استخدام ترتيبات قانونية للحصول على ميزة ضريبية لم يقصدها المشرّع','إخفاء بيانات أو تقديم معلومات غير صحيحة بقصد عدم سداد الضريبة','أي معاملة تؤدي إلى تخفيض الضريبة المستحقة بأي وسيلة'],
+ 'التخطيط <b>مشروع</b>: تنظيم مسبق للأنشطة ضمن ما يسمح به القانون. أما الحصول على ميزة لم يقصدها المشرّع فهو <b>تجنب</b>، والإخفاء والبيانات غير الصحيحة <b>تهرب</b>. والهدف قد يكون واحداً، لكن <b>الوسيلة</b> هي الفاصل.',
+ 'الوحدة 5 · الفصل 1: التخطيط والتجنب والتهرب الضريبي'),
+S('1c8','concept','M5','ما الذي يميّز «التهرب الضريبي» عن «التجنب الضريبي»؟',
+ ['التهرب مخالفة صريحة للقانون بإخفاء الحقائق أو تقديم معلومات غير صحيحة، والتجنب يلتزم بالشكل القانوني ويخالف غاية المشرّع','التهرب مشروع والتجنب غير مشروع','لا فرق بينهما، فكلاهما جريمة يعاقب عليها بالحبس','التهرب يخص الشركات الكبيرة والتجنب يخص الأفراد'],
+ 'التهرب لا يقوم على تفسير النصوص، بل على <b>إخفاء الحقائق أو بيانات غير صحيحة</b>، فهو مخالفة صريحة قد تكون جريمة (المادة 26). أما التجنب فيقع في <b>منطقة رمادية</b>: يلتزم بالشكل ويحقق ميزة لم يقصدها المشرّع، ويُواجه برفض الميزة أو إعادة التوصيف.',
+ 'الوحدة 5 · الفصل 1: التخطيط والتجنب والتهرب الضريبي'),
+S('1c9','concept','M5','ما أركان الجريمة الضريبية التي يلزم توافرها لقيام المسؤولية الجنائية؟',
+ ['الركن الشرعي، والركن المادي، والركن المعنوي','الإقرار، والسداد، والفحص','الخطأ، والضرر، وعلاقة السببية','التسجيل، والإخطار، والاحتفاظ بالمستندات'],
+ 'لا تقوم الجريمة إلا بـ <b>ثلاثة أركان</b>: <b>الشرعي</b> (نص يجرّم الفعل: لا جريمة ولا عقوبة إلا بنص)، و<b>المادي</b> (الفعل أو الامتناع)، و<b>المعنوي</b> (العلم والإرادة). فلا تكفي المخالفة أو الخطأ وحدهما.',
+ 'الوحدة 5 · الفصل 2: الجرائم الضريبية وأركان المسؤولية الجنائية'),
+S('1c10','concept','M5','ما المقصود بـ «الشك المهني» في الممارسة الضريبية؟',
+ ['تقييم موضوعي نقدي للمعلومات دون افتراض مسبق بصحتها أو خطئها، وعدم قبولها دون أدلة كافية','افتراض أن كل معاملة غير اعتيادية مخالفة للقانون','قبول تفسيرات الإدارة ما دامت مكتوبة وموقعة','رفض أي معاملة مع طرف مرتبط تلقائياً'],
+ 'الشك المهني <b>ليس تشكيكاً دائماً ولا قبولاً تلقائياً</b>: هو طرح الأسئلة المناسبة وتقييم قوة الأدلة. ولا يستهدف الأشخاص أو النوايا، بل معقولية الموقف الضريبي في ضوء الأدلة.',
+ 'الوحدة 5 · الفصل 6: الشك المهني وتقييم المخاطر'),
+S('1c11','concept','M5','ما المقصود بـ «الجوهر الاقتصادي» للمعاملة؟',
+ ['المضمون الاقتصادي الحقيقي للمعاملة أو النشاط، بغض النظر عن شكله أو وصفه القانوني','الاسم المكتوب للمعاملة في العقد الموقّع','القيمة المسجلة للمعاملة في الدفاتر المحاسبية','الأثر الضريبي الناتج عن المعاملة فقط'],
+ 'الجوهر الاقتصادي يسأل: <b>ما الذي حدث فعلاً؟ ومن تحمّل المخاطر؟ ومن استفاد؟ وما الغرض التجاري الحقيقي؟</b> فاسم العقد أو القيد المحاسبي لا يكفي وحده لقبول المعالجة الضريبية.',
+ 'الوحدة 5 · الفصل 3: قواعد مكافحة التجنب الضريبي'),
+S('1c12','concept','M5','ما الحد الأدنى للمعدل الفعلي للضريبة الذي تضمنه قواعد الركيزة الثانية للمجموعات متعددة الجنسيات الكبرى؟',
+ ['15%','10%','5%','25%'],
+ 'تضمن الركيزة الثانية معدلاً فعلياً <b>لا يقل عن 15%</b> في كل دولة للمجموعات التي تبلغ إيراداتها الموحدة 750 مليون يورو في سنتين على الأقل من 4 سنوات سابقة. أما 10% فهو المعدل العام لضريبة الدخل في قطر، و5% نسبة الاستقطاع.',
+ 'الوحدة 5 · الفصل 7: تدابير الهيئة (الركيزة الثانية)'),
+S('1c13','concept','M22','شركة تتمتع بإعفاء كامل من ضريبة الدخل. هل تلتزم بتقديم الإقرار الضريبي؟',
+ ['نعم، الإقرار واجب ولو كان المكلف مستفيداً من إعفاء','لا، لأنها لا تدفع أي ضريبة','لا، إلا إذا طلبته الهيئة كتابياً','نعم، لكن مرة كل 3 سنوات فقط'],
+ 'نصت <b>المادة 11</b> من القانون على أن الإقرار واجب <b>ولو كان المكلف معفى</b>، لأن الإعفاء يحتاج إلى إثبات استمرار شروطه، والإقرار هو وسيلة ذلك.',
+ 'الوحدة 2.2 · الامتثال لضريبة الدخل (المادة 11 من القانون)'),
+
+S('1k1','class','M22','أي الجزاءات المالية التالية يُحسب على أساس مبلغ الضريبة لا بمبلغ ثابت؟',
+ ['التأخر في سداد الضريبة أو توريد الاستقطاع','عدم التسجيل أو الإخطار في المدة','عدم مسك الدفاتر والحسابات أو الاحتفاظ بالمستندات','عدم الإخطار بالعقود'],
+ 'تأخير السداد أو التوريد جزاؤه <b>2% من الضريبة عن كل شهر أو جزء منه</b>، بحد مبلغ الضريبة. أما الباقي فجزاءات <b>ثابتة</b>: التسجيل أو الإخطار 20,000، والدفاتر والمستندات 30,000، والإخطار بالعقود 10,000 ريال.',
+ 'الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 من القانون)'),
+S('1k2','class','M22','قررت الهيئة مراجعة بند «مصاريف التسويق» فقط في إقرار شركة. ما نوع هذا الفحص؟',
+ ['فحص محدود','فحص شامل','فحص بالعينة','ربط تقديري'],
+ 'الفحص <b>المحدود</b> يقتصر على بند أو معاملة معينة، و<b>الشامل</b> يغطي كل عناصر الإقرار، و<b>بالعينة</b> يختبر جزءاً من عمليات كثيرة. ونطاق الفحص المحدود قد يتسع إلى شامل إذا ظهرت فروقات. أما الربط التقديري فنوع ربط لا نوع فحص.',
+ 'الوحدة 2.2 · الفحص والربط الضريبي'),
+S('1k3','class','M22','بعد الفحص استبعدت الهيئة مصاريف بلا مستندات وأضافت إيرادات غير مدرجة، ثم أصدرت قراراً بالضريبة الجديدة. ما نوع هذا الربط؟',
+ ['ربط معدل','ربط بناءً على الإقرار','ربط تقديري','ربط ذاتي'],
+ 'الربط <b>المعدل</b> يبدأ من إقرار المكلف ثم يعدّله بنتائج الفحص (استبعاد مصاريف، إضافة إيرادات، إعادة توصيف). أما الربط <b>التقديري</b> فعند غياب الإقرار أو المستندات، والربط <b>الذاتي</b> احتساب المكلف لضريبته بنفسه.',
+ 'الوحدة 2.2 · الفحص والربط الضريبي (المادة 14 من القانون)'),
+S('1k4','class','M22','أي طرق أسعار التحويل تقارن سعر المعاملة المرتبطة مباشرة بسعر معاملة مماثلة بين طرفين مستقلين؟',
+ ['طريقة السعر الحر المقارن (CUP)','طريقة التكلفة مضافاً إليها هامش (Cost Plus)','طريقة صافي هامش المعاملة (TNMM)','طريقة تقسيم الأرباح (Profit Split)'],
+ '<b>CUP</b> تقارن السعر نفسه بسعر معاملة مماثلة بين مستقلين، وتناسب السلع التي لها أسعار سوق واضحة. أما Cost Plus فتضيف هامشاً للتكلفة، وTNMM تقارن صافي الربح التشغيلي، وProfit Split توزع الربح المجمع.',
+ 'الوحدة 2.2 · أسعار التحويل'),
+S('1k5','class','M22','أي العقود التالية يجب الإخطار به للهيئة أياً كانت قيمته؟',
+ ['عقد مع غير مقيم ليس له منشأة دائمة في قطر','عقد خدمات مع شركة مقيمة قيمته 150,000 ريال','عقد توريد مع شركة مقيمة قيمته 400,000 ريال','عقد خدمات مع منشأة دائمة لغير مقيم قيمته 180,000 ريال'],
+ 'العقود مع <b>غير المقيمين بلا منشأة دائمة</b> تُبلَّغ <b>دائماً</b>. أما عقود الخدمات مع المقيمين أو المنشآت الدائمة فتُبلَّغ من <b>200,000</b> ريال، وعقود المقاولات والتوريد من <b>500,000</b> ريال، والإخطار خلال 30 يوماً.',
+ 'الوحدة 2.2 · الامتثال (المادة 13 من القانون والمادة 37 من اللائحة)'),
+S('1k6','class','M5','استبعدت شركة مبيعات نقدية بقيمة 7 ملايين ريال من سجلاتها، فقدّمت إقرارها على 18 مليوناً بدل 25 مليوناً. كيف يُصنَّف هذا السلوك؟',
+ ['تهرب ضريبي','تخطيط ضريبي مشروع','تجنب ضريبي في المنطقة الرمادية','خطأ محاسبي غير عمدي لا أثر له'],
+ 'لا خلاف هنا على تفسير نص: الشركة <b>أخفت معلومات</b> مؤثرة في الضريبة، فهذا <b>تهرب</b>. والتجنب يقوم على ترتيب قانوني ظاهر، والتخطيط على وقائع حقيقية وإفصاح كامل.',
+ 'الوحدة 5 · الفصل 1: التخطيط والتجنب والتهرب الضريبي'),
+S('1k7','class','M5','شركة صناعية قارنت مواقع لمصنعها الجديد، واختارت منطقة تمنح حوافز ضريبية أتاحها القانون، بعد دراسة تشغيلية ومالية، والمصنع يعمل فعلاً. كيف يُصنَّف القرار؟',
+ ['تخطيط ضريبي مشروع','تجنب ضريبي','تهرب ضريبي','إساءة استخدام للتشريعات'],
+ 'الحافز استُخدم <b>لنشاط اقتصادي حقيقي وضمن الهدف الذي قصده المشرّع</b>، فهذا تخطيط مشروع. ومجرد تحقيق وفر ضريبي لا يعني أن المعاملة تجنب.',
+ 'الوحدة 5 · الفصل 1: التخطيط والتجنب والتهرب الضريبي'),
+S('1k8','class','M5','أنشأت شركة تابعة في دولة منخفضة الضريبة بلا موظفين ولا نشاط ولا مخاطر، وحوّلت إليها جزءاً كبيراً من أرباح المجموعة باتفاقيات داخلية. ما التصنيف الأقرب؟',
+ ['تجنب ضريبي يستدعي المراجعة','تخطيط ضريبي مشروع','لا أثر ضريبي له لأنه خارج قطر','إعفاء ضريبي مقرر بالقانون'],
+ 'الشكل القانوني موجود (شركة واتفاقيات)، لكن <b>الجوهر غائب</b>: لا موظفين ولا وظائف ولا مخاطر. وهذا من مؤشرات <b>التجنب</b>: كيانات لا تمارس أنشطة جوهرية، ونقل أرباح لا يتناسب مع الأنشطة.',
+ 'الوحدة 5 · الفصل 1: مؤشرات التجنب الضريبي'),
+S('1k9','class','M5','أي مستندات توثيق أسعار التحويل يبيّن توزيع الإيرادات والأرباح والضرائب والموظفين والأصول على الدول؟',
+ ['التقرير لكل دولة (CbCR)','الملف المحلي (Local File)','الملف الرئيسي (Master File)','التصريح بالتسعير التحويلي'],
+ '<b>CbCR</b> خريطة أرباح المجموعة الكبرى على الدول. أما <b>Master File</b> فصورة المجموعة وسياساتها، و<b>Local File</b> معاملات الكيان نفسه مع الأطراف المرتبطة، و<b>التصريح</b> نموذج يُفصح فيه عن إجمالي المعاملات المرتبطة.',
+ 'الوحدة 5 · الفصل 7: الإطار القطري لتوثيق أسعار التحويل'),
+S('1k10','class','M5','أرسلت دولة إلى قطر معلومات عن مكلف قطري بمبادرة منها لأنها رأت أنها مفيدة، دون طلب مسبق. ما نوع تبادل المعلومات؟',
+ ['التبادل العفوي','التبادل عند الطلب','التبادل التلقائي','الإفصاح الإلزامي'],
+ 'التبادل <b>العفوي</b> بمبادرة من الدولة المرسلة دون طلب. و<b>عند الطلب</b> تطلب الدولة معلومات بعينها، و<b>التلقائي</b> منتظم ودوري لفئات محددة مثل CRS وCbCR وFATCA.',
+ 'الوحدة 5 · الفصل 7: تبادل المعلومات'),
+S('1k11','class','M5','موظف احتفظ بمقبوضات نقدية من العملاء قبل تسجيلها لنفسه على مدى 3 سنوات. ما صورة الاحتيال؟',
+ ['اختلاس الأصول','الاحتيال في التقارير المالية بالاعتراف المبكر بالإيرادات','إخفاء الالتزامات','المبالغة في قيمة الأصول'],
+ 'هذا <b>اختلاس للنقد</b>، وهو من صور <b>اختلاس الأصول</b>: استيلاء على موارد المنشأة لمنفعة شخصية، ويرتبط بضعف الرقابة الداخلية. أما الاحتيال في التقارير المالية فتحريف للمعلومات للتأثير في النتائج.',
+ 'الوحدة 5 · الفصل 5: الاحتيال في القوائم المالية'),
+
+T('1t1','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 بند 1 من القانون)',function(){
+ var d=R(11,300);
+ return {q:'تأخرت شركة '+d+' يوماً في تقديم إقرارها الضريبي السنوي. كم جزاء التأخير في تقديم الإقرار؟',
+ o:[M(d*500),M(d*1000),M(180000),M(d*200)],
+ ex:'جزاء تأخير الإقرار <b>500 ريال عن كل يوم</b>، بحد أقصى 180,000 ريال: '+d+' × 500 = <b>'+M(d*500)+'</b>، وهو أقل من الحد الأقصى. و200 ريال هو جزاء كل وثيقة لم تُقدَّم.'};}),
+T('1t2','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 من القانون)',function(){
+ var t=R(10,90)*10000,m=R(3,6),c=t*0.02*m;
+ return {q:'ضريبة مستحقة قدرها '+M(t)+' سُدّدت متأخرة '+m+' أشهر كاملة. كم جزاء التأخير في السداد؟',
+ o:[M(c),M(t*0.02),M(t*0.05*m),M(t*0.5)],
+ ex:'جزاء تأخير السداد <b>2% من الضريبة عن كل شهر أو جزء منه</b>، بحد مبلغ الضريبة: '+F(t)+' × 2% × '+m+' = <b>'+M(c)+'</b>. و50% هي جزاء المعلومات الخاطئة لا التأخير.'};}),
+T('1t3','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 بند 12 من القانون)',function(){
+ var s=R(4,60)*25000,c=s*0.5;
+ return {q:'قدّمت شركة معلومات خاطئة في إقرارها أدت إلى ضريبة أقل من المستحق بمبلغ '+M(s)+'. كم الجزاء الإضافي؟',
+ o:[M(c),M(s),M(s*3),M(s*0.02)],
+ ex:'إذا ترتب على المعلومات الناقصة أو الخاطئة فرض ضريبة أقل، فالجزاء <b>50% من الضريبة غير المدفوعة</b>: '+F(s)+' × 50% = <b>'+M(c)+'</b>، إضافة إلى سداد الضريبة نفسها. وثلاثة أمثال الضريبة حد الغرامة الجنائية لا الجزاء الإداري.'};}),
+T('1t4','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 بند 7 من القانون)',function(){
+ var x=R(8,96)*50000,c=x*0.05;
+ return {q:'دفعت شركة قطرية '+M(x)+' لشركة أجنبية غير مقيمة ليس لها منشأة دائمة، مقابل خدمات نُفذت في قطر، ولم تستقطع شيئاً. كم جزاء عدم الاستقطاع؟',
+ o:[M(c),M(x*0.1),M(x*0.025),M(x)],
+ ex:'جزاء عدم الاستقطاع <b>يعادل مبلغ الضريبة التي لم تُستقطع</b>، أي 5% من الإجمالي: '+F(x)+' × 5% = <b>'+M(c)+'</b>. وتبقى الشركة ملزمة بالضريبة نفسها، ويضاف جزاء التأخير 2% شهرياً.'};}),
+T('1t5','calc','M5','الوحدة 5 · الفصل 2: العقوبات (المادة 26 من قانون الدخل)',function(){
+ var e=R(4,80)*50000;
+ return {q:'ثبت أن مكلفاً قدّم مستندات صورية بقصد التهرب من ضريبة قدرها '+M(e)+'. ما الحد الأقصى للغرامة التي تجيزها المادة 26؟',
+ o:[M(e*3),M(e),M(e*2),M(e*0.5)],
+ ex:'عقوبة جرائم المادة 26: <b>حبس لا يجاوز سنة، وغرامة لا تزيد على 3 أمثال الضريبة المستحقة</b>، أو إحداهما: '+F(e)+' × 3 = <b>'+M(e*3)+'</b>. وتُضاعف العقوبة في حالة العود (المادة 29).'};}),
+T('1t6','calc','M22','الوحدة 2.2 · الامتثال لضريبة الدخل (المادة 29 من اللائحة)',function(){
+ var y=pick([2025,2026]),endM=pick([11,5,2,8]),end=EOM(y,endM);
+ function plus(k){var mm=endM+k;return EOM(y+Math.floor(mm/12),mm%12);}
+ return {q:'تنتهي السنة الضريبية المعتمدة لشركة في '+DT(end)+'. ما آخر موعد لتقديم إقرارها دون تمديد؟',
+ o:[DT(plus(4)),DT(plus(2)),DT(plus(6)),DT(plus(3))],
+ ex:'الإقرار خلال <b>4 أشهر</b> من نهاية السنة الضريبية: '+DT(end)+' + 4 أشهر = <b>'+DT(plus(4))+'</b>. ومثال المادة التدريبية: فترة تنتهي في 30 يونيو إقرارها حتى 31 أكتوبر. و6 أشهر مهلة الورثة من الوفاة.'};}),
+T('1t7','calc','M22','الوحدة 2.2 · الاعتراضات والتظلمات',function(){
+ var d=UD(2026,R(0,10),R(1,28));
+ return {q:'أُخطرت شركة بقرار الربط الضريبي عبر نظام «ضريبة» في '+DT(d)+'. ما آخر موعد لتقديم اعتراضها؟',
+ o:[DT(ADD(d,30)),DT(ADD(d,60)),DT(ADD(d,15)),DT(ADD(d,90))],
+ ex:'الاعتراض خلال <b>30 يوماً</b> من الإخطار بالربط، تُحسب من اليوم التالي للإخطار: <b>'+DT(ADD(d,30))+'</b>. وبعدها يصبح الربط نهائياً وواجب الأداء. و60 يوماً مدة بت الهيئة في الاعتراض.'};}),
+T('1t8','calc','M5','الوحدة 5 · الفصل 4: أساليب التهرب (المادة 26 بند 1)',function(){
+ var p=R(12,30)*1000000,x=R(2,9)*1000000;
+ return {q:'صرّحت شركة بربح خاضع قدره '+M(p)+'. وتبيّن في الفحص أن تكلفة مبيعاتها تضمنت فواتير شراء قدرها '+M(x)+' من مورد لا نشاط له ولا توريد فعلي. كم الربح الخاضع بعد استبعاد الفواتير؟',
+ o:[M(p+x),M(p-x),M(p),M(x)],
+ ex:'الفواتير بلا توريد حقيقي <b>تُستبعد من التكاليف</b>، فيرتفع الربح بمقدارها: '+F(p)+' + '+F(x)+' = <b>'+M(p+x)+'</b>. وهذا تهرب بمستندات صورية (المادة 26/1)، وليس خطأً في التقدير.'};})
+];
+
+/* ================= LEVEL 2 bank ================= */
+var B2=[
+S('2c1','concept','M22','تريد شركة تمديد مهلة تقديم إقرارها. ما الضوابط الصحيحة؟',
+ ['تمديد لا يزيد على 4 أشهر بطلب مسبّب يُقدَّم قبل 60 يوماً على الأقل من الموعد، ولا يسري إلا بموافقة الهيئة','تمديد تلقائي 6 أشهر بمجرد تقديم الطلب في أي وقت','تمديد لا يزيد على 30 يوماً يُطلب في يوم انتهاء المهلة','تمديد مفتوح حتى صدور القوائم المالية المدققة'],
+ 'أجازت المادة 30 من اللائحة مد الأجل <b>حتى 4 أشهر</b> تبدأ من آخر أجل للإقرار، إذا قُدّم طلب <b>مسبّب قبل 60 يوماً على الأقل</b>. و<b>الطلب وحده لا يعني التمديد</b> ما لم توافق الهيئة.',
+ 'الوحدة 2.2 · الامتثال (المادة 30 من اللائحة)'),
+S('2c2','concept','M22','أخطرت شركة الهيئة بتغيير في نشاطها يخفّض ضريبتها بعد 4 أشهر من حدوثه. من أي تاريخ يُعتد بالتغيير؟',
+ ['من تاريخ الإخطار الفعلي فقط','من تاريخ حدوث التغيير مهما تأخر الإخطار','من بداية السنة الضريبية التي حدث فيها التغيير','من تاريخ صدور الربط التالي'],
+ 'الإخطار بأي تغيير يؤثر على الالتزامات خلال <b>30 يوماً</b> (المادة 27 من اللائحة)، و<b>التغيير الذي يخفّض الضريبة لا يُعتد به إلا من تاريخ الإخطار الفعلي</b>. فالتأخير يحرم الشركة من أثره عن الفترة السابقة.',
+ 'الوحدة 2.2 · الامتثال (المادة 27 من اللائحة)'),
+S('2c3','concept','M22','متى لا يجوز للمكلف تعديل إقراره بما يخفّض الضريبة؟',
+ ['بعد صدور قرار الربط، أو بعد 5 سنوات من سنة تقديم الإقرار الأصلي','بعد 30 يوماً من تقديم الإقرار','بعد 10 سنوات من نهاية السنة الضريبية فقط','لا يجوز تعديل الإقرار في أي حال'],
+ 'وفق المادة 31 من اللائحة لا يُعدَّل الإقرار لتخفيض الضريبة <b>بعد صدور قرار الربط</b> أو <b>بعد 5 سنوات</b> من سنة تقديم الإقرار الأصلي. والإقرار المعدل متى قُدّم وفق القانون <b>يحل محل الأصلي</b>.',
+ 'الوحدة 2.2 · الامتثال (المادة 31 من اللائحة)'),
+S('2c4','concept','M22','ما أثر تقديم الاعتراض والتظلم على تنفيذ قرار الربط؟',
+ ['الاعتراض يوقف تنفيذ الربط حتى البت، والتظلم لا يوقفه تلقائياً إلا إذا قررت اللجنة ذلك','كلاهما يوقف التنفيذ تلقائياً','لا يوقف أي منهما التنفيذ في أي حال','التظلم يوقف التنفيذ والاعتراض لا يوقفه'],
+ 'الاعتراض داخل الهيئة <b>يوقف تنفيذ الربط</b> حتى البت فيه. أما التظلم أمام اللجنة فـ<b>لا يوقف التنفيذ تلقائياً</b>، وللجنة أن تقرر الوقف لأسباب جدية ومستعجلة.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات'),
+S('2c5','concept','M22','قدّمت شركة اعتراضها في الموعد، ومضى 60 يوماً دون رد من الهيئة. ما الوضع القانوني؟',
+ ['يُعد ذلك رفضاً ضمنياً للاعتراض، ويحق للشركة التظلم أمام لجنة التظلم خلال 30 يوماً','يُعد قبولاً ضمنياً للاعتراض ويُلغى الربط','ينتظر المكلف الرد مهما طال الوقت','يسقط حق الشركة في الطعن نهائياً'],
+ 'سكوت الهيئة <b>60 يوماً</b> عن الاعتراض = <b>رفض ضمني</b>، فيفتح باب <b>التظلم</b> أمام اللجنة خلال <b>30 يوماً</b>، ثم الطعن أمام الدائرة الإدارية الاستئنافية خلال 60 يوماً من الإخطار بقرار اللجنة.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات'),
+S('2c6','concept','M22','أي العبارات التالية صحيحة بشأن لجنة التظلم الضريبي؟',
+ ['يرأسها قاضٍ من محكمة الاستئناف، وتعمل وفق قرار مجلس الوزراء رقم 17 لسنة 2020، ولها تخفيض الجزاءات','هي قسم داخل إدارة خدمة المكلفين بالهيئة','لا يحق لها النظر في الجزاءات المالية','قراراتها نهائية ولا يجوز الطعن فيها أمام القضاء'],
+ 'اللجنة <b>جهة مستقلة</b> يرأسها قاضٍ من محكمة الاستئناف وأعضاؤها من جهات مستقلة، ولها <b>تخفيض الجزاءات</b>. وقسم الاعتراضات هو الجهة الداخلية بالهيئة، وقرار اللجنة يُطعن فيه أمام الدائرة الإدارية الاستئنافية.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات (قرار مجلس الوزراء 17 لسنة 2020)'),
+S('2c7','concept','M22','كيف تُحرَّك الدعوى الجنائية عن جرائم المادتين 26 و27 من قانون الضريبة على الدخل؟',
+ ['لا يجوز تحريكها إلا بناءً على طلب كتابي من رئيس الهيئة','تُحرَّك تلقائياً بمجرد اكتشاف المخالفة في الفحص','يحرّكها أي موظف في الهيئة بقرار منه','تُحرَّك بشكوى من أي منافس للمكلف'],
+ 'نصت <b>المادة 30</b> على أنه لا يجوز تحريك الدعوى الجنائية عن جرائم المادتين 26 و27 <b>إلا بطلب كتابي من رئيس الهيئة</b>. ويجوز التصالح وفق المادة 31.',
+ 'الوحدة 2.2 · الجزاءات والعقوبات (المادة 30 من القانون)'),
+S('2c8','concept','M22','طلبت شركة الإعفاء من جزاءات مالية قدرها 700,000 ريال. من يملك صلاحية الإعفاء، وما شرطه؟',
+ ['وزير المالية، لأن المبلغ يجاوز 500,000 ريال، بعد سداد أصل الضريبة','رئيس الهيئة، مهما كان المبلغ، دون شرط','لجنة التظلم فقط، قبل سداد الضريبة','لا يجوز الإعفاء من الجزاءات المالية مطلقاً'],
+ 'وفق <b>المادة 25</b>: الإعفاء <b>حتى 500,000 ريال</b> لرئيس الهيئة أو من يفوضه، و<b>ما يجاوزها لوزير المالية</b>. ويُقدَّم الطلب كتابة بالأسباب وإثبات حسن النية أو الظروف الخارجة عن الإرادة، و<b>بعد سداد أصل الضريبة</b>.',
+ 'الوحدة 2.2 · الجزاءات والعقوبات (المادة 25 من القانون)'),
+S('2c9','concept','M5','ما الفكرة الأساسية للقواعد العامة لمكافحة التجنب الضريبي (GAAR)؟',
+ ['لا يستحق المكلف ميزة ضريبية من ترتيب صُمم أساساً للحصول عليها دون مبرر تجاري أو اقتصادي حقيقي','منع المكلف من اختيار البديل الأقل كلفة ضريبياً في كل الأحوال','تجريم كل معاملة مع طرف مرتبط خارج قطر','إلزام كل شركة بتقديم ملف أسعار التحويل'],
+ 'GAAR <b>لا تستهدف التخطيط المشروع</b>: للمكلف أن يختار البديل الأقل كلفة متى قام على نشاط حقيقي ومبررات واضحة. لكنها تمنع الميزة عن الترتيب المصطنع، وتمنح الهيئة أداة أوسع من إغلاق كل ثغرة بنص منفصل.',
+ 'الوحدة 5 · الفصل 3: قواعد مكافحة التجنب الضريبي'),
+S('2c10','concept','M5','متى تتحقق حالة «العود» التي تُضاعف فيها العقوبة وفق المادة 29؟',
+ ['ارتكاب جريمة مماثلة خلال 5 سنوات من تمام تنفيذ العقوبة السابقة أو سقوطها','ارتكاب أي مخالفة إدارية خلال السنة نفسها','تأخير الإقرار مرتين متتاليتين','ارتكاب جريمة مماثلة في أي وقت بعد الحكم الأول'],
+ 'العود: جريمة <b>مماثلة</b> خلال <b>5 سنوات</b> من <b>تمام تنفيذ العقوبة أو سقوطها</b>، فتُضاعف العقوبة. والمخالفات الإدارية كتأخير الإقرار لها جزاءاتها الخاصة ولا تُعد عوداً جنائياً.',
+ 'الوحدة 5 · الفصل 2: الجرائم الضريبية (المادة 29)'),
+S('2c11','concept','M5','لماذا توصي المبادئ العالمية باعتبار الجرائم الضريبية «جريمة أصلية» لغسل الأموال؟',
+ ['لأنه يتيح ملاحقة المتهم بتهمتين مستقلتين: الجريمة الضريبية وغسل عائداتها','لأنه يلغي العقوبة الضريبية ويكتفي بعقوبة غسل الأموال','لأنه يعفي المكلف من سداد الضريبة','لأنه يحصر التحقيق في الهيئة وحدها'],
+ 'الجريمة الأصلية هي التي تولّد الأموال قبل غسلها. واعتبار الجريمة الضريبية منها (المبدأ السابع) يتيح <b>الملاحقة بتهمتين</b>، ويعزز التعاون بين الجهات الوطنية.',
+ 'الوحدة 5 · الفصل 2: المبادئ العالمية العشرة'),
+S('2c12','concept','M5','رُصد مؤشر تحذيري في ملف مكلف: ارتفاع غير معتاد في مصروف بعينه. ما التعامل المهني الصحيح؟',
+ ['اعتباره سبباً لتحليل أعمق في سياقه، لا دليلاً على مخالفة','رفض المصروف تلقائياً لأنه مؤشر خطر','تجاهله لأن مؤشراً واحداً لا قيمة له','إحالة المكلف فوراً للنيابة العامة'],
+ 'المؤشر التحذيري <b>سؤال لا حكم</b>: يستدعي الدراسة ولا يكفي للجزم بالمخالفة، وقيمته في <b>سياقه</b>. وغياب المؤشرات لا يعني غياب المخاطر، وتراكمها يرفع مستوى الخطر.',
+ 'الوحدة 5 · الفصل 6: المؤشرات التحذيرية'),
+S('2c13','concept','M5','ما الهدف الصحيح لإدارة المخاطر الضريبية في المنشأة؟',
+ ['مستوى من المخاطر يمكن فهمه وإدارته والدفاع عنه','الوصول إلى صفر مخاطر في كل معاملة','تجنب أي معاملة دولية أو مع طرف مرتبط','نقل كل المخاطر إلى المستشار الضريبي'],
+ 'الهدف <b>ليس «صفر مخاطر»</b>، بل مخاطر <b>مفهومة ومُدارة ويمكن الدفاع عنها</b>. وإدارة المخاطر تبدأ قبل الإقرار: عند توقيع العقود أو تنفيذ الهيكلة أو دخول سوق جديد.',
+ 'الوحدة 5 · الفصل 6: تقييم المخاطر الضريبية وإدارتها'),
+
+S('2k1','class','M22','أي حالات شطب الديون التالية يُقبل خصمها ديناً معدوماً؟',
+ ['دين سبق إدراجه إيراداً، ومضى 24 شهراً على استحقاقه، وكُوّن له مخصص، واتُّخذت إجراءات لتحصيله','دين شُطب محاسبياً بعد 6 أشهر من استحقاقه دون أي إجراء','دين لم يُدرج إيراداً من الأصل لكن العميل توقف عن السداد','دين على شركة شقيقة شُطب بقرار من مجلس الإدارة فقط'],
+ 'شروط الدين المعدوم (المادة 12 من اللائحة): <b>سبق إدراجه إيراداً</b>، و<b>مضي 24 شهراً</b> على استحقاقه، و<b>تكوين مخصص</b>، و<b>اتخاذ إجراءات تحصيل</b>. والشطب بالقيد وحده لا يكفي: «شطب بالدليل لا بالقيد».',
+ 'الوحدة 2.2 · الفحص والربط (المادة 12 من اللائحة)'),
+S('2k2','class','M22','سجّلت شركة خسائر فروق صرف، منها جزء نتج عن إعادة تقييم أرصدة لم تُسدَّد بعد. كيف تُعالج ضريبياً؟',
+ ['تُقبل الخسائر المحققة فعلاً، ولا تُقبل الناتجة عن إعادة التقييم وحدها','تُقبل كلها لأنها مسجّلة في الدفاتر','تُرفض كلها لأن فروق الصرف ليست مصروفاً','تُقبل الناتجة عن إعادة التقييم وحدها'],
+ 'تُقبل خسائر فروق الصرف <b>المحققة فعلاً</b> عند السداد، أما الناتجة عن <b>إعادة التقييم فقط</b> فلا تُقبل. مثال المادة التدريبية: خسائر 4.3 مليون منها 2.9 غير محققة، فيُقبل 1.4 مليون.',
+ 'الوحدة 2.2 · الفحص والربط (المادتان 7 و8 من القانون)'),
+S('2k3','class','M22','اشترت شركة قطع غيار بقيمة كبيرة أطالت العمر الإنتاجي لخط إنتاج، وحمّلتها كلها مصروف صيانة في السنة. ما المعالجة الضريبية الصحيحة؟',
+ ['تُرسمل كمصروف رأسمالي ويُقبل منها الإهلاك المقرر فقط','تُخصم كاملة لأنها مصروف صيانة','تُرفض كلها ولا تُهلك','تُخصم نصفها هذه السنة والنصف الآخر في السنة التالية'],
+ 'الإنفاق الذي <b>يزيد قيمة الأصل أو عمره أو كفاءته</b> مصروف <b>رأسمالي</b>: يُرسمل ويُهلك ولا يُخصم دفعة واحدة. ومثال المادة: قطع غيار 7.2 مليون، قُبل إهلاك 720 ألفاً واستُبعد 6.48 مليون.',
+ 'الوحدة 2.2 · الفحص والربط (المادتان 15 و16 من اللائحة)'),
+S('2k4','class','M22','أي الرواتب التالية لا يُقبل خصمها ضريبياً؟',
+ ['راتب زوج مالك المنشأة الفردية','رواتب الموظفين المتعاقدين في الشركة','راتب مدير تنفيذي معيّن لا يملك حصصاً','مكافأة نهاية خدمة لموظف مستحقة وفق العقد'],
+ 'لا تُخصم رواتب <b>المالك وزوجه وأبنائه</b>، والشركاء في شركات التضامن والتوصية، وأعضاء مجلس الإدارة، ومدير ذ.م.م المالك لأغلبية الحصص. أما رواتب الموظفين والمدير غير المالك فمصروف مقبول متى توفرت الشروط.',
+ 'الوحدة 2.2 · الفحص والربط: بنود يكثر تعديلها'),
+S('2k5','class','M22','أي القرارات التالية لا يكون محلاً للاعتراض الضريبي؟',
+ ['إصدار الهيئة دليلاً إرشادياً عاماً للمكلفين','قرار الربط المعدل بعد الفحص','قرار الربط التقديري','مطالبة الهيئة للشركة بضريبة الاستقطاع'],
+ 'يُعترض على <b>قرارات الربط</b> بالتعديل أو التقدير، والجزاءات التابعة لها، وربط الأرباح الرأسمالية، والمطالبة بضريبة الاستقطاع. والاعتراض يحتاج قراراً يمس <b>مصلحة مباشرة</b> للمكلف، والدليل الإرشادي العام ليس كذلك.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات'),
+S('2k6','class','M22','شركة تجري بحثاً تعاقدياً لصالح الشركة الأم وتتحمل مخاطر محدودة. ما الطريقة الأنسب لتسعير الخدمة؟',
+ ['التكلفة مضافاً إليها هامش (Cost Plus)','سعر إعادة البيع (Resale Price)','تقسيم الأرباح (Profit Split)','السعر الحر المقارن (CUP)'],
+ '<b>Cost Plus</b> تناسب الخدمات والتصنيع والبحث التعاقدي: تكلفة + هامش يحققه مستقل. وResale للموزعين الذين لا يضيفون قيمة جوهرية، وProfit Split للمساهمات الفريدة من الطرفين، وCUP للسلع ذات الأسعار السوقية الواضحة.',
+ 'الوحدة 2.2 · أسعار التحويل'),
+S('2k7','class','M5','منعت شركة مفتشي الهيئة من دخول مقرها رغم تفويضهم قانونياً بالفحص. ما التكييف الصحيح؟',
+ ['جريمة عرقلة أعمال الهيئة وفق المادة 26/4','مخالفة إدارية جزاؤها 10,000 ريال فقط','تجنب ضريبي يُعالج بإعادة التوصيف','حق للشركة لحماية سرية معلوماتها'],
+ 'من الأفعال المجرّمة في المادة 26: <b>أي عمل بقصد منع موظفي الهيئة من أداء واجباتهم</b> (26/4)، وعقوبته الحبس حتى سنة والغرامة حتى 3 أمثال الضريبة، أو إحداهما.',
+ 'الوحدة 5 · الفصل 2: الأفعال المجرّمة (المادة 26 بند 4)'),
+S('2k8','class','M5','أخطأ محاسب في تطبيق حكم ضريبي بسبب جهل مشروع به، دون أي نية للمخالفة، فنتجت ضريبة أقل. ما الأثر؟',
+ ['خطأ غير عمدي يرتب غرامات إدارية فقط','جريمة تهرب ضريبي عقوبتها الحبس','غش ضريبي يستوجب المصادرة','لا أثر له لأن النية حسنة'],
+ 'لا تقوم الجريمة دون <b>الركن المعنوي</b> (العلم والإرادة). فالخطأ غير العمدي يرتب <b>غرامات إدارية</b> وضريبة إضافية، بينما التهرب بقصد جنائي يستوجب الغرامات والسجن. وحسن النية لا يُسقط الضريبة نفسها.',
+ 'الوحدة 5 · الفصل 2: الركن المعنوي'),
+S('2k9','class','M5','قدّمت شركة أم لتابعتها مبلغاً وصفته «قرضاً»، بلا تاريخ سداد ولا ضمانات ولا سداد للفوائد، والتابعة عاجزة مالياً. ما المعالجة الأقرب؟',
+ ['إعادة توصيفه وفق جوهره، فقد يُعامل مساهمة رأسمالية','قبوله قرضاً لأن العقد يسميه كذلك','اعتباره معاملة صورية تُتجاهل كأنها لم تحدث','اعتباره إيراداً خاضعاً للتابعة'],
+ 'المعاملة <b>حقيقية</b> (المال انتقل فعلاً)، لكن <b>وصفها لا يطابق جوهرها</b>: لا يقبل مقرض مستقل هذه الشروط. فهذه حالة <b>إعادة توصيف</b> (المادة 33). أما الصورية فلا معاملة حقيقية فيها أصلاً.',
+ 'الوحدة 5 · الفصلان 3 و4: إعادة التكييف والمعاملات الصورية'),
+S('2k10','class','M5','نقلت شركة قطرية ملكية منصة رقمية طوّرتها بأكثر من 25 مليون ريال إلى شركة مرتبطة بالخارج، ثم صارت تدفع رسوماً لاستخدامها. ما نوع إعادة الهيكلة؟',
+ ['نقل الأصول غير الملموسة','نقل الوظائف التشغيلية','إنشاء مركز خدمات مشتركة','تحويل إلى موزع محدود المخاطر'],
+ 'المنصة أصل <b>غير ملموس</b> (ملكية فكرية وبرمجيات)، ونقله ثم دفع رسوم عنه من أهم أنواع إعادة الهيكلة ذات الأثر الضريبي. والسؤال: هل تتناسب الأرباح التي انتقلت مع ما انتقل فعلاً من وظائف وأصول ومخاطر؟',
+ 'الوحدة 5 · الفصل 4: إعادة هيكلة الأعمال'),
+S('2k11','class','M5','سجّلت شركة 9 ملايين ريال مصروفات صيانة وإصلاح دورية كأصول في الميزانية بدل تحميلها مصروفاً. ما صورة الاحتيال؟',
+ ['احتيال في التقارير المالية بإخفاء المصروفات أو تأجيلها','اختلاس للأصول','إخفاء للالتزامات','موردون وهميون'],
+ 'رسملة مصروف جارٍ <b>تخفي المصروفات وتؤجلها</b>، فتظهر الأرباح أعلى: صورة من صور <b>الاحتيال في التقارير المالية</b>. أما الاختلاس فاستيلاء على موارد المنشأة لمنفعة شخصية.',
+ 'الوحدة 5 · الفصل 5: الاحتيال في القوائم المالية'),
+S('2k12','class','M5','معاملة لا سوابق لها، وتحتمل أكثر من تفسير، وتمس أكثر من نظام ضريبي، وأثرها المالي كبير. ما مستوى الاستجابة المناسب؟',
+ ['المستوى 4: طلب رأي متخصص','المستوى 1: طلب معلومات إضافية فقط','المستوى 2: تعزيز الملف الداعم فقط','لا حاجة لأي إجراء'],
+ 'سلّم الاستجابة: (1) معلومات إضافية، (2) تعزيز الملف، (3) إعادة تقييم المعالجة، (4) <b>رأي متخصص</b> عند غياب السوابق أو تعدد التفسيرات أو الأنظمة أو كبر الأثر أو ترجيح النزاع. وطلب الرأي المتخصص وعي بحدود الخبرة لا ضعف.',
+ 'الوحدة 5 · الفصل 6: سلّم الاستجابة'),
+
+T('2t1','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 بند 1 من القانون)',function(){
+ var d=R(380,720);
+ return {q:'لم تقدّم شركة إقرارها إلا بعد '+d+' يوماً من الموعد القانوني. كم جزاء التأخير في تقديم الإقرار؟',
+ o:[M(180000),M(d*500),M(90000),M(d*200)],
+ ex:'الجزاء 500 ريال يومياً <b>بحد أقصى 180,000 ريال</b>: '+d+' × 500 = '+F(d*500)+'، وهو أكبر من الحد، فالجزاء <b>'+M(180000)+'</b>. ويُبلغ الحد بعد 360 يوماً من التأخير.'};}),
+T('2t2','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 من القانون)',function(){
+ var t=R(10,80)*10000,m=R(1,5),dd=R(3,25),c=t*0.02*(m+1);
+ return {q:'ضريبة مستحقة قدرها '+M(t)+' سُدّدت متأخرة '+(m===1?'شهراً واحداً':(m===2?'شهرين':m+' أشهر'))+' و'+dd+' يوماً. كم جزاء التأخير في السداد؟',
+ o:[M(c),M(t*0.02*m),M(t*0.02),M(t*0.02*(m+2))],
+ ex:'الجزاء <b>2% عن كل شهر تأخير أو جزء منه</b>، فالأيام الزائدة تُحسب شهراً كاملاً، وعدد الشهور المحسوبة '+(m+1)+': '+F(t)+' × 2% × '+(m+1)+' = <b>'+M(c)+'</b>، وبحد أقصى مبلغ الضريبة.'};}),
+T('2t3','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 بند 11 من القانون)',function(){
+ var n=R(60,700),c=Math.min(n*200,72000);
+ var o=[M(c),M(n*500),M(n*100),M(n*200>72000?n*200:30000)];
+ return {q:'طلبت الهيئة من شركة '+n+' وثيقة ومعلومة خلال أجل محدد، فلم تقدّمها. كم الجزاء؟',
+ o:o,
+ ex:'الجزاء <b>200 ريال عن كل معلومة أو وثيقة</b> غير مقدمة، <b>بحد أقصى 72,000 ريال</b>: '+n+' × 200 = '+F(n*200)+(n*200>72000?'، وهو أكبر من الحد، فالجزاء ':'، وهو دون الحد، فالجزاء ')+'<b>'+M(c)+'</b>. و100 ريال جزاء المعلومة الناقصة أو الخاطئة بحد 10,000.'};}),
+T('2t4','calc','M22','الوحدة 2.2 · الفحص والربط (المادة 20 من اللائحة)',function(){
+ var r=R(40,200)*1000000,cap=r*0.03,c=cap+R(4,30)*100000,x=c-cap;
+ return {q:'فرع لشركة أجنبية إيراده الفعلي '+M(r)+'، وحمّل عمولات وكلاء قدرها '+M(c)+'. كم يُستبعد من العمولات عند الفحص؟',
+ o:[M(x),M(cap),M(c),'لا شيء (صفر)'],
+ ex:'تُقبل عمولات وكلاء الشركات الأجنبية <b>في حدود 3% من الإيراد الفعلي</b>: '+F(r)+' × 3% = '+F(cap)+'. يُستبعد '+F(c)+' − '+F(cap)+' = <b>'+M(x)+'</b>.'};}),
+T('2t5','calc','M22','الوحدة 2.2 · الفحص والربط (المادة 6 من اللائحة)',function(){
+ var tot=pick([20,24,25,40]),ex=pick([2,4,5,6,8]),e=R(10,60)*100000,c=e*ex/tot;
+ if(ex>=tot) return null;
+ return {q:'إجمالي إيرادات شركة '+M(tot*1000000)+'، منها إيرادات معفاة '+M(ex*1000000)+'. ولديها مصروفات مشتركة لا يمكن فصلها '+M(e)+'. كم يُستبعد من المصروفات المشتركة؟',
+ o:[M(c),M(e),M(e*(tot-ex)/tot),'لا شيء (صفر)'],
+ ex:'مصاريف الدخل المعفى <b>لا تُخصم</b>، وللمشتركة: المصاريف × الإيراد المعفى ÷ إجمالي الإيرادات = '+F(e)+' × '+ex+' ÷ '+tot+' = <b>'+M(c)+'</b>. والباقي '+M(e-c)+' مقبول.'};}),
+T('2t6','calc','M5','الوحدة 5 · الفصل 4: أساليب التهرب (المادة 26 بند 1)',function(){
+ var x=R(2,15)*1000000,c=x*0.1;
+ return {q:'استبعدت الهيئة فواتير شراء وهمية قدرها '+M(x)+' من تكاليف شركة خاضعة للمعدل العام. كم الضريبة الإضافية المستحقة، قبل الجزاءات؟',
+ o:[M(c),M(x),M(x*0.05),M(x*0.3)],
+ ex:'استبعاد الفواتير يرفع الربح الخاضع بمقدارها، والضريبة الإضافية = '+F(x)+' × 10% = <b>'+M(c)+'</b>. ثم تضاف الجزاءات، وقد تبلغ الغرامة الجنائية 3 أمثال الضريبة.'};}),
+T('2t7','calc','M5','الوحدة 5 · الفصل 4: التعديلات المحاسبية غير المشروعة',function(){
+ var n=pick([3,4,5]),y=R(2,9),x=y*n*1000000,keep=x/n,add=x-keep;
+ return {q:'دفعت شركة '+M(x)+' مقدماً عن عقد صيانة يغطي '+n+' سنوات بالتساوي، وحمّلت المبلغ كله على السنة الأولى. كم يُعاد إلى ربح السنة الأولى؟',
+ o:[M(add),M(x),M(keep),'لا شيء (صفر)'],
+ ex:'العقد والخدمة حقيقيان، والمشكلة في <b>التوقيت</b>: يخص السنة الأولى '+F(x)+' ÷ '+n+' = '+F(keep)+' فقط. يُعاد إلى الربح '+F(x)+' − '+F(keep)+' = <b>'+M(add)+'</b>، ويوزَّع على السنوات التالية.'};}),
+T('2t8','calc','M5','الوحدة 5 · الفصل 4: هيكلة الأعمال',function(){
+ var p=R(30,60)*1000000,a=R(4,9),b=R(3,7),c=R(2,6),f=(a+b+c)*1000000;
+ if(f>=p) return null;
+ return {q:'ربح خاضع لشركة تشغيلية قبل الهيكلة '+M(p)+'. بعد الهيكلة صارت تدفع لشركات المجموعة الجديدة رسوم علامة تجارية '+M(a*1000000)+'، وخدمات إدارية '+M(b*1000000)+'، وخدمات لوجستية '+M(c*1000000)+'. بكم تنخفض ضريبة الدخل السنوية؟',
+ o:[M(f*0.1),M((p-f)*0.1),M(f),M(p*0.1)],
+ ex:'الرسوم تخفض الربح من '+F(p)+' إلى '+F(p-f)+'، أي بمقدار '+F(f)+'، والضريبة × 10% تنخفض <b>'+M(f*0.1)+'</b>. والهيكل مبرر إذا كانت الشركات الجديدة تمارس وظائف فعلية وتتحمل مخاطر وتملك أصولاً، وإلا أُثيرت التساؤلات.'};})
+];
+
+/* ================= LEVEL 3 bank ================= */
+var B3=[
+S('3c1','concept','M22','ما الذي يجب أن يتضمنه قرار الربط الضريبي، ومتى تجوز إعادة الربط؟',
+ ['يجب أن يكون مسبّباً يبيّن الأسس والبيانات والتعديلات، وتجوز إعادة الربط عند ظهور معلومات جديدة مؤثرة','يكفي أن يذكر مبلغ الضريبة المستحقة، ولا تجوز إعادة الربط','يجب أن يوقّعه المكلف قبل صدوره، وتجوز إعادة الربط بطلب منه فقط','يصدر شفهياً، ويُعاد الربط سنوياً'],
+ 'قرار الربط <b>مسبّب</b> (المادة 41 من اللائحة) حتى يتمكن المكلف من الاعتراض. وتجوز <b>إعادة الربط</b> لفترة سبق ربطها عند ظهور <b>معلومات جديدة مؤثرة</b> (المادة 15 من القانون).',
+ 'الوحدة 2.2 · الفحص والربط (المادة 15 من القانون والمادة 41 من اللائحة)'),
+S('3c2','concept','M22','وصف العقد شركة قطرية بأنها «موزع محدود المخاطر»، لكن الواقع أنها تتحمل مخاطر العملاء والتشغيل فعلاً. ما أثر ذلك في أسعار التحويل؟',
+ ['العبرة بالواقع، فتستحق ربحاً يتناسب مع المخاطر التي تتحملها فعلاً','العبرة بالعقد، فتبقى بهامش الموزع محدود المخاطر','تُعد المعاملة صورية وتُتجاهل','لا أثر لذلك في أسعار التحويل'],
+ '<b>الجوهر فوق الشكل</b>: التحليل الوظيفي يسأل من يتحمّل فعلاً مخاطر السوق والائتمان والمخزون؟ فإذا تحمّلتها الشركة استحقت ربحاً أعلى من هامش الموزع محدود المخاطر.',
+ 'الوحدة 2.2 · أسعار التحويل (التحليل الوظيفي)'),
+S('3c3','concept','M5','ما مضمون «معيار الغرض الرئيسي» (PPT)؟',
+ ['هل كان الحصول على الميزة الضريبية أحد الأغراض الرئيسية للترتيب أو المعاملة؟','هل حققت المعاملة ربحاً محاسبياً؟','هل وُقّع العقد في قطر؟','هل تتجاوز قيمة المعاملة 10 ملايين ريال؟'],
+ 'PPT يسأل عن <b>الغرض</b>: إذا كانت الميزة الضريبية أحد الأغراض الرئيسية دون مبررات وجوهر كافٍ، صار الترتيب عرضة للاعتراض. ومثال المادة: نقل علامة تجارية طُوّرت 12 عاماً في قطر إلى شركة مرتبطة بالخارج، ثم دفع 18 مليوناً سنوياً لاستخدامها.',
+ 'الوحدة 5 · الفصل 3: القواعد العامة لمكافحة التجنب'),
+S('3c4','concept','M5','قيّدت شركة رسوم استخدام علامة تجارية مصروفاً في دفاترها وفق المعايير المحاسبية. هل يعني ذلك قبول خصمها ضريبياً؟',
+ ['لا، فالقبول الضريبي يخضع للجوهر الاقتصادي وشروط الخصم، وقد يُرفض كلياً أو جزئياً','نعم، فكل مصروف محاسبي مقبول ضريبياً','نعم، إذا كانت هناك فاتورة فقط','لا، لأن الرسوم للأطراف المرتبطة لا تُخصم أبداً'],
+ '<b>المعالجة المحاسبية ليست المعالجة الضريبية</b>: الرسوم مصروف محاسبياً، لكن قبولها ضريبياً يحتاج جوهراً اقتصادياً ومنفعة فعلية وسعراً محايداً. ولا يمنع القانون رسوم الأطراف المرتبطة إذا استوفت الشروط.',
+ 'الوحدة 5 · الفصل 3: إعادة تكييف المعاملات'),
+S('3c5','concept','M5','متى يبدأ دور أخصائي الضريبة في إدارة المخاطر الضريبية لمشروع مركز خدمات مشترك؟',
+ ['قبل التنفيذ: بفهم الأهداف وتحديد المخاطر وتقييم أثر الأطراف المرتبطة وأسعار التحويل والتوثيق، ثم التوصية','عند إعداد الإقرار فقط بسؤال: هل الرسوم قابلة للخصم؟','بعد صدور قرار الربط للاعتراض عليه','بعد بدء الفحص الضريبي فقط'],
+ 'إدارة المخاطر <b>تبدأ قبل الإقرار</b>: عند توقيع عقد كبير أو تنفيذ هيكلة أو دخول سوق جديد. فلا يكتفي الأخصائي بسؤال الخصم، بل يوصي بتنفيذ يقلل المخاطر دون الإخلال بالأهداف التجارية.',
+ 'الوحدة 5 · الفصل 6: دور أخصائي الضريبة'),
+S('3c6','concept','M5','أي العبارات التالية صحيحة بشأن تطبيق الركيزة الثانية في قطر؟',
+ ['تُطبَّق الضريبة الدنيا التكميلية المحلية (QDMTT) على الكيانات في قطر، وقاعدة إدراج الدخل (IIR) على الشركات الأم المؤهلة، للفترات من 1 يناير 2025','تُطبَّق على كل شركة في قطر أياً كان حجمها','تُطبَّق QDMTT على الشركات الأم في الخارج فقط','بدأ تطبيقها للفترات من 1 يناير 2030'],
+ 'الأساس: القانون <b>22 لسنة 2024</b> وقرار مجلس الوزراء <b>2 لسنة 2026</b>، للفترات من <b>1 يناير 2025</b>. وتخضع المجموعات بإيرادات موحدة <b>750 مليون يورو</b> في سنتين من 4 سابقة، لا كل شركة.',
+ 'الوحدة 5 · الفصل 7: الركيزة الثانية'),
+S('3c7','concept','M5','شركة تشتري من طرف مرتبط في السعودية، 80% من معاملاتها مسعّرة بطريقة CUP و20% بطريقة إعادة البيع. كيف تُفصح في التصريح بالتسعير التحويلي؟',
+ ['تُفصح عن إجمالي المعاملات لهذا الطرف، وعن CUP بوصفها الطريقة الرئيسية','تُفصح عن كل عقد بتفاصيله وطريقته منفرداً','تُفصح عن طريقة إعادة البيع لأنها الأقل استخداماً','لا تُفصح عن الطريقة إطلاقاً'],
+ 'يُفصح عن <b>إجمالي</b> كل نوع من المعاملات بحسب دولة الطرف المرتبط دون تفصيل كل عقد، وعن <b>الطريقة الرئيسية</b> وهي الأكثر استخداماً (CUP بنسبة 80%).',
+ 'الوحدة 5 · الفصل 7: التصريح بالتسعير التحويلي (المادة 56 من اللائحة)'),
+S('3c8','concept','M22','قُيّد تظلم لدى لجنة التظلم الضريبي. ما المدد الإجرائية الصحيحة؟',
+ ['يُعرض على رئيس اللجنة خلال 3 أيام، وتُحدَّد جلسة خلال 7 أيام، ويُخطر الطرفان قبل الجلسة بـ 15 يوماً على الأقل','يُعرض خلال 30 يوماً، والجلسة خلال 60 يوماً','لا مدد محددة، والأمر لتقدير اللجنة','يُبت فيه في اليوم نفسه دون جلسة'],
+ 'يُعرض التظلم على رئيس اللجنة خلال <b>3 أيام</b> من قيده، وتُحدَّد جلسة خلال <b>7 أيام</b>، ويُخطر الطرفان قبلها بـ <b>15 يوماً</b> على الأقل، ولكل منهما تقديم دفوعه ومستنداته.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات: كيف تعمل اللجنة'),
+
+S('3k1','class','M5','مجموعة تدفع كل شركاتها 6% من إيراداتها لـ «شركة الخدمات الاستراتيجية»، وهي بموظفين إداريين محدودين، بلا أنظمة ولا مخرجات، والنسبة بلا دراسة، والإدارات التشغيلية تعمل كما كانت. ما النتيجة المحتملة؟',
+ ['رفض خصم الرسوم كلياً أو جزئياً وإعادة احتساب الأرباح وإعادة توصيف الترتيب','قبول الرسوم لوجود عقود وفواتير وتحويلات','اعتبارها تخطيطاً مشروعاً لأن النسبة ثابتة','إلغاء تسجيل الشركات التابعة'],
+ 'الشكل مكتمل (شركة وعقود وفواتير)، لكن <b>الجوهر غائب</b>: لا خدمات حقيقية ولا مخرجات ولا أساس للنسبة. فتطبق الهيئة <b>GAAR</b>: رفض الميزة، وتعديل الربط، وإعادة التوصيف.',
+ 'الوحدة 5 · الفصل 3: القواعد العامة لمكافحة التجنب'),
+S('3k2','class','M5','قيّمت شركة قطرية خصم 12 مليون ريال لشركة مرتبطة بالخارج مقابل «خدمات استراتيجية»: أثر كبير، وطرف مرتبط، وعنصر دولي، وتوثيق متوسط. ما التقييم الصحيح؟',
+ ['خطر مرتفع يستلزم تحليلاً إضافياً وتعزيز الملف قبل اعتماد المعالجة، دون رفض تلقائي','الخصم مرفوض تلقائياً لوجود طرف مرتبط','خطر منخفض لأن هناك عقداً','لا حاجة لتقييم لأن الدفعة خارج قطر'],
+ 'اجتماع العوامل (حجم الأثر، والطرف المرتبط، والعنصر الدولي، والتعقيد، واحتمال المراجعة) يرفع الخطر. لكن التقييم <b>لا يعني رفض الخصم</b>، بل مراجعة طبيعة الخدمات وأساس الاحتساب وأثر الاستقطاع وتعزيز التوثيق.',
+ 'الوحدة 5 · الفصل 6: دراسة حالة تقييم المخاطر'),
+S('3k3','class','M5','مستورد كانت مبيعاته 300 مليون ريال صار «موزعاً محدود المخاطر» بهامش ثابت بعد انتقال مخاطر المخزون والائتمان إلى شركة في المجموعة، فانخفضت أرباحه. كيف يُقيَّم ذلك؟',
+ ['انخفاض الأرباح منطقي إذا كان انتقال المخاطر حقيقياً ومدعوماً بالوقائع','تهرب ضريبي في كل الأحوال','غير مقبول لأن الهامش الثابت ممنوع قانوناً','لا يحتاج إلى أي تحليل لأن العقد واضح'],
+ 'في إعادة الهيكلة السؤال: <b>هل تتناسب الأرباح التي انتقلت مع ما انتقل فعلاً</b> من وظائف وأصول ومخاطر؟ فإذا انتقلت المخاطر حقيقة فانخفاض الربح منطقي، وإذا بقيت فعلياً لدى المستورد فالأرباح لا تعكس الواقع.',
+ 'الوحدة 5 · الفصل 4: إعادة هيكلة الأعمال'),
+S('3k4','class','M5','في قائمة المؤشرات التحذيرية، ما مستوى خطورة «كيانات حديثة بلا موظفين أو أصول أو نشاط فعلي»؟',
+ ['مرتفع','منخفض','منخفض-متوسط','متوسط'],
+ 'الكيانات بلا جوهر من المؤشرات <b>المرتفعة</b>، ومثلها المدفوعات الضخمة لأطراف مرتبطة في ولايات منخفضة الضريبة، والهيكل المعقد بلا مبرر، والفروقات الكبيرة بين السجلات والإقرارات. أما المعاملات قرب نهاية الفترة دون مبرر فمنخفض-متوسط.',
+ 'الوحدة 5 · الفصل 6: قائمة المؤشرات التحذيرية'),
+S('3k5','class','M22','مصنّع تعاقدي لا تتوفر له مقارنات سعرية مباشرة، فقارنت الهيئة صافي ربحه التشغيلي بنطاق هوامش شركات مستقلة. أي طريقة استُخدمت؟',
+ ['صافي هامش المعاملة (TNMM)','السعر الحر المقارن (CUP)','سعر إعادة البيع (Resale Price)','تقسيم الأرباح (Profit Split)'],
+ '<b>TNMM</b> تقارن <b>صافي الربح التشغيلي</b> مع نطاق شركات مستقلة، وهي الأوسع تطبيقاً عند ضعف المقارنات السعرية. فإذا وقعت النتيجة خارج النطاق عُدّلت، غالباً إلى الوسيط.',
+ 'الوحدة 2.2 · أسعار التحويل'),
+S('3k6','class','M22','حمّل المركز الرئيسي فرعه في قطر حصة من نفقاته، منها نفقات أنشطة إقليمية لا تفيد الفرع. ما المعالجة الصحيحة؟',
+ ['تُستبعد النفقات التي لا تحقق منفعة فعلية للفرع، ويُقبل الباقي بأساس توزيع واضح وفي الحدود المقررة','تُقبل الحصة كاملة لأنها من المركز الرئيسي','تُرفض الحصة كاملة لأن الطرف مرتبط','تُعامل كإيراد للفرع'],
+ 'حصة المركز الرئيسي تحتاج <b>أساس توزيع واضحاً</b> و<b>منفعة فعلية للفرع</b> وأن تكون في <b>الحدود المقررة</b>. ومثال المادة: 12.6 مليون محمّلة، استُبعد منها 4.8 مليون لأنشطة إقليمية.',
+ 'الوحدة 2.2 · الفحص والربط: بنود يكثر تعديلها'),
+S('3k7','class','M22','اقترضت شركة من طرف مرتبط واستُخدم جزء من القرض في استثمار لا يرتبط بنشاطها. كيف تُعالج الفوائد؟',
+ ['لا تُقبل الفوائد على الجزء غير المرتبط بالنشاط، ويُقبل الباقي في حدود قروض لا تتجاوز 3 أمثال حقوق الملكية','تُقبل كلها لأن القرض موثق باتفاقية','تُرفض كلها لأن المقرض طرف مرتبط','تُقبل كلها إذا كان سعر الفائدة أقل من 14%'],
+ 'فوائد الأطراف المرتبطة (المادة 10 من اللائحة) تُقبل في حدود قروض <b>لا تتجاوز 3 أمثال حقوق الملكية</b>، مع <b>منفعة اقتصادية</b> واتفاقية تحدد المدة والغرض. والجزء المستخدم في غير النشاط لا يحقق شرط اللزوم لتحقيق الدخل.',
+ 'الوحدة 2.2 · الفحص والربط (المادة 10 من اللائحة)'),
+S('3k8','class','M5','حصلت شركة على إعفاء «مصنع» بتقديم معلومات عن خط إنتاج غير موجود أصلاً. أي صور المادة 26 ينطبق؟',
+ ['استخدام وسائل احتيالية أو بيانات غير صحيحة للحصول على ميزة أو إعفاء (26/2)','عرقلة أعمال الهيئة (26/4)','تعمد عدم التسجيل (26/3)','مخالفة السرية (المادة 28)'],
+ 'تقديم معلومات مضللة عن النشاط <b>للحصول على إعفاء لا تتوفر شروطه</b> صورة المادة 26/2. ومثال المادة: «مصنع» بلا خط إنتاج وفّر نحو 4.5 مليون ريال.',
+ 'الوحدة 5 · الفصل 4: أساليب التهرب (المادة 26 بند 2)'),
+S('3k9','class','M5','مستشار مستقل تلقّى نحو 6 ملايين ريال خلال 3 سنوات على حسابه الشخصي من عملاء في قطر، دون تسجيل أو إقرار. أي صور المادة 26 ينطبق؟',
+ ['تعمد عدم التسجيل أو إخفاء الدخل الحقيقي (26/3)','تقديم مستندات مزورة (26/1)','عرقلة أعمال الهيئة (26/4)','لا مخالفة لأن الحساب شخصي'],
+ 'النشاط غير مسجّل والإيرادات عبر قنوات غير معلنة: <b>تعمد عدم التسجيل وإخفاء الدخل</b> (26/3). وكون الحساب شخصياً لا يغيّر طبيعة الدخل الخاضع.',
+ 'الوحدة 5 · الفصل 4: أساليب التهرب (المادة 26 بند 3)'),
+S('3k10','class','M22','رفضت الهيئة اعتراض شركة جزئياً بقرار أُخطرت به اليوم، والشركة ترى القرار خاطئاً. ما المسار الصحيح؟',
+ ['تظلم أمام لجنة التظلم خلال 30 يوماً، ثم الطعن أمام الدائرة الإدارية الاستئنافية خلال 60 يوماً من قرار اللجنة','اعتراض جديد لدى الهيئة خلال 30 يوماً','طعن مباشر أمام المحكمة دون المرور باللجنة','لا طريق للطعن بعد قرار الاعتراض'],
+ 'المسار: <b>اعتراض</b> (30 يوماً) ← <b>تظلم</b> أمام اللجنة (30 يوماً من الإخطار بقرار الاعتراض أو العلم به) ← <b>طعن قضائي</b> أمام الدائرة الإدارية الاستئنافية (60 يوماً). وتُسدَّد الضريبة خلال 30 يوماً من الإخطار بقرار الاعتراض.',
+ 'الوحدة 2.2 · الاعتراضات والتظلمات'),
+S('3k11','class','M5','باعت مجموعة مستودعاتها لشركة مرتبطة بلا موارد ولا موظفين، ثم استأجرتها في اليوم نفسه لتستمر كما كانت، وبقيت المخاطر والتشغيل لديها. ما السؤال الجوهري عند الفحص؟',
+ ['هل انتقل الأصل اقتصادياً، أم هي إعادة ترتيب قانونية فقط دون تغيير في الواقع؟','هل سُجّل العقد لدى كاتب العدل؟','هل سعر البيع أعلى من القيمة الدفترية؟','هل الشركة المشترية مسجلة في قطر؟'],
+ 'مؤشرات <b>المعاملات الصورية</b>: خطوات قانونية بلا تغيير اقتصادي، وبقاء السيطرة والمخاطر لدى الطرف الأصلي، ومالك جديد بلا موارد. فالسؤال عن <b>الانتقال الاقتصادي الحقيقي</b> لا عن الشكل.',
+ 'الوحدة 5 · الفصل 4: المعاملات الصورية'),
+
+T('3t1','calc','M22','الوحدة 2.2 · الفحص والربط: تحديد الدخل الخاضع بعد الفحص',function(){
+ var p=R(80,300)*100000,f=R(3,12)*50000,d=R(10,40)*100000,u=R(8,30)*100000,x=p+f+d+u;
+ return {q:'صافي الربح المحاسبي لشركة '+M(p)+'. وأظهر الفحص: غرامات ومخالفات مخصومة '+M(f)+'، ومصاريف بلا مستندات '+M(d)+'، وعمولات محققة لم تُسجّل '+M(u)+'. كم ضريبة الدخل بعد الفحص؟',
+ o:[M(x*0.1),M(p*0.1),M((p+f+d)*0.1),M((p-f-d+u)*0.1)],
+ ex:'كل البنود الثلاثة <b>تُضاف</b>: الغرامات غير قابلة للخصم (المادة 8)، والمصاريف بلا مستندات مرفوضة (المادة 7)، والإيرادات غير المدرجة تُضاف. الدخل الخاضع = '+F(p)+' + '+F(f)+' + '+F(d)+' + '+F(u)+' = '+F(x)+'، والضريبة × 10% = <b>'+M(x*0.1)+'</b>.'};}),
+T('3t2','calc','M22','الوحدة 2.2 · الفحص والربط (المادة 10 من اللائحة)',function(){
+ var e=R(5,20)*1000000,k=R(4,8),l=e*k,r=pick([6,7,8,9,10]),i=l*r/100,ok=3*e*r/100,x=i-ok;
+ return {q:'حقوق ملكية شركة '+M(e)+'، واقترضت من طرف مرتبط '+M(l)+' بفائدة '+r+'% سنوياً لتمويل نشاطها. كم من الفائدة السنوية لا يُقبل خصمه؟',
+ o:[M(x),M(i),M(ok),'لا شيء (صفر)'],
+ ex:'تُقبل فوائد الأطراف المرتبطة في حدود قروض <b>لا تتجاوز 3 أمثال حقوق الملكية</b>: 3 × '+F(e)+' = '+F(3*e)+'، وفائدتها '+F(ok)+'. الفائدة كلها '+F(l)+' × '+r+'% = '+F(i)+'، فلا يُقبل '+F(i)+' − '+F(ok)+' = <b>'+M(x)+'</b>.'};}),
+T('3t3','calc','M22','الوحدة 2.2 · أسعار التحويل: طريقة سعر إعادة البيع',function(){
+ var p=pick([800,900,1000,1200,1500]),m=pick([20,25,30]),ap=p*(100-m)/100,a=ap+pick([50,80,100,150]),u=R(5,20)*1000,x=(a-ap)*u;
+ return {q:'موزع في قطر يشتري أجهزة من شركة مرتبطة بسعر '+F(a)+' ريال للوحدة، ويبيعها لعملاء مستقلين بسعر '+F(p)+' ريال. وهامش الربح الإجمالي المحايد للموزعين المستقلين '+m+'% من سعر إعادة البيع، وباع '+F(u)+' وحدة. كم التعديل على الدخل؟',
+ o:[M(x),M(a*u),M(p*m/100*u),M(ap*u)],
+ ex:'سعر الشراء المحايد = '+F(p)+' × (1 − '+m+'%) = '+F(ap)+' ريال. والسعر الفعلي '+F(a)+' أعلى بـ '+F(a-ap)+' ريال للوحدة، فالتعديل = '+F(a-ap)+' × '+F(u)+' = <b>'+M(x)+'</b>.'};}),
+T('3t4','calc','M22','الوحدة 2.2 · أسعار التحويل: طريقة التكلفة مضافاً إليها هامش',function(){
+ var c=R(5,30)*1000000,m=pick([8,10,12]),al=c*(100+m)/100,ch=c*(100+pick([2,3,4,5]))/100,x=al-ch;
+ return {q:'شركة في قطر تقدّم بحثاً تعاقدياً لشركة أم بالخارج، وتكاليفها '+M(c)+'، وتقاضت '+M(ch)+'. وهامش الربح المحايد على التكلفة للشركات المستقلة المماثلة '+m+'%. كم يُضاف إلى دخلها؟',
+ o:[M(x),M(al),M(c*m/100),M(ch-c)],
+ ex:'المقابل المحايد = التكلفة × (1 + الهامش) = '+F(c)+' × '+(100+m)+'% = '+F(al)+'. والمحصّل '+F(ch)+'، فيُضاف الفرق <b>'+M(x)+'</b>. ومثال المادة: تكاليف 10 ملايين × 110% = 11 مليوناً.'};}),
+T('3t5','calc','M22','الوحدة 2.2 · أسعار التحويل: طريقة صافي هامش المعاملة',function(){
+ var s=R(30,90)*1000000,a=pick([2,3,4]),lo=pick([5,6]),hi=lo+2,md=lo+1,x=s*(md-a)/100;
+ return {q:'مصنّع تعاقدي مبيعاته '+M(s)+'، وهامش صافي ربحه التشغيلي '+a+'%. والنطاق المحايد للشركات المستقلة من '+lo+'% إلى '+hi+'% والوسيط '+md+'%. كم التعديل إذا عُدّل الهامش إلى الوسيط؟',
+ o:[M(x),M(s*(lo-a)/100),M(s*md/100),M(s*(hi-a)/100)],
+ ex:'الهامش '+a+'% <b>خارج النطاق</b> المحايد ('+lo+'% إلى '+hi+'%)، فيُعدَّل إلى الوسيط '+md+'%: '+F(s)+' × ('+md+'% − '+a+'%) = <b>'+M(x)+'</b>.'};}),
+T('3t6','calc','M22','الوحدة 2.2 · أسعار التحويل: طريقة تقسيم الأرباح',function(){
+ var rv=R(60,120)*1000000,cs=R(30,50)*1000000,pr=rv-cs,sh=pick([55,60,65,70]),x=pr*sh/100;
+ if(pr<=0) return null;
+ return {q:'منصة رقمية مشتركة إيراداتها '+M(rv)+' وتكاليفها '+M(cs)+'. الشركة (أ) في قطر تملك التقنية وفريق التطوير، والشركة (ب) بالخارج تدير التسويق ومخاطر السوق، وأعطى التحليل الوظيفي (أ) '+sh+'%. كم الربح المخصص لقطر؟',
+ o:[M(x),M(pr*(100-sh)/100),M(rv*sh/100),M(pr)],
+ ex:'الربح التشغيلي المجمع = '+F(rv)+' − '+F(cs)+' = '+F(pr)+'. ويُخصَّص لقطر حسب المساهمة: '+F(pr)+' × '+sh+'% = <b>'+M(x)+'</b>، وللخارج '+M(pr-x)+'.'};}),
+T('3t7','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 31 من القانون)',function(){
+ var e=R(4,40)*50000,pn=R(2,20)*10000,c=e*1.5+e+pn;
+ return {q:'مكلف ارتكب جريمة تهرب من ضريبة قدرها '+M(e)+'، وعليه جزاءات مالية قدرها '+M(pn)+'، وطلب التصالح. كم يسدد إجمالاً للتصالح؟',
+ o:[M(c),M(e*1.5+pn),M(e*3+e+pn),M(e+pn)],
+ ex:'التصالح مقابل: <b>نصف الحد الأقصى للغرامة</b> (الحد 3 أمثال الضريبة، فنصفه '+F(e*1.5)+') + <b>الضريبة المستحقة</b> '+F(e)+' + <b>الجزاءات المالية</b> '+F(pn)+' = <b>'+M(c)+'</b>. ويترتب عليه عدم تحريك الدعوى الجنائية أو انقضاؤها.'};}),
+T('3t8','calc','M22','الوحدة 2.2 · الفحص والربط: المصروف الرأسمالي',function(){
+ var c=R(20,90)*100000,r=pick([10,20,25]),dep=c*r/100,x=c-dep;
+ return {q:'حمّلت شركة قطع غيار بقيمة '+M(c)+' مصروفاً في السنة، وتبيّن أنها أطالت العمر الإنتاجي لخط إنتاج، ونسبة الإهلاك المقررة '+r+'% سنوياً. كم يُستبعد من مصروفات السنة؟',
+ o:[M(x),M(dep),M(c),'لا شيء (صفر)'],
+ ex:'القطع <b>مصروف رأسمالي</b> يُرسمل ويُهلك: يُقبل إهلاك السنة '+F(c)+' × '+r+'% = '+F(dep)+'، ويُستبعد '+F(c)+' − '+F(dep)+' = <b>'+M(x)+'</b>.'};}),
+T('3t9','calc','M5','الوحدة 5 · الفصل 3: دراسة حالة إعادة التكييف (المادة 33)',function(){
+ var l=R(40,120)*1000000,r=pick([8,9,10]),i=l*r/100,ac=R(2,Math.floor(i/1000000)-1)*1000000,x=i-ac;
+ if(ac<=0||x<=0) return null;
+ return {q:'تمويل من الشركة الأم '+M(l)+' بفائدة '+r+'% سنوياً، بلا ضمانات ولا جدول سداد ولا سداد خلال 3 سنوات. بعد إعادة التكييف قبلت الهيئة فوائد قدرها '+M(ac)+' فقط. كم الزيادة في الوعاء الضريبي؟',
+ o:[M(x),M(i),M(ac),M(x*0.1)],
+ ex:'الفوائد المحمّلة = '+F(l)+' × '+r+'% = '+F(i)+'. المقبول '+F(ac)+'، فيُستبعد ويُضاف للوعاء '+F(i)+' − '+F(ac)+' = <b>'+M(x)+'</b>. والضريبة الإضافية '+M(x*0.1)+' (لا الزيادة في الوعاء).'};}),
+T('3t10','calc','M5','الوحدة 5 · الفصل 7: الركيزة الثانية (مثال مبسط)',function(){
+ var inc=R(20,90)*10000000,etr=pick([8,9,10,11,12,13]),x=inc*(15-etr)/100;
+ return {q:'بصورة مبسطة ودون أي استبعادات: كيانات مجموعة كبرى في قطر حققت دخلاً وفق قواعد الركيزة الثانية '+M(inc)+'، ومعدلها الفعلي '+etr+'%. كم الضريبة التكميلية التي ترفعها إلى الحد الأدنى؟',
+ o:[M(x),M(inc*0.15),M(inc*etr/100),M(inc*0.05)],
+ ex:'الحد الأدنى للمعدل الفعلي <b>15%</b>، والفرق '+(15-etr)+'% (15% − '+etr+'%). الضريبة التكميلية = '+F(inc)+' × '+(15-etr)+'% = <b>'+M(x)+'</b>. (التطبيق الفعلي يتضمن استبعادات وتفاصيل لا يشملها هذا المثال المبسط).'};}),
+T('3t11','calc','M5','الوحدة 5 · الفصل 2: العود (المادة 29)',function(){
+ var e=R(4,40)*50000,inW=Math.random()<0.5,mo=inW?R(14,54):R(66,100);
+ var y0=2018,m0=R(0,11),d0=UD(y0,m0,1),d1=UD(y0+Math.floor((m0+mo)/12),(m0+mo)%12,1);
+ var c=inW?e*6:e*3,o2=inW?e*3:e*6;
+ return {q:'انتهى تنفيذ عقوبة مكلف في جريمة تهرب في '+DT(d0)+'، ثم ارتكب جريمة تهرب مماثلة في '+DT(d1)+' عن ضريبة قدرها '+M(e)+'. ما الحد الأقصى للغرامة؟',
+ o:[M(c),M(o2),M(e),M(e*1.5)],
+ ex:'العود: جريمة مماثلة <b>خلال 5 سنوات</b> من تمام تنفيذ العقوبة. الفاصل هنا نحو '+mo+' شهراً، '+(inW?'أي داخل المدة، فتُضاعف العقوبة: الحد 3 أمثال × 2 = <b>'+M(c)+'</b>.':'أي بعد مضي 5 سنوات، فلا عود، ويبقى الحد 3 أمثال الضريبة = <b>'+M(c)+'</b>.')};}),
+T('3t12','calc','M5','الوحدة 5 · الفصل 4: التعديلات المحاسبية غير المشروعة',function(){
+ var p=R(5,20)*1000000,pv=R(3,12)*1000000,dr=R(5,25)*1000000,x=p+pv+dr;
+ return {q:'ربح شركة المحاسبي '+M(p)+' بعد أمرين: مخصص «مطالبات قانونية محتملة» قدره '+M(pv)+' بلا دعاوى ولا مطالبات ولا دراسة قانونية، وتأجيل إيرادات أعمال مكتملة ومفوترة ومستلمة بلا نزاع قدرها '+M(dr)+'. كم الربح بعد تصحيح الأمرين؟',
+ o:[M(x),M(p+pv),M(p+dr),M(p)],
+ ex:'المخصص <b>بلا أساس</b> فيُعاد: + '+F(pv)+'. والإيراد المكتمل <b>مستحق</b> في هذه الفترة: + '+F(dr)+'. الربح المصحح = '+F(p)+' + '+F(pv)+' + '+F(dr)+' = <b>'+M(x)+'</b>. والمشكلة في غياب الأساس لا في القيد نفسه.'};}),
+T('3t13','calc','M22','الوحدة 2.2 · الفحص والربط: الربط التقديري',function(){
+ var r=R(20,60)*1000000,ex=R(8,Math.floor(r/1000000)-5)*1000000,b=r-ex;
+ if(b<=0) return null;
+ return {q:'امتنعت شركة عن تقديم إقرارها سنتين ولا تملك دفاتر منتظمة. قدّرت الهيئة إيراداتها من العقود والتحويلات البنكية وبيانات الجمارك بـ '+M(r)+'، وقبلت مصاريف تقديرية '+M(ex)+'. كم الضريبة على الوعاء المقدّر؟',
+ o:[M(b*0.1),M(r*0.1),M(b),M(ex*0.1)],
+ ex:'<b>ربط تقديري</b> لغياب الإقرار والدفاتر: الوعاء = '+F(r)+' − '+F(ex)+' = '+F(b)+'، والضريبة × 10% = <b>'+M(b*0.1)+'</b>. من لا يقدّم أرقامه، تُقدَّر أرقامه عنه.'};}),
+T('3t14','calc','M22','الوحدة 2.2 · الجزاءات والعقوبات (المادة 24 من القانون)',function(){
+ var d=R(65,120),t=R(10,60)*10000,m=Math.ceil(d/30),late=d*500,pay=t*0.02*m,c=late+pay;
+ return {q:'تأخرت شركة '+d+' يوماً في تقديم إقرارها، وسدّدت معه ضريبتها البالغة '+M(t)+' بعد موعدها بالمدة نفسها، وتُحسب '+m+' أشهر (كل شهر أو جزء منه). كم مجموع جزاءي التأخير؟',
+ o:[M(c),M(late),M(pay),M(late+t*0.02)],
+ ex:'جزاء تأخير الإقرار: '+d+' × 500 = '+F(late)+' (دون حد 180,000). وجزاء تأخير السداد: 2% × '+m+' × '+F(t)+' = '+F(pay)+'. المجموع <b>'+M(c)+'</b>.'};})
+];
+
+var LEVELS=[
+ {n:1,name:'المستوى الأول',tag:'أساسي',desc:'المواعيد والمدد والتعاريف الأساسية، وأنواع الفحص والربط والجزاءات، وحسابات بسيطة من خطوة واحدة.',bank:B1,quota:{calc:4,concept:6,class:5}},
+ {n:2,name:'المستوى الثاني',tag:'متوسط',desc:'تطبيق الإجراءات والجزاءات على حالات عملية، والتمييز بين التخطيط والتجنب والتهرب، وحسابات من خطوتين.',bank:B2,quota:{calc:4,concept:6,class:5}},
+ {n:3,name:'المستوى الثالث',tag:'متقدم',desc:'حالات مركّبة في الفحص وأسعار التحويل وإعادة التوصيف وتقييم المخاطر، وحسابات بعدة خطوات.',bank:B3,quota:{calc:7,concept:3,class:5}}
+];
+
+/* ================= GUIDE ================= */
+var FOCUS=[
+ ['الامتثال تقويم: احفظ المواعيد','60 يوماً للتسجيل من أسبق التواريخ، و30 يوماً للإخطار بأي تغيير، و4 أشهر للإقرار ولو كان المكلف معفى، وتمديد حتى 4 أشهر بطلب قبل 60 يوماً، و10 سنوات لحفظ المستندات، و5 سنوات حداً لتعديل الإقرار بما يخفّض الضريبة.','سنة ضريبية تنتهي في 30 يونيو: آخر موعد للإقرار 31 أكتوبر من السنة نفسها.'],
+ ['الأرقام التي لا تُنسى',[['60 يوماً','التسجيل'],['4 أشهر','الإقرار السنوي'],['10 سنوات','حفظ المستندات'],['500 ريال يومياً','تأخير الإقرار، بحد 180,000'],['2% شهرياً','تأخير السداد أو التوريد'],['50%','معلومات خاطئة خفّضت الضريبة'],['30 يوماً','الاعتراض، ومثلها للتظلم'],['60 يوماً','بت الهيئة، والطعن القضائي'],['3 أمثال','حقوق الملكية: حد قروض الأطراف المرتبطة'],['3%','حد عمولات وكلاء الشركات الأجنبية'],['سنة · 3 أمثال','حبس وغرامة جرائم المادة 26'],['5 سنوات','مدة العود'],['10 ملايين','حد التصريح بالتسعير التحويلي'],['15%','الحد الأدنى في الركيزة الثانية']],'تأخير إقرار 90 يوماً: 90 × 500 = 45,000 ريال. ومعلومات خاطئة خفّضت الضريبة 1.2 مليون: جزاء 600,000.'],
+ ['ثلاثة أنواع للربط','بناءً على الإقرار إذا كانت البيانات واضحة وكافية، ومعدل إذا عدّل الفحص الإقرار، وتقديري إذا غاب الإقرار أو المستندات. والقرار مسبّب دائماً، وتجوز إعادة الربط عند ظهور معلومات جديدة مؤثرة.','شركة لم تقدّم إقرارها سنتين: قدّرت الهيئة إيراداتها 38 مليوناً ومصاريفها 21 مليوناً، فالوعاء المقدّر 17 مليوناً.'],
+ ['الفحص يبحث عن الدليل','الإيرادات تُطابق بالحسابات البنكية والعقود، والمصروف يحتاج عقداً وتقارير ودليل تنفيذ ومنفعة. والديون المعدومة بعد 24 شهراً مع مخصص وإجراءات تحصيل، والمصروف الذي يطيل عمر الأصل يُرسمل.','4.8 مليون «استشارات» لشركة مرتبطة بلا اتفاقية ولا تقارير: استُبعدت كلها.'],
+ ['سلّم الجزاءات من الإجراء إلى الجريمة','جزاءات ثابتة على الإجراءات، ثم جزاءات مرتبطة بمبلغ الضريبة، ثم عقوبات جنائية للتهرب (المادة 26). والجزاء لا يغني أبداً عن سداد أصل الضريبة، والإعفاء منه حتى 500,000 لرئيس الهيئة وما زاد لوزير المالية.','دفعات 4.8 مليون لغير مقيم دون استقطاع: جزاء يعادل الضريبة 240,000، إضافة إلى جزاء التأخير.'],
+ ['مسار النزاع ومدده','اعتراض خلال 30 يوماً يوقف التنفيذ، وتبت الهيئة خلال 60 يوماً والسكوت رفض ضمني، ثم تظلم أمام اللجنة خلال 30 يوماً لا يوقف التنفيذ تلقائياً، ثم طعن أمام الدائرة الإدارية الاستئنافية خلال 60 يوماً.','اعتراض بلا مستندات فرصه محدودة. أما من قدّم العقود والفواتير وتقارير التنفيذ فقُبل جزء من اعتراضه.'],
+ ['أسعار التحويل: التحليل الوظيفي أولاً','الوظائف والمخاطر والأصول تحدد نصيب كل طرف من الربح، ثم تُختار الطريقة: CUP للسلع ذات السعر السوقي، وResale للموزعين، وCost Plus للخدمات التعاقدية، وTNMM لصافي الهامش، وProfit Split للمساهمات الفريدة. والنتيجة نطاق لا سعر واحد.','موزع يشتري بـ 800 ويبيع بـ 1,000 والهامش المحايد 30%: السعر المحايد 700، والزيادة 100 للوحدة.'],
+ ['الوسيلة تحدد المشروعية','التخطيط مشروع بنشاط حقيقي وغرض تجاري وإفصاح كامل، والتجنب يلتزم بالشكل ويخالف غاية المشرّع، والتهرب إخفاء أو بيانات غير صحيحة. ووجود وفر ضريبي وحده لا يعني تجنباً.','مصنع في منطقة حوافز يعمل فعلاً: تخطيط. وتابعة بلا موظفين تتلقى أرباح المجموعة: تجنب. وإخفاء مبيعات نقدية: تهرب.'],
+ ['لا جريمة بلا أركانها','الركن الشرعي (نص يجرّم)، والمادي (فعل أو امتناع)، والمعنوي (علم وإرادة). والخطأ غير العمدي غرامة إدارية، والتهرب بقصد جنائي حبس حتى سنة وغرامة حتى 3 أمثال الضريبة، وتُضاعف في العود خلال 5 سنوات.','منع مفتشي الهيئة من دخول المنشأة رغم التفويض: جريمة عرقلة وفق المادة 26/4.'],
+ ['الجوهر قبل اسم العقد','اسأل: ما الذي حدث فعلاً؟ ومن تحمّل المخاطر؟ ومن استفاد؟ وما الغرض التجاري؟ والهيئة تعيد تكييف المعاملة وفق المادة 33، وتطبق القواعد العامة لمكافحة التجنب على الترتيبات المصطنعة. والمحاسبي ليس الضريبي بالضرورة.','«قرض» 80 مليوناً بلا ضمانات ولا جدول سداد وحقوق ملكية 12 مليوناً: أقرب إلى مساهمة رأسمالية، فاستُبعد 4.2 مليون من فوائده.'],
+ ['المؤشر سؤال لا حكم','الشك المهني خمس خطوات: رصد المؤشرات، والتحقق من الأدلة، والمقارنة بالواقع، وتقييم المخاطر، واتخاذ القرار. والمؤشر الواحد لا يكفي للجزم، وغيابه لا يعني غياب المخاطر.','أرباح بين 18 و22 مليوناً ثم 1.5 مليون: لم يُفترض خطأ، وتبيّن أن السبب مصروفات استثنائية لإعادة هيكلة.'],
+ ['قيّم المخاطر ثم استجب بقدرها','خمسة عوامل: حجم الأثر، وعدم اليقين، والتعقيد، واحتمال المراجعة، وقوة الأدلة. ثم سلّم من أربعة مستويات: معلومات إضافية، فتعزيز الملف، فإعادة تقييم المعالجة، فرأي متخصص. والهدف خطر مفهوم يمكن الدفاع عنه، لا صفر مخاطر.','خصم 12 مليوناً لشركة مرتبطة بالخارج: خطر مرتفع يستلزم تحليلاً وتعزيز الملف، دون رفض تلقائي.'],
+ ['الأدوات الوقائية والدولية','نحو 90 اتفاقية لتجنب الازدواج، والتصريح بالتسعير التحويلي عند إيرادات أو أصول أكثر من 10 ملايين مع طرف مرتبط، وملفات التوثيق الثلاثة، وتبادل المعلومات (عند الطلب، وعفوي، وتلقائي)، والركيزة الثانية بحد أدنى 15%.','إذا كان المعدل الفعلي لمجموعة كبرى في قطر 10%، نشأت ضريبة تكميلية ترفعه إلى 15%.']
+];
+var TERMS=[
+ ['الامتثال الضريبي','M22','التزام المكلف بالتسجيل، وتقديم الإقرارات، والسداد، والاحتفاظ بالسجلات، والإخطار بالتغييرات والعقود.','شركة تسجّل خلال 60 يوماً وتقدّم إقرارها خلال 4 أشهر وتحفظ مستنداتها 10 سنوات.'],
+ ['البطاقة الضريبية','M22','بطاقة واحدة لكل ملزم بالتسجيل، فيها الاسم والرقم الضريبي والسجل التجاري والفروع، ولا تُصدر لغير المقيم بلا منشأة دائمة.','فرع لشركة أجنبية في قطر يحصل على بطاقة، ومورّد أجنبي بلا منشأة لا يحصل عليها.'],
+ ['الإقرار المعدل','M22','إقرار يصحح خطأً أو سهواً في الإقرار الأصلي ويحل محله، ولا يُقدَّم لتخفيض الضريبة بعد الربط أو بعد 5 سنوات.','شركة اكتشفت إيراداً لم تُدرجه فقدّمت إقراراً معدلاً قبل الفحص.'],
+ ['الإخطار بالعقود','M22','إبلاغ الهيئة بالعقود خلال 30 يوماً: مع غير المقيمين بلا منشأة دائماً، والخدمات من 200,000، والمقاولات والتوريد من 500,000.','عقد توريد بقيمة 650,000 ريال مع شركة مقيمة يُبلَّغ خلال 30 يوماً.'],
+ ['الفحص الضريبي','M22','إجراء رقابي تتحقق به الهيئة من صحة الإقرارات والبيانات، ويكون شاملاً أو محدوداً لبند أو بالعينة.','فحص محدود لمصاريف التسويق قد يتسع إلى شامل إذا ظهرت فروقات في الإيرادات.'],
+ ['الربط المعدل','M22','تعديل الهيئة للإقرار بنتائج الفحص، باستبعاد مصاريف أو إضافة إيرادات أو إعادة توصيف معاملة.','ربح محاسبي 24.5 مليون أصبح وعاءً 29.25 مليون بعد الفحص.'],
+ ['الربط التقديري','M22','تقدير الهيئة للضريبة عند غياب الإقرار أو المستندات أو عدم كفاية السجلات، من البيانات المتاحة وحالات المثل.','إيرادات مقدّرة من التحويلات البنكية وبيانات الجمارك.'],
+ ['إعادة الربط','M22','ربط جديد لفترة سبق ربطها عند ظهور معلومات جديدة مؤثرة (المادة 15).','ظهور عقود لم يُفصح عنها بعد إصدار الربط الأول.'],
+ ['المصروف الرأسمالي','M22','إنفاق يزيد قيمة الأصل أو عمره أو كفاءته، فيُرسمل ويُهلك ولا يُخصم دفعة واحدة.','قطع غيار 7.2 مليون أطالت عمر خط إنتاج: يُقبل إهلاك 720 ألفاً فقط.'],
+ ['الدين المعدوم','M22','دين تعذر تحصيله، ويُقبل خصمه إذا سبق إدراجه إيراداً ومضى 24 شهراً وكُوّن له مخصص واتُّخذت إجراءات تحصيل.','شطب 1.85 مليون دون أي إجراء قانوني: رُفض.'],
+ ['الجزاء المالي','M22','جزاء إداري يوقعه رئيس الهيئة أو من يفوضه عند الإخلال بالالتزامات، وليس جريمة، ولا يغني عن سداد أصل الضريبة.','غرامة تأخير الإقرار 500 ريال عن كل يوم، بحد 180,000.'],
+ ['التصالح','M22','إنهاء الدعوى في جرائم المادتين 26 و27 مقابل نصف الحد الأقصى للغرامة مع الضريبة المستحقة والجزاءات.','ضريبة متهرب منها مليون: نصف الحد 1.5 مليون + المليون + الجزاءات.'],
+ ['الاعتراض الضريبي','M22','طلب إعادة النظر في قرار الربط لدى الهيئة خلال 30 يوماً من الإخطار، ويوقف التنفيذ حتى البت.','شركة رُفض جزء من مصاريفها فاعترضت بالعقود والفواتير وتقارير التنفيذ.'],
+ ['الرفض الضمني','M22','مضي 60 يوماً على الاعتراض دون رد من الهيئة، فيُعامل كرفض ويفتح باب التظلم.','اعتراض قُدّم في 1 مارس ولم يُرد عليه حتى مايو.'],
+ ['لجنة التظلم الضريبي','M22','لجنة مستقلة يرأسها قاضٍ من محكمة الاستئناف، وفق قرار مجلس الوزراء 17 لسنة 2020، ولها تخفيض الجزاءات.','تظلم يُعرض على رئيسها خلال 3 أيام وتُحدَّد جلسته خلال 7 أيام.'],
+ ['مبدأ المنافسة الكاملة','M22','أن تتم معاملات الأطراف المرتبطة بالشروط والأسعار التي يتفق عليها مستقلون في ظروف مماثلة.','قرض من الشركة الأم بفائدة أعلى من السوق يُعدَّل إلى السعر المحايد.'],
+ ['النطاق المحايد','M22','مدى من الأسعار أو الهوامش المقبولة يُستخرج من شركات مستقلة مقارنة، بدل سعر واحد.','نطاق 6% إلى 8% والوسيط 7%: هامش 3% خارج النطاق فيُعدَّل.'],
+ ['التحليل الوظيفي','M22','تحليل الوظائف التي يؤديها كل طرف والمخاطر التي يتحملها والأصول التي يستخدمها، ويسبق اختيار الطريقة.','شركة تملك التقنية وفريق التطوير تستحق 65% من ربح المنصة المشتركة.'],
+ ['ملفات التوثيق','M22','الملف الرئيسي لصورة المجموعة، والملف المحلي لمعاملات الكيان القطري، والتقرير لكل دولة لتوزيع الأرباح والضرائب.','CbCR يكشف أرباحاً كبيرة في دولة منخفضة الضريبة بلا نشاط فعلي.'],
+ ['التخطيط الضريبي','M5','تنظيم مشروع للأنشطة والمعاملات لتحقيق الكفاءة الضريبية والاستفادة من الحوافز التي يتيحها القانون.','اختيار موقع مصنع حقيقي في منطقة تمنح حوافز قانونية.'],
+ ['التجنب الضريبي','M5','ترتيبات قانونية هدفها الرئيسي ميزة ضريبية لم يقصدها المشرّع، مع الالتزام بالشكل القانوني.','تابعة في دولة منخفضة الضريبة بلا موظفين تُحوَّل إليها الأرباح.'],
+ ['التهرب الضريبي','M5','إخفاء بيانات أو تقديم معلومات غير صحيحة بقصد عدم سداد الضريبة كلياً أو جزئياً، خلافاً للقانون.','إقرار على 18 مليوناً بعد استبعاد مبيعات نقدية من 25 مليوناً.'],
+ ['الجريمة الضريبية','M5','فعل أو امتناع عمدي يجرّمه القانون بقصد التهرب أو التخفيض أو ميزة غير مستحقة، وهي أوسع من التهرب.','عرقلة موظفي الهيئة ومخالفة السرية جرائم إلى جانب التهرب.'],
+ ['أركان الجريمة','M5','الركن الشرعي (نص يجرّم)، والمادي (فعل أو امتناع)، والمعنوي (العلم والإرادة).','خطأ بجهل مشروع لا يقيم الركن المعنوي، فيرتب غرامة إدارية فقط.'],
+ ['العود','M5','ارتكاب جريمة مماثلة خلال 5 سنوات من تمام تنفيذ العقوبة أو سقوطها، فتُضاعف العقوبة (المادة 29).','جريمة جديدة بعد 3 سنوات من انتهاء العقوبة: عود.'],
+ ['المسؤولية التضامنية','M5','مسؤولية أشخاص مع المكلف عن المبالغ المستحقة، كالمتنازل والمتنازل إليه والشركاء وممثل غير المقيم (المادة 27).','الشريك في شركة تضامن يُسأل مع الشركة عن الضريبة المتهرب منها.'],
+ ['القواعد العامة لمكافحة التجنب (GAAR)','M5','أداة تمنع الميزة الضريبية عن ترتيب صُمم أساساً للحصول عليها دون مبرر تجاري حقيقي.','رسوم 6% لشركة «خدمات استراتيجية» بلا مخرجات: رفض الخصم وإعادة التوصيف.'],
+ ['معيار الغرض الرئيسي (PPT)','M5','هل كانت الميزة الضريبية أحد الأغراض الرئيسية للترتيب؟','نقل علامة طُوّرت 12 عاماً في قطر ثم دفع 18 مليوناً سنوياً لاستخدامها.'],
+ ['إعادة تكييف المعاملة','M5','إعادة الهيئة وصف المعاملة وفق حقيقتها الاقتصادية إذا لم يعكس شكلها القانوني واقعها (المادة 33).','«قرض» بخصائص رأس المال يُعامل مساهمة رأسمالية.'],
+ ['المعاملات الصورية','M5','معاملات تُوثَّق بصورة تخالف حقيقتها أو بلا أثر اقتصادي، فتُتجاهل أو يُطعن فيها.','بيع مستودعات واستئجارها في اليوم نفسه دون أي تغيير في التشغيل.'],
+ ['تحليل FAR','M5','الوظائف والأصول والمخاطر لكل طرف، للحكم على تناسب الأرباح معها.','شركة علامة تجارية بلا موظفين لا تستحق رسوماً كبيرة.'],
+ ['الاحتيال في التقارير المالية','M5','تحريف متعمد للمعلومات المالية للتأثير في النتائج أو المركز المالي، غالباً من الإدارة العليا.','اعتراف بإيراد 18 مليوناً لعقد ما زال قيد التنفيذ.'],
+ ['اختلاس الأصول','M5','استيلاء على أموال المنشأة أو مواردها لمنفعة شخصية، ويرتبط بضعف الرقابة الداخلية.','مورد وهمي حسابه لموظف تلقّى 5.6 مليون في 4 سنوات.'],
+ ['الشك المهني','M5','تقييم موضوعي نقدي للمعلومات دون افتراض مسبق بصحتها أو خطئها، وعدم قبولها دون أدلة كافية.','عدم قبول «ظروف السوق» تفسيراً لانخفاض الأرباح دون تحليل.'],
+ ['المؤشرات التحذيرية','M5','علامات قد تشير إلى مخاطر تستوجب الدراسة، لا دليل مخالفة، وقيمتها في سياقها.','مدفوعات ضخمة لأطراف مرتبطة في ولايات منخفضة الضريبة: مؤشر مرتفع.'],
+ ['سلّم الاستجابة','M5','تدرّج الإجراء بحسب الخطر: معلومات إضافية، ثم تعزيز الملف، ثم إعادة تقييم المعالجة، ثم رأي متخصص.','معاملة بلا سوابق تمس عدة أنظمة: المستوى الرابع.'],
+ ['التصريح بالتسعير التحويلي','M5','نموذج يُفصح فيه عن إجمالي المعاملات المرتبطة والطريقة الرئيسية، عند إيرادات أو أصول أكثر من 10 ملايين ومعاملات مع طرف مرتبط.','خدمات 120 مليوناً لطرف في الإمارات تُفصح بإجماليها لا بكل عقد.'],
+ ['تبادل المعلومات','M5','عند الطلب لمكلف محدد، أو عفوي بمبادرة الدولة، أو تلقائي منتظم مثل CRS وCbCR وFATCA.','حساب مصرفي أجنبي لمكلف قطري قد يصل للهيئة عبر CRS.'],
+ ['الركيزة الثانية','M5','حد أدنى للمعدل الفعلي 15% على المجموعات بإيرادات 750 مليون يورو، عبر QDMTT في قطر وقاعدة IIR على الشركات الأم.','معدل فعلي 10%: ضريبة تكميلية تغطي الفرق 5%.'],
+ ['مشروع BEPS','M5','مشروع OECD ومجموعة العشرين (2013) من 15 إجراءً لمواجهة تآكل الوعاء ونقل الأرباح.','الإجراء 13 للتوثيق وCbCR، والإجراء 15 للأداة متعددة الأطراف.']
+];
+
+var UNITL={M22:'الوحدة 2.2',M5:'الوحدة 5',MB:'الوحدتان 2.2 و5'};
+var LAWS=[
+ {k:'قانون',u:'MB',t:'قانون الضريبة على الدخل رقم 24 لسنة 2018 وتعديلاته',d:'أحكام الامتثال والربط والجزاءات والجرائم والتصالح ومكافحة التجنب.',a:[
+  ['المادة 11','الإقرار ولو كان المكلف معفى','يلتزم المكلف بتقديم الإقرار عن دخله الخاضع لكل فترة ضريبية على النموذج المعتمد، ولو كان مستفيداً من إعفاء.','شركة معفاة كلياً تقدّم إقرارها لتثبت استمرار شروط الإعفاء.'],
+  ['المادة 13','الإخطار بالعقود','تلتزم جهات محددة بإخطار الهيئة بعقودها خلال 30 يوماً من الإبرام أو من طلب الهيئة، وجزاء المخالفة 10,000 ريال، والجهات الحكومية مستثناة من الجزاء.','عقد خدمات بقيمة 250,000 ريال مع شركة مقيمة يُبلَّغ خلال 30 يوماً.'],
+  ['المادة 14','الربط الضريبي','تصدر الهيئة قرار الربط بناءً على الإقرار، أو تعدّله بنتائج الفحص (ربط معدل)، أو تقدّره عند غياب الإقرار أو المستندات.','استبعاد مصاريف بلا مستندات وإصدار ربط معدل.'],
+  ['المادة 15','إعادة الربط','تجوز إعادة الربط لفترة سبق ربطها عند ظهور معلومات جديدة مؤثرة.','ظهور إيرادات لم يُفصح عنها بعد إصدار الربط الأول.'],
+  ['المادة 24','الجزاءات المالية','تأخير الإقرار 500 ريال يومياً بحد 180,000، والتسجيل أو الإخطار 20,000، والدفاتر والمستندات 30,000، وتأخير السداد 2% شهرياً بحد الضريبة، وعدم الاستقطاع جزاء يعادل الضريبة، والمعلومات الخاطئة 50% من الضريبة غير المدفوعة، والوثيقة 200 ريال بحد 72,000.','تأخير 90 يوماً: 45,000 ريال. ومعلومات خاطئة خفّضت الضريبة 1.2 مليون: 600,000.'],
+  ['المادة 25','الإعفاء من الجزاءات','يجوز الإعفاء من الجزاءات كلياً أو جزئياً بطلب مسبب بعد سداد أصل الضريبة: حتى 500,000 لرئيس الهيئة، وما زاد لوزير المالية.','طلب إعفاء من 700,000 يُعرض على وزير المالية.'],
+  ['المادة 26','الجرائم الضريبية','مستندات مزورة أو صورية، أو وسائل احتيالية للحصول على خصم أو إعفاء، أو تعمد عدم التسجيل أو إخفاء الدخل، أو عرقلة موظفي الهيئة. العقوبة حبس لا يجاوز سنة وغرامة لا تزيد على 3 أمثال الضريبة، أو إحداهما.','فواتير شراء 9 ملايين من مورد بلا نشاط: تهرب بمستندات صورية.'],
+  ['المادة 27','المسؤولية التضامنية','يُسأل بالتضامن مع المكلف كل من شارك عمداً، كالمتنازل والمتنازل إليه، والشركاء في شركات الأشخاص، وممثل غير المقيم وموكله.','ممثل شركة غير مقيمة يُسأل معها عن الضريبة المستحقة.'],
+  ['المادة 28','مخالفة السرية','مخالفة أحكام المادة 16 الخاصة بالسرية: حبس حتى 6 أشهر وغرامة حتى 50,000 ريال، أو إحداهما.','موظف أفشى بيانات مكلف اطلع عليها بحكم عمله.'],
+  ['المادة 29','العود','تُضاعف العقوبة إذا ارتُكبت جريمة مماثلة خلال 5 سنوات من تمام تنفيذ العقوبة أو سقوطها.','جريمة مماثلة بعد 4 سنوات من انتهاء العقوبة: حد الغرامة 6 أمثال الضريبة.'],
+  ['المادة 30','تحريك الدعوى الجنائية','لا تُحرَّك الدعوى عن جرائم المادتين 26 و27 إلا بطلب كتابي من رئيس الهيئة.','اكتشاف تهرب في الفحص لا يعني تحريك الدعوى تلقائياً.'],
+  ['المادة 31','التصالح','يجوز التصالح في جرائم المادتين 26 و27 مقابل نصف الحد الأقصى للغرامة مع الضريبة المستحقة والجزاءات، فلا تُحرَّك الدعوى أو تنقضي.','ضريبة متهرب منها 400,000: يسدد 600,000 + 400,000 + الجزاءات.'],
+  ['المادة 32','مأمورو الضبط القضائي','موظفون بالهيئة يخوّلهم النائب العام صفة الضبط القضائي، فيضبطون المخالفات ويدخلون أماكن النشاط.','مأمور ضبط يدخل مستودعاً لمعاينة سجلات نشاط غير مسجّل.'],
+  ['المادة 33','مكافحة التجنب وإعادة التكييف','للهيئة أن تنظر إلى جوهر المعاملة، فتعيد تكييفها وتطبق سعر السوق وتعدّل الضريبة إذا كان من أهدافها الأساسية تجنب الضريبة.','«قرض» بلا ضمانات ولا سداد يُعاد تكييفه مساهمة رأسمالية.']]},
+ {k:'لائحة',u:'MB',t:'اللائحة التنفيذية لقانون الضريبة على الدخل',d:'صدرت بقرار مجلس الوزراء رقم 39 لسنة 2019، وتفصّل المواعيد وشروط الخصم والتوثيق.',a:[
+  ['المادة 6','مصاريف الدخل المعفى','لا تُخصم المصاريف المرتبطة بالدخل المعفى، والمشتركة تُوزَّع بنسبة الإيراد المعفى إلى إجمالي الإيرادات.','مصاريف مشتركة 4.8 مليون × 6 ÷ 24 = 1.2 مليون تُستبعد.'],
+  ['المادة 10','فوائد الأطراف المرتبطة','تُقبل في حدود قروض لا تتجاوز 3 أمثال حقوق الملكية، مع منفعة اقتصادية واتفاقية تحدد المدة والغرض.','حقوق ملكية 10 ملايين: يُقبل فوائد قروض حتى 30 مليوناً.'],
+  ['المادة 12','الديون المعدومة','يُقبل خصم الدين إذا سبق إدراجه إيراداً، ومضى 24 شهراً على استحقاقه، وكُوّن له مخصص، واتُّخذت إجراءات تحصيله.','دين شُطب بعد سنة واحدة دون مطالبة: يُرفض.'],
+  ['المادة 20','عمولات الوكلاء','تُقبل عمولات وكلاء الشركات الأجنبية في حدود 3% من الإيراد الفعلي للنشاط.','إيراد 120 مليوناً: حد العمولة 3.6 مليون.'],
+  ['المادة 25','التسجيل','التسجيل خلال 60 يوماً من أسبق: موافقة بدء النشاط، أو القيد في السجل التجاري، أو أول يوم لتحقق الدخل، وللهيئة التسجيل من تلقاء نفسها.','سجل تجاري في 1 فبراير ونشاط بدأ في 1 مارس: المهلة من 1 فبراير.'],
+  ['المادة 27','الإخطار بالتغيير','الإخطار بأي تغيير يؤثر على الالتزامات خلال 30 يوماً، والتغيير الذي يخفّض الضريبة لا يُعتد به إلا من تاريخ الإخطار.','تغيير الملكية أو النشاط أو العنوان أو الفروع.'],
+  ['المادة 29','الإقرار السنوي','الإقرار خلال 4 أشهر من نهاية السنة الضريبية، والورثة خلال 6 أشهر من الوفاة، وإقرار الأرباح الرأسمالية خلال 30 يوماً.','سنة تنتهي 30 يونيو: الإقرار حتى 31 أكتوبر.'],
+  ['المادة 30','تمديد مهلة الإقرار','تمديد لا يزيد على 4 أشهر بطلب مسبب يُقدَّم قبل 60 يوماً على الأقل من الموعد، ولا يسري إلا بموافقة الهيئة.','موعد الإقرار 30 أبريل: يُقدَّم الطلب قبله بـ 60 يوماً على الأقل، أي في حدود 1 مارس.'],
+  ['المادة 31','تعديل الإقرار','لا يُعدَّل الإقرار لتخفيض الضريبة بعد صدور الربط أو بعد 5 سنوات من سنة تقديم الإقرار الأصلي، والمعدل يحل محل الأصلي.','تعديل بعد صدور قرار الربط: غير مقبول.'],
+  ['المادة 41','تسبيب قرار الربط','يجب أن يبيّن قرار الربط الأسس والبيانات والتعديلات حتى يتمكن المكلف من الاعتراض.','قرار يذكر استبعاد 3.2 مليون مخصص قضية وسببه.'],
+  ['المادة 56','التصريح بالتسعير التحويلي','يُلزم به من تتجاوز إيراداته أو أصوله 10 ملايين ريال وله معاملات مع أطراف مرتبطة، ويُفصح عن إجمالي كل نوع وعن الطريقة الرئيسية.','80% من المعاملات بطريقة CUP: تُذكر CUP طريقةً رئيسية.']]},
+ {k:'قانون',u:'M5',t:'قانون الضريبة الانتقائية رقم 25 لسنة 2018',d:'جرائم الضريبة الانتقائية وعقوباتها ومسؤولية الشخص المعنوي.',a:[
+  ['المادة 18','الأفعال المجرّمة وعقوبتها','منها عدم طلب التسجيل لأكثر من 90 يوماً بعد المدة القانونية، وعدم تقديم الإقرار لأكثر من سنة، وتداول السلع دون سداد الضريبة. العقوبة حبس حتى سنة وغرامة حتى 3 أمثال الضريبة، أو إحداهما، مع مصادرة السلع.','مستورد مشروبات طاقة لم يسجّل بعد 120 يوماً من انتهاء المدة: جريمة.'],
+  ['المادة 19','مخالفة الختم الضريبي','حبس لا يجاوز 6 أشهر وغرامة لا تزيد على 50,000 ريال، أو إحداهما.','بيع علب سجائر دون العلامة الضريبية المطلوبة.'],
+  ['المادتان 20 و21','الشخص المعنوي والجمارك','مسؤولية الشخص المعنوي والمسؤول عن الإدارة الفعلية متى علم أو أسهم إهماله، وجرائم الاستيراد تخضع لقانون الجمارك.','مدير أهمل الرقابة فوقع التهرب: يُسأل.']]},
+ {k:'الدستور',u:'M5',t:'الدستور الدائم لدولة قطر',d:'أساس مبدأ الشرعية الجنائية.',a:[
+  ['المادة 40','لا جريمة ولا عقوبة إلا بنص','الركن الشرعي للجريمة الضريبية: لا يُعاقب على فعل لم يجرّمه نص قانوني.','لا يُعد الفعل جريمة ضريبية ما لم يرد في المادة 26 أو نص آخر.']]},
+ {k:'قرار',u:'M22',t:'قرار مجلس الوزراء رقم 17 لسنة 2020',d:'ينظم لجنة التظلم الضريبي وإجراءاتها.',a:[
+  ['لجنة التظلم','التشكيل والصلاحيات','يرأسها قاضٍ من محكمة الاستئناف وأعضاؤها من جهات مستقلة، ولها تخفيض الجزاءات، وقرارها مسبّب ويُطعن فيه أمام الدائرة الإدارية الاستئنافية خلال 60 يوماً.','شركة رُفض اعتراضها تتظلم خلال 30 يوماً من الإخطار.'],
+  ['الإجراءات','المدد أمام اللجنة','يُعرض التظلم على الرئيس خلال 3 أيام، وتُحدَّد جلسة خلال 7 أيام، ويُخطر الطرفان قبلها بـ 15 يوماً، والمستند الأجنبي بترجمة معتمدة.','تظلم قُيّد يوم الأحد يُعرض على الرئيس حتى الأربعاء.']]},
+ {k:'قرارات',u:'M5',t:'قرار رئيس الهيئة رقم 4 لسنة 2020 وتشريعات الركيزة الثانية',d:'التوثيق والتصريح بالتسعير التحويلي، والضريبة الدنيا العالمية.',a:[
+  ['قرار 4 لسنة 2020','التصريح والملفان','ينظم التصريح بالتسعير التحويلي والملف الرئيسي والملف المحلي، مع المادتين 59 و60 من اللائحة.','مجموعة دولية تقدّم الملف الرئيسي مع الإقرار أو عند الطلب.'],
+  ['القانون 22 لسنة 2024','الركيزة الثانية','عدّل قانون الدخل لتطبيق حد أدنى 15% بآليتي QDMTT وIIR، مع قرار مجلس الوزراء 2 لسنة 2026، للفترات من 1 يناير 2025.','مجموعة إيراداتها 750 مليون يورو في سنتين من 4 سابقة تخضع للقواعد.']]},
+ {k:'معايير دولية',u:'M5',t:'المعايير الدولية لمكافحة التهرب والتجنب',d:'أطر منظمة التعاون الاقتصادي والتنمية ومجموعة العشرين.',a:[
+  ['BEPS','15 إجراءً (2013)','مواجهة تآكل الوعاء ونقل الأرباح: الاقتصاد الرقمي، والهياكل الهجينة، والفوائد، وإساءة المعاهدات، والمنشأة الدائمة، وأسعار التحويل، والتوثيق، وفض النزاعات، والأداة متعددة الأطراف.','الإجراء 13: توثيق أسعار التحويل وتقارير CbCR.'],
+  ['المبادئ العشرة','مكافحة الجرائم الضريبية','التجريم، والاستراتيجية، وصلاحيات التحقيق، والتجميد والضبط والمصادرة، والهيكل التنظيمي، والموارد، والجريمة الأصلية لغسل الأموال، والتعاون الوطني، والتعاون الدولي، وحماية حقوق المشتبه بهم.','المصادرة استيلاء نهائي بعد الحكم، والتجميد تعليق مؤقت.'],
+  ['CRS وFATCA','التبادل التلقائي','CRS لتبادل معلومات الحسابات المالية لغير المقيمين بين الدول، وFATCA لإبلاغ الولايات المتحدة عن حسابات الأشخاص الأمريكيين.','حساب مصرفي لمكلف قطري في دولة أخرى يُبلَّغ عنه للهيئة.']]}
+];
+function renderLaws(){
+ var box=$('laws'); box.innerHTML='';
+ LAWS.forEach(function(law,li){
+  var el=document.createElement('article'); el.className='law';
+  var pid='lawp'+li;
+  el.innerHTML='<div class="lawh"><span class="art">'+esc(law.k)+'</span><h3>'+esc(law.t)+'</h3><span class="tt src">'+UNITL[law.u]+'</span></div>'+
+   '<p class="lawd">'+esc(law.d)+'</p>'+
+   '<div class="chips" role="group" aria-label="'+esc(law.t)+'">'+law.a.map(function(a,i){return '<button type="button" class="chip" aria-expanded="false" aria-controls="'+pid+'" data-i="'+i+'"><b>'+esc(a[0])+'</b><span>'+esc(a[1])+'</span></button>';}).join('')+'</div>'+
+   '<div class="artpanel" id="'+pid+'" hidden></div>';
+  var panel=el.querySelector('.artpanel'), chips=el.querySelectorAll('.chip');
+  [].forEach.call(chips,function(c){c.addEventListener('click',function(){
+   var open=c.getAttribute('aria-expanded')==='true';
+   [].forEach.call(chips,function(x){x.setAttribute('aria-expanded','false');});
+   if(open){panel.hidden=true;return;}
+   var a=law.a[+c.getAttribute('data-i')];
+   c.setAttribute('aria-expanded','true');
+   panel.innerHTML='<h4>'+esc(a[0])+': '+esc(a[1])+'</h4><p>'+esc(a[2])+'</p><p class="eg">'+esc(a[3])+'</p>';
+   panel.hidden=false;
+   try{panel.scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}
+  });});
+  box.appendChild(el);
+ });
+}
+
+/* ================= state ================= */
+var KEY='tax-quiz-22-5-v1';
+var store={done:{},seen:{},last:{}};
+try{var raw=localStorage.getItem(KEY); if(raw){var p=JSON.parse(raw); if(p&&typeof p==='object'){store.done=p.done||{};store.seen=p.seen||{};store.last=p.last||{};}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
+var cur=null, from='home';
+var $=function(id){return document.getElementById(id);};
+var L=['أ','ب','ج','د'];
+function show(id){['home','guide','quiz','result'].forEach(function(s){$(s).hidden=(s!==id);}); window.scrollTo(0,0);}
+function unlocked(n){return true;}
+
+function make(item){
+ if(!item.gen) return {id:item.id,t:item.t,s:item.s,q:item.q,o:item.o.slice(),a:0,ex:item.ex,ref:item.ref};
+ for(var k=0;k<40;k++){
+  var g=item.gen(); if(!g) continue;
+  var ok=g.o.length===4&&g.o.every(function(v,i,a){return a.indexOf(v)===i;});
+  if(ok) return {id:item.id,t:item.t,s:item.s,q:g.q,d:g.d,q2:g.q2,o:g.o,a:0,ex:g.ex,ref:item.ref};
+ }
+ return null;
+}
+function draw(n){
+ var lv=LEVELS[n-1], seen=store.seen[n]||{}, last=store.last[n]||[], chosen=[];
+ Object.keys(lv.quota).forEach(function(t){
+  var pool=lv.bank.filter(function(b){return b.t===t;}).map(function(b){return {b:b,k:(last.indexOf(b.id)>-1?1000:0)+(seen[b.id]||0)*10+Math.random()*9};});
+  pool.sort(function(x,y){return x.k-y.k;});
+  var need=lv.quota[t],i=0;
+  while(need>0&&i<pool.length){var m=make(pool[i].b); if(m){chosen.push(m);need--;} i++;}
+ });
+ var ord=shuffle(chosen.length), qs=ord.map(function(i){return chosen[i];});
+ store.seen[n]=seen; qs.forEach(function(q){seen[q.id]=(seen[q.id]||0)+1;});
+ store.last[n]=qs.map(function(q){return q.id;}); save();
+ return qs;
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+ var box=$('levels'); box.innerHTML='';
+ LEVELS.forEach(function(lv){
+  var open=unlocked(lv.n), d=store.done[lv.n];
+  var el=document.createElement('div'); el.className='lv'+(open?'':' locked');
+  var st=d?'<span class="st done num">'+d.score+'/15</span>':(open?'':'<span class="st lock">مقفل</span>');
+  var btn=open?'<button class="btn'+(d?'':' primary')+'" type="button">'+(d?'إعادة':'ابدأ')+'</button>':'';
+  el.innerHTML='<span class="n">'+lv.n+'</span><div class="info"><h2>'+lv.name+'<small>'+lv.tag+'</small></h2><p>'+lv.desc+'</p></div><div class="act">'+st+btn+'</div>';
+  if(open) el.querySelector('button').addEventListener('click',function(){start(lv.n);});
+  box.appendChild(el);
+ });
+}
+
+/* ---------- guide ---------- */
+var gUnit='all';
+function renderGuide(){
+ $('focus').innerHTML=FOCUS.map(function(f){var body=Array.isArray(f[1])?'<div class="nums">'+f[1].map(function(n){return '<div><b>'+esc(n[0])+'</b><span>'+esc(n[1])+'</span></div>';}).join('')+'</div>':'<p class="rule">'+esc(f[1])+'</p>';return '<li><h3>'+esc(f[0])+'</h3>'+body+'<p class="eg">'+esc(f[2])+'</p></li>';}).join('');
+ renderTerms();
+ renderLaws();
+}
+function norm(s){return s.replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase().trim();}
+function renderTerms(){
+ var v=norm($('g-q').value||''), n=0;
+ var html=TERMS.filter(function(t){return (gUnit==='all'||t[1]===gUnit)&&(!v||norm(t[0]+' '+t[2]).indexOf(v)>-1);}).map(function(t){n++;return '<article class="term"><div class="top"><h3>'+esc(t[0])+'</h3><span class="tt src">'+SRC[t[1]]+'</span></div><p>'+esc(t[2])+'</p><p class="eg">'+esc(t[3])+'</p></article>';}).join('');
+ $('terms').innerHTML=html; $('g-empty').hidden=n>0;
+}
+function openGuide(src){from=src; show('guide');}
+$('open-guide').addEventListener('click',function(){openGuide('home');});
+$('g-back').addEventListener('click',function(){if(from==='result')show('result');else{renderHome();show('home');}});
+function tab(name){['focus','terms','laws'].forEach(function(n){$('tab-'+n).setAttribute('aria-pressed',String(n===name));$('pane-'+n).hidden=(n!==name);});}
+$('tab-focus').addEventListener('click',function(){tab('focus');});
+$('tab-terms').addEventListener('click',function(){tab('terms');});
+$('tab-laws').addEventListener('click',function(){tab('laws');});
+$('g-q').addEventListener('input',renderTerms);
+[].forEach.call(document.querySelectorAll('[data-u]'),function(b){b.addEventListener('click',function(){gUnit=b.getAttribute('data-u');[].forEach.call(document.querySelectorAll('[data-u]'),function(x){x.setAttribute('aria-pressed',String(x===b));});renderTerms();});});
+
+/* ---------- quiz ---------- */
+function stemHTML(q){var s=esc(q.q); if(q.d){s+='<table class="data">'+q.d.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>';}).join('')+'</table><div style="margin-top:8px">'+esc(q.q2)+'</div>';} return s;}
+function start(n){
+ var lv=LEVELS[n-1], qs=draw(n);
+ cur={n:n,qs:qs,order:qs.map(function(q){return shuffle(q.o.length);}),ans:qs.map(function(){return null;}),i:0};
+ $('q-title').innerHTML=lv.name+'<small>'+lv.tag+'</small>';
+ var sh=$('q-sheet'); sh.innerHTML='';
+ qs.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.textContent=i+1;b.setAttribute('aria-label','السؤال '+(i+1));b.addEventListener('click',function(){cur.i=i;renderQ();});sh.appendChild(b);});
+ show('quiz'); renderQ();
+}
+function answered(){return cur.ans.filter(function(x){return x!==null;}).length;}
+function renderQ(){
+ var q=cur.qs[cur.i], ord=cur.order[cur.i], N=cur.qs.length;
+ $('q-meta').innerHTML='<span class="qn">السؤال '+(cur.i+1)+' من '+N+'</span><span class="tt '+q.t+'">'+TYPE[q.t]+'</span>';
+ $('q-stem').innerHTML=stemHTML(q);
+ var box=$('q-opts'); box.innerHTML='';
+ ord.forEach(function(oi,pos){
+  var b=document.createElement('button'); b.type='button'; b.className='opt'; b.setAttribute('role','radio');
+  b.setAttribute('aria-checked',String(cur.ans[cur.i]===oi));
+  b.innerHTML='<span class="l">'+L[pos]+'</span><span>'+esc(q.o[oi])+'</span>';
+  b.addEventListener('click',function(){cur.ans[cur.i]=oi; renderQ();});
+  box.appendChild(b);
+ });
+ [].forEach.call($('q-sheet').children,function(b,i){b.classList.toggle('ans',cur.ans[i]!==null);b.classList.toggle('cur',i===cur.i);});
+ var a=answered();
+ $('q-bar').style.width=(a/N*100)+'%';
+ $('q-prev').disabled=cur.i===0;
+ $('q-next').disabled=cur.i===N-1;
+ $('q-finish').disabled=a<N;
+ $('q-hint').textContent=a+' / '+N;
+}
+$('q-prev').addEventListener('click',function(){if(cur.i>0){cur.i--;renderQ();}});
+$('q-next').addEventListener('click',function(){if(cur.i<cur.qs.length-1){cur.i++;renderQ();}});
+$('q-home').addEventListener('click',function(){renderHome();show('home');});
+$('q-finish').addEventListener('click',function(){if(answered()===cur.qs.length) finish();});
+
+/* ---------- result ---------- */
+function finish(){
+ var lv=LEVELS[cur.n-1], N=cur.qs.length, score=0, by={calc:[0,0],concept:[0,0],class:[0,0]};
+ cur.qs.forEach(function(q,i){var ok=cur.ans[i]===q.a; if(ok)score++; by[q.t][1]++; if(ok)by[q.t][0]++;});
+ store.done[cur.n]={score:score}; save();
+ var pct=Math.round(score/N*100), pass=pct>=70;
+ $('r-score').innerHTML='<div class="ring" style="--p:'+pct+'"><div><b class="num">'+score+'/'+N+'</b><small class="num">'+pct+'%</small></div></div>'+
+  '<h2>'+lv.name+'</h2>'+
+  '<span class="verdict '+(pass?'pass':'fail')+'">'+(pass?'ناجح':'غير ناجح (أقل من 70%)')+'</span>'+
+  '<div class="bytype">'+Object.keys(by).filter(function(k){return by[k][1];}).map(function(k){return '<span>'+TYPE[k]+': <b class="num">'+by[k][0]+'/'+by[k][1]+'</b></span>';}).join('')+'</div>';
+ var act=$('r-actions'); act.innerHTML='';
+ function addBtn(txt,cls,fn){var b=document.createElement('button');b.type='button';b.className='btn'+(cls?' '+cls:'');b.textContent=txt;b.addEventListener('click',fn);act.appendChild(b);}
+ if(cur.n<3) addBtn('المستوى التالي','primary',function(){start(cur.n+1);});
+ addBtn('إعادة','',function(){start(cur.n);});
+ addBtn('الدليل','',function(){openGuide('result');});
+ addBtn('الرئيسية','',function(){renderHome();show('home');});
+ var fin=$('r-final');
+ if(cur.n===3&&store.done[1]&&store.done[2]){
+  var tot=0, rows=LEVELS.map(function(l){var s=store.done[l.n].score;tot+=s;return '<tr><td>'+l.name+'</td><td>'+l.tag+'</td><td class="num">'+s+'/15</td><td class="num">'+Math.round(s/15*100)+'%</td></tr>';}).join('');
+  fin.innerHTML='<h3>المجموع</h3><table><thead><tr><th>المستوى</th><th>الصعوبة</th><th>آخر درجة</th><th>النسبة</th></tr></thead><tbody>'+rows+'<tr><td><b>المجموع</b></td><td></td><td class="num"><b>'+tot+'/45</b></td><td class="num"><b>'+Math.round(tot/45*100)+'%</b></td></tr></tbody></table>';
+  fin.hidden=false;
+ } else fin.hidden=true;
+ var list=$('r-list'); list.innerHTML='';
+ cur.qs.forEach(function(q,i){
+  var ok=cur.ans[i]===q.a, ord=cur.order[i], lt=function(oi){return L[ord.indexOf(oi)];};
+  var it=document.createElement('article'); it.className='ri'+(ok?'':' wrong'); it.setAttribute('data-ok',ok?'1':'0');
+  it.innerHTML='<div class="meta"><span class="qn">السؤال '+(i+1)+'</span><span class="mark '+(ok?'y':'n')+'">'+(ok?'إجابة صحيحة':'إجابة خاطئة')+'</span><span class="tt '+q.t+'">'+TYPE[q.t]+'</span><span class="tt src">'+SRC[q.s]+'</span></div>'+
+   '<div class="stem">'+stemHTML(q)+'</div>'+
+   '<div class="ans">'+(ok?'':'<div class="yours bad"><b>إجابتك ('+lt(cur.ans[i])+')</b><span>'+esc(q.o[cur.ans[i]])+'</span></div>')+
+   '<div class="right"><b>الإجابة الصحيحة ('+lt(q.a)+')</b><span>'+esc(q.o[q.a])+'</span></div></div>'+
+   '<div class="ex"><b class="h">الشرح: </b>'+q.ex+'</div><div class="ref">'+esc(q.ref)+'</div>';
+  list.appendChild(it);
+ });
+ $('r-wrong').checked=false; applyFilter();
+ show('result');
+}
+function applyFilter(){var only=$('r-wrong').checked;[].forEach.call($('r-list').children,function(c){c.hidden=only&&c.getAttribute('data-ok')==='1';});}
+$('r-wrong').addEventListener('change',applyFilter);
+
+$('reset').addEventListener('click',function(){store={done:{},seen:{},last:{}};save();renderHome();});
+renderGuide(); renderHome(); show('home');
+window.__QUIZ__={LEVELS:LEVELS,make:make,draw:draw,store:store};
+})();
+</script>
+
+</body>
+</html>
