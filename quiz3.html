@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اختبار الضرائب 3.2 و4</title>
+<meta name="description" content="اختبار تفاعلي من 3 مستويات (15 سؤالاً لكل مستوى) على الوحدة 3.2 (ضريبة القيمة المضافة) والوحدة 4 (الركيزة الثانية) من شهادة أخصائي ضرائب في دولة قطر، مع شرح الإجابات ودليل مراجعة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اختبار الضرائب 3.2 و4 · شهادة أخصائي ضرائب في دولة قطر">
+<meta property="og:description" content="3 مستويات × 15 سؤالاً، أسئلة تتغير في كل محاولة، مع الشرح ودليل المراجعة والقوانين.">
+<meta name="theme-color" content="#8A1538">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238A1538'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Tahoma,Arial'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: an exam booklet; one reading column (≈860px), a home screen with the study guide and three level cards, one question per screen with a numbered answer sheet, then a marked review */
+:root{
+  --bg:#F5F3F1; --surface:#FFFFFF; --sunken:#EEEAE6; --ink:#211A1D; --muted:#625860; --line:#E0D8D3;
+  --accent:#8A1538; --accent-ink:#FFFFFF; --accent-soft:#F4E6EB; --gold:#A8854A; --gold-soft:#F6EEDF;
+  --ok:#1E6E4C; --ok-soft:#E3F1EA; --bad:#AE2A22; --bad-soft:#FBE8E5;
+  --f-display:"Noto Kufi Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --f-body:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141113; --surface:#1D181B; --sunken:#272125; --ink:#F2ECEF; --muted:#B8ADB3; --line:#3A3136;
+    --accent:#E07D98; --accent-ink:#1C0A11; --accent-soft:#3A1C27; --gold:#D9B97E; --gold-soft:#33291A;
+    --ok:#66CB9F; --ok-soft:#163327; --bad:#FF8E84; --bad-soft:#3E1A17;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141113; --surface:#1D181B; --sunken:#272125; --ink:#F2ECEF; --muted:#B8ADB3; --line:#3A3136;
+  --accent:#E07D98; --accent-ink:#1C0A11; --accent-soft:#3A1C27; --gold:#D9B97E; --gold-soft:#33291A;
+  --ok:#66CB9F; --ok-soft:#163327; --bad:#FF8E84; --bad-soft:#3E1A17;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.8}
+.page{direction:rtl;text-align:right;max-width:860px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.35;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.screen{display:grid;gap:22px}
+
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 18px;cursor:pointer;font-weight:600;font-size:.95rem}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.link{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.85rem;padding:0}
+
+/* home */
+.hero{display:grid;gap:4px}
+.eyebrow{font-size:.8rem;font-weight:600;color:var(--gold)}
+.hero h1{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:700}
+.guide-cta{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:right;background:var(--gold-soft);border:0;border-radius:14px;padding:14px 18px;cursor:pointer;font-family:var(--f-display);font-size:1.1rem;font-weight:600;color:var(--ink)}
+.guide-cta:hover{filter:brightness(.98)}
+.guide-cta .arr{color:var(--gold);font-size:1.3rem;line-height:1}
+.levels{display:grid;gap:10px}
+.lv{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.lv .n{font-family:var(--f-display);font-weight:700;font-size:2rem;line-height:1;color:var(--accent);width:1.1em;text-align:center}
+.lv h2{font-size:1.15rem}
+.lv h2 small{font-family:var(--f-body);font-size:.75rem;font-weight:600;color:var(--gold);background:var(--gold-soft);border-radius:6px;padding:1px 8px;margin-inline-start:10px;vertical-align:middle;white-space:nowrap}
+.lv .act{display:flex;align-items:center;gap:10px}
+.lv .info{display:grid;gap:2px}
+.lv .info p{font-size:.9rem;color:var(--muted);line-height:1.7}
+.lv .st{font-size:.82rem;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.st.lock{background:var(--sunken);color:var(--muted)}
+.st.done{background:var(--ok-soft);color:var(--ok)}
+.lv.locked{opacity:.65}
+.lv.locked .n{color:var(--muted)}
+@media (max-width:420px){.lv{grid-template-columns:auto 1fr}.lv .act{grid-column:1/-1;justify-content:space-between}}
+.tt{font-size:.74rem;font-weight:700;border-radius:6px;padding:0 8px;white-space:nowrap}
+.tt.calc{background:var(--gold-soft);color:var(--gold)}
+.tt.concept{background:var(--accent-soft);color:var(--accent)}
+.tt.class{background:var(--ok-soft);color:var(--ok)}
+.tt.src{background:var(--sunken);color:var(--muted)}
+
+/* guide */
+.ghead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ghead h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface);flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:9px 14px;cursor:pointer;font-size:.9rem}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.gtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.gtools input{flex:1 1 220px;min-width:0;font:inherit;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.focus{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:f}
+.focus li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.focus li::before{counter-increment:f;content:counter(f);grid-row:span 3;font-family:var(--f-display);font-weight:700;font-size:1.7rem;color:var(--accent);line-height:1.1;min-width:1.2em;text-align:center}
+.focus h3{font-size:1.05rem}
+.focus .rule{font-size:.94rem}
+.eg{background:var(--sunken);border-radius:10px;padding:8px 12px;font-size:.9rem;line-height:1.75}
+.eg::before{content:"مثال مبسط: ";font-weight:700;color:var(--gold)}
+.focus .eg{grid-column:2}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.nums div{background:var(--accent-soft);border-radius:10px;padding:8px 10px;display:grid;gap:2px;align-content:start}
+.nums b{font-family:var(--f-display);font-size:1.15rem;color:var(--accent);line-height:1.3}
+.nums span{font-size:.8rem;line-height:1.5;color:var(--ink)}
+#guide>.seg{justify-self:start}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.term .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.term h3{font-size:1.05rem;color:var(--accent)}
+.term p{font-size:.93rem}
+.gempty{color:var(--muted)}
+.laws{display:grid;gap:14px}
+.law{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:12px}
+.lawh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lawh h3{font-size:1.1rem;color:var(--accent);flex:1 1 220px;min-width:0}
+.lawd{font-size:.93rem;color:var(--muted);line-height:1.75}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px}
+.chip{text-align:right;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 12px;cursor:pointer;display:grid;gap:2px;align-content:start}
+.chip:hover{border-color:var(--accent)}
+@media (max-width:520px){.chips{grid-template-columns:1fr 1fr}.law{padding:14px}}
+.chip b{font-family:var(--f-display);font-size:.9rem;color:var(--accent);font-weight:600}
+.chip span{font-size:.8rem;color:var(--muted);line-height:1.5}
+.chip[aria-expanded="true"]{background:var(--accent);border-color:var(--accent)}
+.chip[aria-expanded="true"] b,.chip[aria-expanded="true"] span{color:var(--accent-ink)}
+.artpanel{background:var(--bg);border-inline-start:4px solid var(--accent);border-radius:10px;padding:12px 14px;display:grid;gap:8px}
+.artpanel h4{margin:0;font-family:var(--f-display);font-size:1rem;font-weight:600;color:var(--ink)}
+.artpanel p{font-size:.94rem;line-height:1.8}
+.art{font-family:var(--f-display);font-weight:700;font-size:.88rem;color:var(--accent-ink);background:var(--accent);border-radius:8px;padding:1px 10px;white-space:nowrap}
+
+/* quiz */
+.qhead{display:grid;gap:10px}
+.qhead .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.qhead h2{font-size:1.25rem}
+.qhead h2 small{font-family:var(--f-body);font-size:.75rem;font-weight:600;color:var(--gold);background:var(--gold-soft);border-radius:6px;padding:1px 8px;margin-inline-start:10px;vertical-align:middle;white-space:nowrap}
+.bar{height:8px;background:var(--sunken);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.sheet{display:flex;flex-wrap:wrap;gap:6px}
+.sheet button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:600;font-size:.88rem;font-variant-numeric:tabular-nums}
+.sheet button.ans{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.sheet button.cur{outline:2px solid var(--accent);outline-offset:1px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:16px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.card .meta .qn{font-family:var(--f-display);font-weight:600;color:var(--muted);font-size:.92rem;margin-inline-end:4px}
+.card .stem{font-size:1.08rem;font-weight:500;line-height:1.85}
+.data{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:4px}
+.data td{border-bottom:1px dashed var(--line);padding:4px 2px;vertical-align:top}
+.data td:last-child{text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr;padding-inline-start:10px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;text-align:right;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 14px;cursor:pointer;line-height:1.7}
+.opt:hover{border-color:var(--accent)}
+.opt .l{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);font-family:var(--f-display);font-weight:600;background:var(--surface)}
+.opt[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt[aria-checked="true"] .l{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.nav .hint{font-size:.85rem;color:var(--muted)}
+
+/* results */
+.score{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.ring{grid-row:span 3;width:120px;height:120px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--sunken) 0)}
+.ring div{width:94px;height:94px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center;line-height:1.15}
+.ring b{font-family:var(--f-display);font-size:1.7rem}
+.ring small{font-size:.78rem;color:var(--muted)}
+.score h2{font-size:1.35rem}
+.verdict{font-size:.86rem;font-weight:700;border-radius:999px;padding:2px 12px;width:max-content;max-width:100%}
+.verdict.pass{background:var(--ok-soft);color:var(--ok)}
+.verdict.fail{background:var(--bad-soft);color:var(--bad)}
+.bytype{display:flex;flex-wrap:wrap;gap:8px}
+.bytype span{font-size:.84rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:2px 10px}
+@media (max-width:520px){.score{grid-template-columns:1fr;justify-items:start}.ring{grid-row:auto}}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.filter{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.filter h3{font-size:1.15rem}
+.rv{display:grid;gap:12px}
+.ri{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:10px;border-inline-start:5px solid var(--ok)}
+.ri.wrong{border-inline-start-color:var(--bad)}
+.ri .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ri .qn{font-family:var(--f-display);font-weight:600;font-size:.92rem}
+.ri .mark{font-size:.78rem;font-weight:700;border-radius:999px;padding:0 10px}
+.ri .mark.y{background:var(--ok-soft);color:var(--ok)}
+.ri .mark.n{background:var(--bad-soft);color:var(--bad)}
+.ri .stem{font-weight:500}
+.ans{display:grid;gap:6px}
+.ans div{display:grid;grid-template-columns:auto 1fr;gap:8px;border-radius:10px;padding:6px 10px;font-size:.93rem}
+.ans .yours.bad{background:var(--bad-soft)}
+.ans .right{background:var(--ok-soft)}
+.ans b{font-size:.8rem;white-space:nowrap;padding-top:2px}
+.ans .yours.bad b{color:var(--bad)}
+.ans .right b{color:var(--ok)}
+.ex{font-size:.93rem;line-height:1.85;background:var(--bg);border-radius:10px;padding:10px 12px}
+.ex b.h{color:var(--accent)}
+.ref{font-size:.8rem;color:var(--muted)}
+.ref::before{content:"المرجع: ";font-weight:700;color:var(--gold)}
+.final{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;gap:10px}
+.final table{width:100%;border-collapse:collapse;font-size:.93rem}
+.final td,.final th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+.final th{font-size:.8rem;color:var(--muted);font-weight:600}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="page" dir="rtl" lang="ar">
+
+<!-- HOME -->
+<section class="screen" id="home">
+  <header class="hero">
+    <div class="eyebrow">الوحدة 3.2 · الوحدة 4</div>
+    <h1>اختبار الضرائب</h1>
+  </header>
+  <button class="guide-cta" type="button" id="open-guide"><span>دليل المراجعة</span><span class="arr" aria-hidden="true">←</span></button>
+  <div class="levels" id="levels"></div>
+  <div><button class="link" type="button" id="reset">مسح التقدّم</button></div>
+</section>
+
+<!-- GUIDE -->
+<section class="screen" id="guide" hidden>
+  <div class="ghead">
+    <h1>دليل المراجعة</h1>
+    <button class="btn" type="button" id="g-back">الرجوع</button>
+  </div>
+  <div class="seg" role="group" aria-label="أقسام الدليل">
+    <button type="button" id="tab-focus" aria-pressed="true">أهم العناصر</button>
+    <button type="button" id="tab-terms" aria-pressed="false">المصطلحات</button>
+    <button type="button" id="tab-laws" aria-pressed="false">القوانين والمواد</button>
+  </div>
+  <div id="pane-focus"><ol class="focus" id="focus"></ol></div>
+  <div id="pane-laws" hidden>
+    <div class="laws" id="laws"></div>
+  </div>
+  <div id="pane-terms" hidden>
+    <div class="gtools">
+      <input id="g-q" type="search" placeholder="ابحث عن مصطلح" aria-label="ابحث عن مصطلح" autocomplete="off">
+      <div class="seg" role="group" aria-label="تصفية حسب الوحدة">
+        <button type="button" data-u="all" aria-pressed="true">الكل</button>
+        <button type="button" data-u="M32" aria-pressed="false">الوحدة 3.2</button>
+        <button type="button" data-u="M4" aria-pressed="false">الوحدة 4</button>
+      </div>
+    </div>
+    <div class="terms" id="terms" style="margin-top:14px"></div>
+    <p class="gempty" id="g-empty" hidden>لا توجد نتائج.</p>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="screen" id="quiz" hidden>
+  <div class="qhead">
+    <div class="row">
+      <h2 id="q-title"></h2>
+      <button class="btn" type="button" id="q-home">الرجوع</button>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="q-bar"></i></div>
+    <div class="sheet" id="q-sheet" role="navigation" aria-label="ورقة الإجابة"></div>
+  </div>
+  <article class="card" aria-live="polite">
+    <div class="meta" id="q-meta"></div>
+    <div class="stem" id="q-stem"></div>
+    <div class="opts" id="q-opts" role="radiogroup"></div>
+  </article>
+  <div class="nav">
+    <div style="display:flex;gap:10px">
+      <button class="btn" type="button" id="q-prev">السابق</button>
+      <button class="btn" type="button" id="q-next">التالي</button>
+    </div>
+    <span class="hint" id="q-hint"></span>
+    <button class="btn primary" type="button" id="q-finish">إنهاء وعرض الإجابات</button>
+  </div>
+</section>
+
+<!-- RESULT -->
+<section class="screen" id="result" hidden>
+  <div class="score" id="r-score"></div>
+  <div class="final" id="r-final" hidden></div>
+  <div class="actions" id="r-actions"></div>
+  <div class="filter">
+    <h3>الإجابات والشرح</h3>
+    <label style="font-size:.9rem;display:flex;gap:6px;align-items:center"><input type="checkbox" id="r-wrong"> الأخطاء فقط</label>
+  </div>
+  <div class="rv" id="r-list"></div>
+</section>
+
+</div>
+
+<script>
+(function(){
+try{document.documentElement.lang='ar';document.documentElement.dir='rtl';}catch(e){}
+
+/* ================= helpers ================= */
+var TYPE={calc:'حسابي',concept:'تعريف ومفهوم',class:'تصنيف'};
+var SRC={M32:'الوحدة 3.2',M4:'الوحدة 4'};
+function R(a,b){return a+Math.floor(Math.random()*(b-a+1));}
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function F(n){return Math.round(n).toLocaleString('en-US');}
+function M(n){return Math.round(n)===0?'لا شيء (صفر)':F(n)+' ريال';}
+function shuffle(n){var a=[];for(var i=0;i<n;i++)a.push(i);for(var j=n-1;j>0;j--){var k=Math.floor(Math.random()*(j+1));var t=a[j];a[j]=a[k];a[k]=t;}return a;}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function S(id,t,s,q,o,ex,ref){return {id:id,t:t,s:s,q:q,o:o,ex:ex,ref:ref};}
+function T(id,t,s,ref,gen){return {id:id,t:t,s:s,ref:ref,gen:gen};}
+
+/* ================= date helpers ================= */
+var MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function UD(y,m,d){return new Date(Date.UTC(y,m,d));}
+function DT(d){return d.getUTCDate()+' '+MON[d.getUTCMonth()]+' '+d.getUTCFullYear();}
+function ADD(d,n){return new Date(d.getTime()+n*86400000);}
+function EOM(y,m){return new Date(Date.UTC(y,m+1,0));}
+function MPLUS(y,m,k){var mm=m+k;return EOM(y+Math.floor(mm/12),mm%12);}
+function P(n){return (Math.round(n*100)/100)+'%';}
+function E(n){return Math.round(n)===0?'لا شيء (صفر)':F(n)+' يورو';}
+function MW(n){return n===1?'شهراً واحداً':(n===2?'شهرين':n+' أشهر');}
+
+/* ================= LEVEL 1 bank ================= */
+var B1=[
+S('1c1','concept','M32','ما حد التسجيل الإلزامي في ضريبة القيمة المضافة وفق مشروع القانون؟',
+ ['364,000 ريال من التوريدات الخاضعة خلال 12 شهراً، فعلية أو متوقعة','182,000 ريال من التوريدات أو المصروفات السنوية','1,000,000 ريال من الإيرادات السنوية','750 مليون يورو من الإيرادات المجمعة'],
+ 'التسجيل <b>إلزامي</b> متى تجاوزت التوريدات الخاضعة <b>364,000 ريال</b> خلال 12 شهراً سابقة أو متوقعة، ويُطلب خلال 30 يوماً. أما <b>182,000</b> فحد التسجيل <b>الاختياري</b>، و750 مليون يورو عتبة الركيزة الثانية لا القيمة المضافة.',
+ 'الوحدة 3.2 · الفصل 10: التسجيل (المادة 28 من المشروع والمادة 36 من اللائحة)'),
+S('1c2','concept','M32','ما الفرق الجوهري بين التوريد بنسبة الصفر والتوريد المعفى؟',
+ ['كلاهما بلا ضريبة على العميل، لكن نسبة الصفر تمنح حق خصم ضريبة المدخلات والإعفاء لا يمنحه','نسبة الصفر لا تمنح حق الخصم، والمعفى يمنحه بالكامل','لا فرق بينهما في الحساب ولا في حق الخصم','المعفى تُحصَّل عليه ضريبة 5% ثم تُرد للعميل'],
+ 'لا يُحصَّل شيء من العميل في الحالتين، والفرق كله في <b>حق خصم المدخلات</b>: المصدّر بنسبة الصفر يخصم مدخلاته وقد يسترد فائضاً، أما مورّد التوريد المعفى (كتأجير العقار السكني) فلا يخصم، فتصبح ضريبة مدخلاته <b>تكلفة</b> عليه.',
+ 'الوحدة 3.2 · الفصل 18: نسبة الصفر والإعفاء'),
+S('1c3','concept','M32','ما المهلة المحددة لتقديم إقرار ضريبة القيمة المضافة وسداد الضريبة؟',
+ ['28 يوماً من نهاية الفترة الضريبية الربعية، و45 يوماً لإقرار المجموعة الضريبية','4 أشهر من نهاية السنة الضريبية','15 يوماً من الشهر التالي لنهاية الفترة','30 يوماً من نهاية كل شهر'],
+ 'الإقرار <b>ربع سنوي</b>، ويُقدَّم ويُسدد خلال <b>28 يوماً</b> من نهاية الفترة، و<b>45 يوماً</b> لإقرار المجموعة الضريبية. أما 4 أشهر فمهلة إقرار ضريبة الدخل، و15 يوماً من الشهر التالي مهلة إصدار الفاتورة.',
+ 'الوحدة 3.2 · الفصل 11: الالتزامات اللاحقة للتسجيل (المادتان 54 و56 من اللائحة)'),
+S('1c4','concept','M32','متى تستحق ضريبة القيمة المضافة على التوريد وفق القاعدة العامة؟',
+ ['في أسبق التواريخ: التوريد، أو إصدار الفاتورة، أو استلام المقابل كلياً أو جزئياً','في تاريخ إصدار الفاتورة دائماً مهما تأخرت','في تاريخ استلام كامل المقابل فقط','في نهاية الفترة الضريبية التي تم فيها التوريد'],
+ 'تستحق الضريبة في <b>أسبق</b> ثلاثة تواريخ: التوريد، أو الفاتورة، أو استلام المقابل <b>ولو جزئياً</b> (المادة 19). فالدفعة المقدمة تُنشئ الاستحقاق على الجزء المدفوع، والفاتورة المتأخرة عن التسليم لا تؤخر الاستحقاق.',
+ 'الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق (المادة 19)'),
+S('1c5','concept','M32','في أي حالة يجوز إصدار «الفاتورة المبسطة»؟',
+ ['إذا لم تتجاوز قيمة التوريد 1,000 ريال، أو كان العميل غير خاضع للضريبة','لكل توريد بين شركتين مسجلتين مهما بلغت قيمته','للصادرات بنسبة الصفر فقط','إذا تجاوزت قيمة التوريد 364,000 ريال'],
+ 'الفاتورة المبسطة ببيانات أقل جائزة حتى <b>1,000 ريال</b> أو إذا كان العميل <b>غير خاضع</b>. أما العميل الخاضع فيحتاج <b>فاتورة كاملة</b> برقمه الضريبي ليتمكن من خصم الضريبة.',
+ 'الوحدة 3.2 · الفصل 11: الالتزامات اللاحقة للتسجيل (المادتان 17 و18 من اللائحة)'),
+S('1c6','concept','M32','ما مدة الاحتفاظ بالسجلات والفواتير لأغراض ضريبة القيمة المضافة؟',
+ ['10 سنوات من نهاية السنة، وتمتد عند وجود نزاع أو فحص لم يكتمل','5 سنوات من تاريخ آخر إقرار','3 سنوات من نهاية الفترة الضريبية','حتى سداد الضريبة المستحقة فقط'],
+ 'تُحفظ السجلات والفواتير <b>10 سنوات</b> من نهاية السنة (المادة 62 من اللائحة)، وتمتد إذا كان هناك نزاع أو فحص أو ربط لم يكتمل. و<b>5 سنوات</b> هي المدة التي يسقط بعدها حق خصم المدخلات، لا مدة الحفظ.',
+ 'الوحدة 3.2 · الفصل 11: الالتزامات اللاحقة للتسجيل (المادة 62 من اللائحة)'),
+S('1c7','concept','M32','ما الوضع الراهن لضريبة القيمة المضافة في قطر وفق المادة التدريبية؟',
+ ['لم تُطبق بعد، ويُتوقع تطبيقها من 2027، والأحكام مبنية على مشروع القانون ومشروع اللائحة والاتفاقية الموحدة','مطبقة منذ 2018 مع السعودية والإمارات','مطبقة منذ 1 يناير 2025 مع الركيزة الثانية','أُلغيت نهائياً بقرار من مجلس التعاون'],
+ 'لم تُطبق القيمة المضافة في قطر حتى إعداد المادة، ويُتوقع تطبيقها <b>اعتباراً من 2027</b>. والأحكام من <b>مشروع القانون ومشروع لائحته</b> و<b>الاتفاقية الموحدة</b>، فقد تتغير. وطبقتها السعودية والإمارات 2018، والبحرين 2019، وعُمان 2021.',
+ 'الوحدة 3.2 · الفصل 9: الإطار العام والمبادئ'),
+S('1c8','concept','M4','متى تخضع مجموعة الكيانات متعددة الجنسيات لإطار الركيزة الثانية في قطر من حيث الإيرادات؟',
+ ['إذا بلغت إيراداتها المجمعة 750 مليون يورو أو أكثر في سنتين على الأقل من السنوات المالية الأربع السابقة','إذا بلغت إيراداتها 750 مليون يورو في السنة الحالية فقط','إذا تجاوزت إيراداتها 20 مليار يورو وربحيتها 10%','إذا تجاوزت إيراداتها 364,000 ريال خلال 12 شهراً'],
+ 'اختبار الإيرادات: <b>750 مليون يورو أو أكثر</b> في <b>اثنتين على الأقل من السنوات الأربع السابقة</b> للسنة المختبرة، من البيانات المجمعة للكيان الرئيسي النهائي. و20 مليار وربحية 10% نطاق الركيزة الأولى، و364,000 ريال حد تسجيل القيمة المضافة.',
+ 'الوحدة 4 · الفصل 2: نطاق التطبيق (المادة 1 من ضوابط التطبيق)'),
+S('1c9','concept','M4','ما الحد الأدنى للسعر الفعلي للضريبة الذي تضمنه الركيزة الثانية في كل ولاية قضائية؟',
+ ['15%','10%','16%','25%'],
+ 'تضمن الركيزة الثانية ألا يقل <b>السعر الفعلي</b> للمجموعات الكبرى عن <b>15%</b> في كل ولاية تعمل فيها، فإن قلّ نشأت ضريبة تكميلية ترفعه إلى 15%. أما 16% فحد اختبار السعر الفعلي المبسط في الملاذ الآمن الانتقالي لسنة 2025.',
+ 'الوحدة 4 · الفصل 1: الركيزة الثانية'),
+S('1c10','concept','M4','من أي تاريخ تسري أحكام الركيزة الثانية في قطر؟',
+ ['للسنوات المالية التي تبدأ في أو بعد 1 يناير 2025','للسنوات المالية التي تبدأ في أو بعد 1 يناير 2027','من تاريخ نشر قرار مجلس الوزراء في فبراير 2026 فقط','من 1 يناير 2019 مع المسودة الأولى للقواعد النموذجية'],
+ 'نفذت قطر آليتي <b>الضريبة الدنيا التكميلية المحلية</b> و<b>قاعدة إدراج الدخل</b> للسنوات المالية التي تبدأ <b>في أو بعد 1 يناير 2025</b>. وصدر قرار مجلس الوزراء رقم 2 لسنة 2026 بضوابط التطبيق لاحقاً دون أن يغيّر تاريخ السريان. أما 2027 فالموعد المتوقع لضريبة القيمة المضافة.',
+ 'الوحدة 4 · الفصل 2: الإطار التشريعي وتاريخ السريان'),
+S('1c11','concept','M4','ما الإطار القانوني للركيزة الثانية في قطر؟',
+ ['القانون رقم 22 لسنة 2024 (الفصل السابع مكرر من قانون الضريبة على الدخل) وقرار مجلس الوزراء رقم 2 لسنة 2026','قانون مستقل للحد الأدنى العالمي يحل محل قانون الضريبة على الدخل','مشروع قانون ضريبة القيمة المضافة ولائحته التنفيذية','قرار رئيس الهيئة رقم 4 لسنة 2020 وحده'],
+ 'أضاف <b>القانون رقم 22 لسنة 2024</b> الفصل السابع مكرراً إلى قانون الضريبة على الدخل رقم 24 لسنة 2018، وصدرت ضوابط التطبيق بـ <b>قرار مجلس الوزراء رقم 2 لسنة 2026</b>، ويُسميان معاً «إطار العمل للركيزة الثانية في قطر». والهيئة العامة للضرائب هي الجهة المسؤولة عن التطبيق.',
+ 'الوحدة 4 · الفصل 2: الإطار التشريعي وتاريخ السريان'),
+S('1c12','concept','M4','كم عدد محاور مشروع مكافحة تآكل القاعدة الضريبية ونقل الأرباح (BEPS)، وكم منها معايير دنيا ملزمة؟',
+ ['15 محوراً، أربعة منها معايير دنيا','15 محوراً، كلها معايير دنيا ملزمة','10 محاور، اثنان منها معايير دنيا','20 محوراً، خمسة منها معايير دنيا'],
+ 'صدرت حزمة BEPS عام 2015 بـ <b>خمسة عشر محوراً</b>، منها <b>أربعة معايير دنيا</b> ملزمة لأعضاء الإطار الشامل: المحور 5 (الممارسات الضريبية الضارة)، و6 (إساءة استخدام الاتفاقيات)، و13 (التقرير لكل بلد على حدة)، و14 (تسوية المنازعات).',
+ 'الوحدة 4 · الفصل 1: مشروع BEPS ومحاوره'),
+S('1c13','concept','M4','ما الموعد النهائي العام لتقديم إقرار معلومات القواعد العالمية (في غير سنة الانتقال الأولى)؟',
+ ['15 شهراً بعد اليوم الأخير من السنة المالية','18 شهراً بعد نهاية السنة المالية','4 أشهر بعد نهاية السنة المالية','28 يوماً بعد نهاية الربع'],
+ 'الموعد العام <b>15 شهراً</b> بعد نهاية السنة المالية، و<b>18 شهراً</b> لسنة الانتقال الأولى، وتُقدَّم إقرارات الضريبة الدنيا التكميلية المحلية وقاعدة إدراج الدخل في الموعد نفسه. و4 أشهر مهلة إقرار ضريبة الدخل العادية.',
+ 'الوحدة 4 · الفصل 5: المواعيد النهائية للتقديم'),
+S('1c14','concept','M4','ما علاقة إطار الركيزة الثانية بقانون الضريبة على الدخل القائم؟',
+ ['يُطبق بالإضافة إليه ولا يحل محله، فقد يخضع الكيان لضريبة الدخل ثم لضريبة تكميلية','يلغيه ويحل محله لجميع الشركات','يحل محله للشركات الأجنبية فقط','يحل محله في المناطق الخاصة كمركز قطر للمال'],
+ 'الإطار <b>إضافي</b>: يدفع الكيان ضريبة الدخل العادية، ثم إذا كان سعره الفعلي أقل من 15% يخضع <b>لضريبة تكميلية</b> ترفع العبء إلى الحد الأدنى. وكيانات المناطق الخاصة تخضع له أيضاً متى كانت ضمن مجموعة في النطاق.',
+ 'الوحدة 4 · الفصل 2: الهدف من الإطار وعلاقته بقانون الضريبة على الدخل'),
+S('1c15','concept','M4','أي العبارات التالية صحيحة بشأن الركيزة الأولى؟',
+ ['تعيد تخصيص جزء من حقوق فرض الضريبة لولايات الأسواق، ولم تدخل حيز النفاذ عالمياً بعد','مطبقة في قطر منذ 2025 مع الركيزة الثانية','تضع حداً أدنى للسعر الفعلي بنسبة 15%','حلّت محل الركيزة الثانية من 2027'],
+ 'الركيزة الأولى تجيب عن «<b>لمن يحق فرض الضريبة؟</b>» بإعادة تخصيص 25% من الأرباح التي تفوق عتبة الربحية للمجموعات فوق 20 مليار يورو، ولم تدخل حيز النفاذ لأن اتفاقيتها متعددة الأطراف لم تُفتح للتوقيع. أما «<b>ما الحد الأدنى؟</b>» فهي الركيزة الثانية المطبقة في قطر.',
+ 'الوحدة 4 · الفصل 1: الركيزة الأولى والركيزة الثانية'),
+
+S('1k1','class','M32','شركة قطرية مسجلة باعت بضائع لعميل في الهند، وصدّرتها فعلياً خلال 30 يوماً واحتفظت بالمستندات الجمركية. ما معالجة التوريد؟',
+ ['توريد بنسبة الصفر مع حق خصم المدخلات','توريد خاضع بالنسبة الأساسية 5%','توريد معفى بلا حق خصم','خارج نطاق الضريبة'],
+ 'تصدير السلع <b>خارج دول المجلس</b> توريد بنسبة <b>الصفر</b> متى صُدّرت فعلياً خلال <b>90 يوماً</b> واحتُفظ بالمستندات، فلا ضريبة على العميل وتبقى مدخلات المصدّر قابلة للخصم والاسترداد.',
+ 'الوحدة 3.2 · الفصل 18: نسبة الصفر والإعفاء'),
+S('1k2','class','M32','مالك عمارة يؤجر شققاً سكنية للعائلات. ما معالجة توريد الإيجار السكني؟',
+ ['توريد معفى، ولا تُخصم ضريبة مدخلاته المرتبطة به','توريد بنسبة الصفر مع حق الخصم','توريد خاضع بالنسبة الأساسية 5%','خارج النطاق لأنه ليس نشاطاً اقتصادياً'],
+ 'تأجير العقار <b>السكني</b> من أمثلة التوريد <b>المعفى</b>: لا ضريبة على المستأجر، لكن المؤجر لا يخصم ضريبة مدخلاته المرتبطة (كالصيانة)، فتصبح تكلفة عليه. والإيجار نشاط اقتصادي مستمر، فليس خارج النطاق.',
+ 'الوحدة 3.2 · الفصل 18: نسبة الصفر والإعفاء'),
+S('1k3','class','M32','دفعت شركة رواتب موظفيها بعقود عمل، ووزعت أرباحاً على مساهميها. ما معالجة هاتين المعاملتين؟',
+ ['خارج نطاق الضريبة: الرواتب لغياب الاستقلال، والأرباح عائد ملكية لا مقابل توريد','توريدات خاضعة بالنسبة الأساسية','توريدات معفاة بلا حق خصم','توريدات بنسبة الصفر'],
+ 'الرواتب <b>خارج النطاق</b> لأن الموظف لا يمارس نشاطاً <b>بصفة مستقلة</b>، وتوزيع الأرباح عائد على الملكية لا مقابل توريد. ومثلها معاملات أعضاء المجموعة الضريبية فيما بينهم.',
+ 'الوحدة 3.2 · الفصل 12: نطاق التوريد'),
+S('1k4','class','M32','منصة تجارة إلكترونية ناشئة في الدوحة يُتوقع أن تبلغ توريداتها الخاضعة 250,000 ريال في سنتها الأولى. ما وضعها من التسجيل؟',
+ ['يجوز لها التسجيل اختيارياً، ولا يلزمها التسجيل','يلزمها التسجيل إلزامياً خلال 30 يوماً','لا يجوز لها التسجيل مطلقاً','تسجّل فقط إذا صدّرت خارج قطر'],
+ 'المتوقع <b>250,000</b> يتجاوز حد التسجيل <b>الاختياري 182,000</b> ولا يبلغ <b>الإلزامي 364,000</b>، فيجوز لها التسجيل اختيارياً لتخصم مدخلاتها على تكاليف التأسيس، دون أن يلزمها ذلك.',
+ 'الوحدة 3.2 · الفصل 10: التسجيل'),
+S('1k5','class','M32','شركة مسجلة في قطر تلقت خدمات استشارية من مكتب في لندن غير مسجّل في قطر. من يحتسب الضريبة على هذه الخدمة؟',
+ ['الشركة القطرية بآلية الاحتساب العكسي','المكتب في لندن بعد تسجيله إلزامياً في قطر','لا أحد، فالخدمة من الخارج خارج النطاق','الهيئة العامة للضرائب عند الحدود'],
+ 'في <b>الاحتساب العكسي</b> ينتقل الالتزام من المورد غير المقيم إلى <b>العميل المسجّل في قطر</b>: يحتسب الضريبة ويدرجها مخرجات، ثم يخصمها مدخلات متى ارتبطت بنشاط خاضع، فيكون الأثر الصافي صفراً عند الخصم الكامل.',
+ 'الوحدة 3.2 · الفصل 13: الاحتساب العكسي'),
+S('1k6','class','M32','تاجر سيارات مستعملة اشترى سيارة من فرد غير مسجّل، ثم باعها لعميل. أي نظام يجوز له تطبيقه لتجنب تراكم الضريبة؟',
+ ['نظام هامش الربح: الضريبة على الفرق بين سعري البيع والشراء','الاحتساب العكسي على المشتري','نسبة الصفر لأنها سلعة مستعملة','الإعفاء لأن البائع الأصلي غير مسجّل'],
+ '<b>نظام هامش الربح</b> اختياري للسلع المستعملة المؤهلة كالسيارات والتحف، بشرط شرائها من شخص غير مسجّل (أو من خاضع طبّق الهامش). وتُحسب الضريبة على <b>الهامش</b> الذي يُعد شاملاً للضريبة: الهامش × 5 ÷ 105.',
+ 'الوحدة 3.2 · الفصل 19: نظام هامش الربح'),
+S('1k7','class','M4','مجموعة قطرية تعمل داخل قطر فقط بلا أي فرع أو كيان خارجها، وإيراداتها المجمعة مليار يورو سنوياً. هل تخضع للركيزة الثانية؟',
+ ['لا، لأنها مجموعة محلية بحتة لا تستوفي اختبار تعدد الجنسيات','نعم، لأن إيراداتها تجاوزت 750 مليون يورو','نعم، إذا كانت تعمل في قطاع الطاقة','نعم، لكنها تطبق قاعدة الأرباح غير الخاضعة فقط'],
+ 'الاختباران <b>متلازمان</b>: بُعد دولي (كيان أو منشأة دائمة واحدة على الأقل خارج ولاية الكيان الرئيسي النهائي) <b>و</b>إيرادات 750 مليون يورو. والمجموعة المحلية البحتة خارج النطاق <b>مهما بلغ حجمها</b>.',
+ 'الوحدة 4 · الفصل 2: اختبار مجموعة الكيانات متعددة الجنسيات'),
+S('1k8','class','M4','صندوق تقاعد مملوك بالكامل لمجموعة خاضعة للركيزة الثانية، يدير مزايا تقاعد موظفيها. كيف يُصنَّف؟',
+ ['كيان مستثنى: يُستبعد من الحسابات وتُحتسب إيراداته في عتبة 750 مليون يورو','كيان تأسيسي يخضع للضريبة الدنيا التكميلية المحلية','كيان رئيسي نهائي','مشروع مشترك يُحسب بطريقة حقوق الملكية'],
+ 'صناديق التقاعد من <b>الكيانات المستثناة</b> بحسب طبيعتها ووظيفتها، فلا يُحسب لها سعر فعلي ولا ضريبة تكميلية. لكن <b>إيراداتها تُحتسب</b> في اختبار 750 مليون يورو، لأنه يعتمد على البيانات المجمعة قبل استثناءات النطاق.',
+ 'الوحدة 4 · الفصل 2: الكيانات المستثناة'),
+S('1k9','class','M4','كيان تأسيسي في قطر ضمن مجموعة في النطاق، سعره الفعلي 9%. أي آلية تُطبق عليه أولاً؟',
+ ['الضريبة الدنيا التكميلية المحلية (DMTT) في قطر','قاعدة إدراج الدخل (IIR) لدى الكيان الرئيسي في الخارج','قاعدة الأرباح غير الخاضعة للضريبة (UTPR) في قطر','لا شيء، لأن ضريبة الدخل العادية تكفي'],
+ 'الأولوية لـ <b>DMTT</b>: تفرضها قطر على كياناتها لترفع السعر الفعلي إلى 15%، فتحمي حقها في الدخل الناشئ داخلها، ولا يبقى دخل منخفض الضريبة تطبق عليه دولة الكيان الرئيسي IIR. وقطر لم تطبق UTPR.',
+ 'الوحدة 4 · الفصل 3: آلية الفرض وقواعد الأولوية (المادة 23 مكرراً)'),
+S('1k10','class','M4','في مجموعة متعددة الجنسيات، الكيان الأعلى الذي يملك حصصاً مسيطرة في بقية الكيانات، ولا يملكه كيان آخر بحصة مسيطرة، ويُعد البيانات المالية المجمعة. ما تصنيفه؟',
+ ['الكيان الرئيسي النهائي','الكيان الرئيسي الوسيط','الكيان الرئيسي المملوك جزئياً','الكيان المعين المحلي'],
+ 'هذا هو <b>الكيان الرئيسي النهائي</b>، وبياناته المجمعة <b>مرجع اختبار الإيرادات</b>. أما الوسيط فيملك حصة في كيان آخر ويخضع لكيان أعلى، والمملوك جزئياً تملك جهاتٌ من خارج المجموعة أكثر من 20% من حصصه. والكيان المعين المحلي دور امتثال لا تصنيف ملكية.',
+ 'الوحدة 4 · الفصل 2: تصنيف الكيانات'),
+S('1k11','class','M4','أي الضرائب التالية تُعد «ضريبة مشمولة معدلة» عند حساب السعر الفعلي في قطر؟',
+ ['ضريبة الأنشطة الاجتماعية والرياضية بنسبة 2.5% (القانون 13 لسنة 2008)','ضريبة القيمة المضافة','الرسوم الجمركية على الواردات','ضريبة السلع والخدمات'],
+ 'الضرائب المشمولة هي المفروضة على <b>الدخل أو الأرباح</b>: ضريبة الدخل، وضرائب مركز قطر للمال، وضريبة <b>الأنشطة الاجتماعية والرياضية 2.5%</b>، والاستقطاع بشروط. أما القيمة المضافة وضريبة السلع والخدمات والرسوم الجمركية فغير معتمدة على الدخل، فلا تُحتسب.',
+ 'الوحدة 4 · الفصل 3: الضرائب المشمولة وغير المشمولة المعدلة'),
+S('1k12','class','M4','كيان يملك فيه الكيان الرئيسي النهائي 55% ويُحتسب في البيانات المجمعة بطريقة حقوق الملكية. ما تصنيفه وفق القواعد العالمية؟',
+ ['مشروع مشترك','كيان تأسيسي مملوك لأقلية','كيان مستثنى','كيان شفاف ضريبياً'],
+ '<b>المشروع المشترك</b>: حصة الكيان الرئيسي النهائي <b>50% فأكثر</b> ويُحتسب بطريقة <b>حقوق الملكية</b>، ويُعامل هو وشركاته التابعة كمجموعة منفصلة لأغراض الحساب. أما المملوك لأقلية فحصته 30% أو أقل مع بقائه مجمّعاً.',
+ 'الوحدة 4 · الفصل 2: المشروع المشترك والكيان المملوك لأقلية'),
+
+T('1t1','calc','M32','الوحدة 3.2 · الفصل 17: قيمة التوريد (المادة 17)',function(){
+ var v=R(4,180)*500,t=v*0.05;
+ return {q:'باعت شركة مسجلة أجهزة لعميل بقيمة '+M(v)+' دون الضريبة، وهو توريد خاضع بالنسبة الأساسية. كم ضريبة القيمة المضافة على الفاتورة؟',
+ o:[M(t),M(v*5/105),M(v*0.1),M(v*1.05)],
+ ex:'على قيمة <b>صافية</b> (دون الضريبة): الضريبة = القيمة × 5%: '+F(v)+' × 5% = <b>'+M(t)+'</b>، والإجمالي على العميل '+M(v*1.05)+'. ونسبة 5 ÷ 105 تُستخدم فقط لاستخراج الضريبة من سعر <b>شامل</b> لها.'};}),
+T('1t2','calc','M32','الوحدة 3.2 · الفصل 17: قيمة التوريد',function(){
+ var k=R(2,90)*10,p=k*105,t=k*5;
+ return {q:'باع متجر سلعة لمستهلك بسعر '+M(p)+' شاملاً ضريبة القيمة المضافة بنسبة 5%. كم الضريبة المتضمنة في السعر؟',
+ o:[M(t),M(p*0.05),M(0),M(p*0.1)],
+ ex:'السعر <b>شامل</b> للضريبة، فالضريبة = السعر × 5 ÷ 105: '+F(p)+' × 5 ÷ 105 = <b>'+M(t)+'</b>، والقيمة قبل الضريبة '+F(p-t)+'. وحساب 5% مباشرة على السعر الشامل خطأ شائع لأنه يحسب ضريبة على الضريبة.'};}),
+T('1t3','calc','M32','الوحدة 3.2 · الفصل 14: الضريبة المستحقة وضريبة المدخلات',function(){
+ var s=R(20,120)*10000,p=R(5,18)*10000,o=s*0.05,i=p*0.05;
+ return {q:'تاجر مسجّل باع خلال الربع سلعاً خاضعة بقيمة '+M(s)+'، واشترى بضاعة لنشاطه بقيمة '+M(p)+' بفواتير ضريبية صالحة، والمبالغ دون الضريبة. كم صافي الضريبة المستحق السداد عن الربع؟',
+ o:[M(o-i),M(o),M(o+i),M(i)],
+ ex:'الصافي = ضريبة المخرجات − ضريبة المدخلات القابلة للخصم: ('+F(s)+' × 5%) − ('+F(p)+' × 5%) = '+F(o)+' − '+F(i)+' = <b>'+M(o-i)+'</b>. فالتاجر وسيط يورّد الفرق فقط، والعبء على المستهلك النهائي.'};}),
+T('1t4','calc','M32','الوحدة 3.2 · الفصل 22: الجزاءات (المادة 41)',function(){
+ var d=R(12,140),raw=d*500,c=Math.min(raw,45000),cap=raw>45000;
+ return {q:'تأخر خاضع للضريبة '+d+' يوماً في تقديم إقرار القيمة المضافة عن فترة ربعية واحدة. كم جزاء التأخير في تقديم الإقرار؟',
+ o:[M(c),cap?M(raw):M(45000),M(d*1000),M(10000)],
+ ex:'جزاء تأخير إقرار القيمة المضافة <b>500 ريال يومياً بحد أقصى 45,000 ريال لكل فترة</b>: '+d+' × 500 = '+(cap?F(raw)+'، وهو يتجاوز الحد فيُطبق <b>45,000 ريال</b>':'<b>'+M(c)+'</b>، وهو دون الحد')+'. وحد 180,000 ريال يخص تأخير إقرار ضريبة الدخل لا القيمة المضافة.'};}),
+T('1t5','calc','M32','الوحدة 3.2 · الفصل 11: الالتزامات اللاحقة للتسجيل (المادتان 54 و56 من اللائحة)',function(){
+ var y=pick([2027,2028]),qm=pick([2,5,8,11]),end=EOM(y,qm),grp=Math.random()<0.35,n=grp?45:28;
+ return {q:(grp?'مجموعة ضريبية مسجلة':'شركة مسجلة')+' تنتهي فترتها الضريبية الربعية في '+DT(end)+'. ما آخر موعد لتقديم الإقرار وسداد الضريبة؟',
+ o:[DT(ADD(end,n)),DT(ADD(end,grp?28:45)),DT(ADD(end,30)),DT(ADD(end,15))],
+ ex:'يُقدَّم الإقرار ويُسدد خلال <b>'+n+' يوماً</b> من نهاية الفترة'+(grp?' لأنه إقرار <b>مجموعة ضريبية</b>':'')+': '+DT(end)+' + '+n+' يوماً = <b>'+DT(ADD(end,n))+'</b>. والمهلة 28 يوماً للخاضع المنفرد و45 يوماً للمجموعة الضريبية.'};}),
+T('1t6','calc','M4','الوحدة 4 · الفصل 3: خطوات احتساب الضريبة التكميلية',function(){
+ var i=R(2,12)*5000000,r=pick([6,8,9,10,11,12,13,14]),tx=i*r/100;
+ return {q:'بعد التجميع على مستوى الولاية (ص): صافي الدخل وفق القواعد العالمية '+E(i)+'، وإجمالي الضرائب المشمولة المعدلة '+E(tx)+'. ما السعر الفعلي للضريبة؟',
+ o:[r+'%',(15-r)+'%','15%',P(100*r/(100+r))],
+ ex:'السعر الفعلي = الضرائب المشمولة المعدلة ÷ صافي الدخل وفق القواعد العالمية، مجمعاً على مستوى الولاية: '+F(tx)+' ÷ '+F(i)+' = <b>'+r+'%</b>. وهو أقل من 15%، فالولاية منخفضة الضريبة وتنشأ نسبة ضريبة تكميلية قدرها '+(15-r)+'%.'};}),
+T('1t7','calc','M4','الوحدة 4 · الفصل 3: المعادلات الأساسية',function(){
+ var x=R(4,60)*1000000,r=pick([7,8,9,10,11,12,13,14]),tut=x*(15-r)/100;
+ return {q:'ولاية قضائية سعرها الفعلي '+r+'%، وربحها الفائض بعد استبعاد جوهر النشاط '+E(x)+'. كم الضريبة التكميلية؟',
+ o:[E(tut),E(x*0.15),E(x*r/100),E(x*(15+r)/100)],
+ ex:'نسبة الضريبة التكميلية = 15% − '+r+'% = '+(15-r)+'%. والضريبة التكميلية = الربح الفائض × النسبة: '+F(x)+' × '+(15-r)+'% = <b>'+E(tut)+'</b>. ولا تُضرب في 15% كاملة لأن الولاية تحملت '+r+'% فعلاً.'};}),
+T('1t8','calc','M4','الوحدة 4 · الفصل 5: المواعيد النهائية للتقديم',function(){
+ var first=Math.random()<0.5,ym=first?pick([[2025,11],[2026,2],[2026,5],[2026,8]]):[pick([2027,2028]),pick([11,5,2,8])],y=ym[0],m=ym[1],end=EOM(y,m),n=first?18:15;
+ return {q:'مجموعة خاضعة للركيزة الثانية تنتهي سنتها المالية في '+DT(end)+'، وهي '+(first?'أول سنة تخضع فيها المجموعة للإطار (سنة الانتقال الأولى)':'ليست سنة الانتقال الأولى')+'. ما آخر موعد لتقديم إقرار معلومات القواعد العالمية؟',
+ o:[DT(MPLUS(y,m,n)),DT(MPLUS(y,m,first?15:18)),DT(MPLUS(y,m,12)),DT(MPLUS(y,m,4))],
+ ex:'يُقدَّم الإقرار خلال <b>'+n+' شهراً</b> بعد نهاية السنة المالية'+(first?' لأنها سنة الانتقال الأولى':'')+': '+DT(end)+' + '+n+' شهراً = <b>'+DT(MPLUS(y,m,n))+'</b>. والقاعدة: 15 شهراً عموماً و18 شهراً لسنة الانتقال الأولى، وفي الموعد نفسه إقرارات DMTT وIIR.'};}),
+T('1t9','calc','M4','الوحدة 4 · الملحق أ: استبعاد الدخل على أساس جوهر النشاط',function(){
+ var p=R(5,90)*1000000,s=p*0.096;
+ return {q:'بلغت تكاليف الرواتب المؤهلة لكيانات مجموعة في قطر '+M(p)+' في السنة المالية 2025. كم استبعاد الرواتب ضمن استبعاد الدخل على أساس جوهر النشاط؟',
+ o:[M(s),M(p*0.076),M(p*0.05),M(p*0.15)],
+ ex:'نسبة الرواتب لسنة 2025 <b>9.6%</b>: '+F(p)+' × 9.6% = <b>'+M(s)+'</b>. و7.6% نسبة الأصول الملموسة لسنة 2025، والنسبتان تنخفضان تدريجياً إلى 5% بحلول 2033.'};})
+];
+
+/* ================= LEVEL 2 bank ================= */
+var B2=[
+S('2c1','concept','M32','ما شروط خصم ضريبة المدخلات؟',
+ ['التسجيل، وتلقي التوريد، وحيازة فاتورة ضريبية صالحة أو وثيقة جمركية أو فاتورة احتساب عكسي، قبل سقوط الحق بمضي 5 سنوات','سداد ثمن التوريد بالكامل فقط، دون حاجة لفاتورة','أن يكون المورد مقيماً في قطر، ولو لم يكن العميل مسجلاً','حيازة عرض سعر من المورد قبل نهاية الفترة'],
+ 'يُشترط <b>التسجيل</b>، و<b>تلقي التوريد</b>، و<b>مستند صالح</b>: فاتورة ضريبية، أو وثيقة جمركية للاستيراد، أو فاتورة احتساب عكسي. ويسقط الحق بعد <b>5 سنوات</b> من نهاية السنة التي اكتملت فيها الشروط. فلا خصم قبل وصول الفاتورة ولو سُدد الثمن.',
+ 'الوحدة 3.2 · الفصل 14: الضريبة المستحقة وضريبة المدخلات'),
+S('2c2','concept','M32','متى يجوز للمورد تسوية ضريبة «الدين المعدوم»؟',
+ ['إذا فوتر التوريد وسدد ضريبته، ومضى 12 شهراً على الأقل بعد نهاية الفترة، وبذل جهود التحصيل، وشطب المبلغ وأخطر العميل','بمجرد تأخر العميل في السداد شهراً واحداً','إذا لم يُصدر فاتورة للعميل أصلاً','بعد 5 سنوات من تاريخ التوريد فقط'],
+ 'تسوية الدين المعدوم بشروط مجتمعة: فاتورة وسداد الضريبة، و<b>12 شهراً</b> على الأقل بعد نهاية الفترة، وجهود تحصيل، وشطب المبلغ، و<b>إخطار العميل</b> الذي يلتزم بدوره بتسوية ما خصمه من مدخلات.',
+ 'الوحدة 3.2 · الفصل 14: الضريبة المستحقة وضريبة المدخلات'),
+S('2c3','concept','M32','ما الذي يُعد «توريداً مفترضاً» للسلع وفق المادة 6؟',
+ ['التنازل عن سلع لغير غايات النشاط أو الاحتفاظ بها بعد التوقف عن النشاط، متى سبق خصم ضريبة مدخلاتها','كل توريد يتم بخصم تجاري موثق','بيع السلع بالتقسيط لعميل مسجّل','تصدير السلع خارج دول المجلس'],
+ 'التوريد المفترض يُعامل كتوريد خاضع <b>رغم غياب المقابل</b>، لاسترداد ضريبة سبق خصمها: التنازل لغير غايات النشاط، والاحتفاظ بالسلع بعد التوقف، والتوريد دون مقابل، وتغيير الاستخدام لتوريدات غير خاضعة. وقيمته التكلفة، أو القيمة السوقية عند تعذرها.',
+ 'الوحدة 3.2 · الفصل 12: التوريد المفترض (المادة 6)'),
+S('2c4','concept','M32','ما شروط استثناء الهدايا والعينات من التوريد المفترض؟',
+ ['ألا تتجاوز 500 ريال لكل عميل و50,000 ريال للجميع سنوياً، بغرض تسويقي، مع توثيق الكمية والقيمة وحفظ المستندات','ألا تتجاوز 1,000 ريال لكل عميل دون شروط أخرى','أن تُقدَّم للموظفين فقط','أن تكون السلع مستوردة من خارج دول المجلس'],
+ 'خمسة شروط <b>معاً</b> (المادة 2 من اللائحة): <b>500 ريال لكل عميل</b> سنوياً، و<b>50,000 ريال للجميع</b> سنوياً، وغرض تسويقي، وتوثيق الكمية والقيمة، وحفظ المستندات. وإذا تخلف شرط عوملت كتوريد مفترض على أساس التكلفة.',
+ 'الوحدة 3.2 · الفصل 12: نطاق التوريد (المادة 2 من اللائحة)'),
+S('2c5','concept','M32','ما المقصود بـ «المجموعة الضريبية» في ضريبة القيمة المضافة؟',
+ ['أشخاص مرتبطون بمعايير السيطرة يُسجَّلون كشخص واحد، ومعاملاتهم الداخلية خارج النطاق، ويقدمون إقراراً موحداً خلال 45 يوماً','شركات من قطاع واحد تتقاسم حد التسجيل','كل الشركات المدرجة في البورصة','مجموعة متعددة الجنسيات بإيرادات 750 مليون يورو'],
+ 'المجموعة الضريبية (المادة 41 من اللائحة) شركات مرتبطة <b>بالسيطرة</b> تُعامل كشخص واحد: معاملاتها الداخلية <b>خارج النطاق</b>، وإقرار موحد لتوريداتها الخارجية خلال <b>45 يوماً</b>. ولا علاقة لها بمجموعات الركيزة الثانية.',
+ 'الوحدة 3.2 · الفصل 10: التسجيل (المادة 41 من اللائحة)'),
+S('2c6','concept','M32','لمن يجوز «تعليق التسجيل» في ضريبة القيمة المضافة؟',
+ ['لمن تقتصر توريداته على نسبة الصفر 12 شهراً على الأقل ولا يتلقى توريدات بالاحتساب العكسي','لمن تقل توريداته عن 364,000 ريال','لمن تأخر في تقديم إقرارين متتاليين','لكل خاضع يطلب ذلك دون شروط'],
+ 'التعليق (المادة 39 من اللائحة) لمن يقتصر على توريدات <b>بنسبة الصفر</b> 12 شهراً ولا يتلقى توريدات <b>بالاحتساب العكسي</b>، وتبت الهيئة خلال 30 يوماً. ويترتب عليه تعليق الإقرارات، وعدم الخصم أو الاسترداد، وتسوية مدخلات الأصول الرأسمالية، والتوريد المفترض للمخزون.',
+ 'الوحدة 3.2 · الفصل 10: التسجيل (المادة 39 من اللائحة)'),
+S('2c7','concept','M32','ما الذي يُستبعد من «قيمة التوريد» عند حساب الضريبة؟',
+ ['الدعم الحكومي، والخصومات الموثقة بسياسة واضحة، والتعويضات التي ليست مقابلاً، والتأمينات المستردة','الضريبة الانتقائية المفروضة على السلعة','النفقات التي يفرضها المورد على العميل','الرسوم والضرائب الأخرى غير القيمة المضافة'],
+ 'قيمة التوريد (المادة 17) = المقابل دون القيمة المضافة، <b>شاملاً</b> النفقات والرسوم والضرائب الأخرى ومنها <b>الضريبة الانتقائية</b>. ويُستبعد: الدعم الحكومي، والخصومات الموثقة، والتعويضات، والنفقات المدفوعة نيابة عن العميل دون خصم ضريبتها، والتأمينات المستردة.',
+ 'الوحدة 3.2 · الفصل 17: قيمة التوريد (المادة 17)'),
+S('2c8','concept','M4','وفق قواعد الأولوية، ما ترتيب تطبيق آليات فرض الضريبة التكميلية؟',
+ ['الضريبة الدنيا التكميلية المحلية أولاً، ثم قاعدة إدراج الدخل على المتبقي، ثم قاعدة الأرباح غير الخاضعة كشبكة أمان أخيرة','قاعدة إدراج الدخل أولاً لأنها تمنح الأولوية للدولة الأم','تُطبق الآليات الثلاث معاً بالتوزيع النسبي','يختار المكلف الآلية الأقل عبئاً'],
+ 'التسلسل: <b>DMTT</b> أولاً تحمي حق دولة الكيان، ثم <b>IIR</b> لدى الكيان الرئيسي على ما تبقى، ثم <b>UTPR</b> شبكة أمان أخيرة توزع الضريبة غير المحصلة بصيغة الرواتب والأصول الملموسة. وقطر تطبق الأوليين فقط.',
+ 'الوحدة 4 · الفصل 3: آلية الفرض وقواعد الأولوية'),
+S('2c9','concept','M4','ما موقف قطر من قاعدة الأرباح غير الخاضعة للضريبة (UTPR)؟',
+ ['لم تختر قطر تطبيقها، مكتفية بالضريبة الدنيا التكميلية المحلية وقاعدة إدراج الدخل، وقد تطبقها دول أخرى','طبقتها قطر منذ 1 يناير 2025 كآلية رئيسية','طبقتها قطر على كيانات المناطق الحرة فقط','ألغتها منظمة التعاون الاقتصادي والتنمية نهائياً'],
+ 'لم تعتمد قطر <b>UTPR</b> حتى إعداد المادة، فـ DMTT تستوعب الفرق داخل نطاقها السيادي قبل توزيعه دولياً. لكن القاعدة تبقى دولية، وطبقها الاتحاد الأوروبي والمملكة المتحدة واليابان، وقد تُفعَّل إذا لم يبلغ الدخل منخفض الضريبة الحد الأدنى عبر DMTT أو IIR.',
+ 'الوحدة 4 · الفصل 3: قاعدة الأرباح غير الخاضعة للضريبة'),
+S('2c10','concept','M4','ما أثر «استبعاد الدخل على أساس جوهر النشاط» (SBIE)؟',
+ ['يقلل الربح الفائض الخاضع للضريبة التكميلية دون أن يغيّر السعر الفعلي','يرفع السعر الفعلي لأنه يخفض المقام','يلغي الضريبة التكميلية في كل ولاية فيها موظفون','يزيد الضرائب المشمولة المعدلة'],
+ 'SBIE خصم تقديري يعادل نسبة من <b>الرواتب المؤهلة</b> والأصول الملموسة المؤهلة، يُطرح من صافي الدخل للوصول إلى <b>الربح الفائض</b>. فهو يخفّض <b>الوعاء</b> ولا يدخل في معادلة السعر الفعلي، فيبقى السعر كما هو.',
+ 'الوحدة 4 · الفصل 3: استبعاد الدخل على أساس جوهر النشاط'),
+S('2c11','concept','M4','مجموعة تأهلت لملاذ آمن فصارت ضريبتها التكميلية في قطر صفراً. ما أثر ذلك على التزاماتها الإجرائية؟',
+ ['تبقى ملزمة بالتسجيل والإخطار وتقديم الإقرارات رغم أن الضريبة صفر','تُعفى من كل الالتزامات في تلك الولاية','تُعفى من التسجيل وتبقى ملزمة بالإقرار فقط','تُعفى في السنة الأولى فقط'],
+ 'التأهل لأي ملاذ آمن أو استبعاد <b>لا يعفي من الامتثال</b>: التسجيل والإخطار وإقرار معلومات القواعد العالمية تبقى واجبة <b>حتى لو بلغت الضريبة التكميلية صفراً</b>.',
+ 'الوحدة 4 · الفصل 4: الملاذ الآمن لا يعفي من الامتثال'),
+S('2c12','concept','M4','ما دور «الكيان المعين المحلي» في إطار الركيزة الثانية؟',
+ ['كيان تعيّنه المجموعة في قطر للوفاء بالتزامات التسجيل والإخطار والتقديم، ويكون نقطة الاتصال أمام الهيئة','كيان يحدد نسبة الضريبة التكميلية بتقديره المستقل','كيان يمثل المجموعة أمام المحاكم في كل النزاعات','الكيان الرئيسي النهائي دائماً'],
+ 'تعيّن المجموعة <b>كياناً معيناً محلياً</b> للوفاء بالتزامات <b>التسجيل والإخطار والتقديم</b>، فيكون نقطة الاتصال والمسؤولية أمام الهيئة، ويقدّم إقرارات DMTT وIIR في موعد إقرار المعلومات نفسه. ولا يحسب الضريبة بتقديره، ولا يلزم أن يكون الكيان الرئيسي.',
+ 'الوحدة 4 · الفصل 5: دور الكيان المعين المحلي'),
+S('2c13','concept','M4','ما نطاق الإعفاء الانتقالي من جزاءات الركيزة الثانية؟',
+ ['السنوات المالية التي تبدأ في أو قبل 31 ديسمبر 2026 دون ما ينتهي بعد 30 يونيو 2028، متى أثبتت المجموعة تدابير معقولة وحسن نية','كل السنوات المالية حتى 2030 دون شروط','السنة المالية الأولى فقط','إعفاء دائم لكل مجموعة لها كيان معين محلي'],
+ 'الإعفاء الانتقالي للسنوات التي تبدأ <b>في أو قبل 31 ديسمبر 2026</b>، على ألا يشمل سنة تنتهي <b>بعد 30 يونيو 2028</b>، ويُنظر فيه متى أثبتت المجموعة أنها اتخذت <b>تدابير معقولة</b> وأنشأت الأنظمة المناسبة <b>بحسن نية</b>.',
+ 'الوحدة 4 · الفصل 5: الجزاءات والإعفاء الانتقالي'),
+S('2c14','concept','M4','على أي جزء من الأرباح الفائضة تُطبق الضريبة الدنيا التكميلية المحلية لكيان تأسيسي في قطر غير مملوك بالكامل للمجموعة؟',
+ ['على 100% من الأرباح الفائضة، ولو لم يكن مملوكاً بالكامل','على حصة المجموعة فقط بحسب نسبة الملكية','على 50% فقط إذا كان مشروعاً مشتركاً','لا تُطبق إلا على الكيانات المملوكة بالكامل'],
+ 'تُطبق DMTT على <b>100%</b> من الأرباح الفائضة لأي كيان تأسيسي في قطر <b>حتى وإن لم يكن مملوكاً بالكامل</b>، وكذلك للمشروع المشترك. أما في قاعدة إدراج الدخل فتُخصص حصة الكيان الرئيسي بحسب نسبة ملكيته.',
+ 'الوحدة 4 · الفصل 3: الضريبة الدنيا التكميلية المحلية'),
+S('2c15','concept','M4','لماذا اختارت قطر تطبيق الضريبة الدنيا التكميلية المحلية المؤهلة (QDMTT)؟',
+ ['لحماية قاعدتها الضريبية وتحصيل الضريبة التكميلية على الدخل المتولد فيها قبل أن تفرضها دول أخرى','لإلغاء ضريبة الدخل على الشركات الأجنبية','لأن القواعد العالمية تمنع تطبيق قاعدة إدراج الدخل','لتطبيق ضريبة القيمة المضافة بنسبة 15%'],
+ 'أسباب اختيار DMTT: <b>السيادة الضريبية</b> وحماية القاعدة، و<b>الأولوية في التحصيل</b> لأنها تُطبق قبل IIR، و<b>جاذبية الاستثمار</b> لأن المستثمر يدفع التكميلية في قطر لا في بلده، و<b>التوافق الدولي</b>: الضريبة المؤهلة تُستبعد من حساب IIR وUTPR في الدول الأخرى.',
+ 'الوحدة 4 · الفصل 3: أسباب اختيار قطر لتطبيق DMTT'),
+
+S('2k1','class','M32','باعت شركة طيران قطرية تذكرة الدوحة – لندن تشمل الوجبات واستخدام صالة الانتظار بسعر واحد. ما معالجة التذكرة؟',
+ ['توريد واحد يأخذ معالجة النقل الدولي: نسبة الصفر على السعر كله','تُجزأ: النقل بنسبة الصفر والوجبات والصالة بنسبة 5%','الكل خاضع بنسبة 5% لأن الوجبات تُستهلك في قطر','الكل معفى لأنه نقل ركاب'],
+ 'التوريد <b>الواحد</b> له مكون رئيسي (النقل الدولي) ومكونات ثانوية (الوجبات والصالة) بسعر واحد، فيأخذ <b>معالجة الرئيسي</b>: نسبة الصفر على السعر كله. وتجزئة التذكرة خطأ شائع.',
+ 'الوحدة 3.2 · الفصل 17: قيمة التوريد'),
+S('2k2','class','M32','شركة مسجلة دفعت ضريبة على عشاء عمل لعملائها وعلى اشتراكات نادٍ رياضي لموظفيها. ما معالجة هذه الضريبة؟',
+ ['غير قابلة للخصم: الترفيه ومزايا الموظفين من المدخلات الممنوعة','قابلة للخصم بالكامل لأنها مصروفات نشاط','قابلة للخصم بنسبة 50%','تُسترد نقداً من الهيئة دون إدراجها في الإقرار'],
+ 'لا تُخصم ضريبة المدخلات المرتبطة بـ <b>الترفيه</b> (عشاء عمل لعميل)، أو <b>مزايا الموظفين</b> (اشتراكات النادي)، أو الاستخدام الشخصي، أو المركبات، أو التوريدات المعفاة، ولو كانت مصروفات نشاط محاسبياً.',
+ 'الوحدة 3.2 · الفصل 14: الضريبة المستحقة وضريبة المدخلات'),
+S('2k3','class','M32','مكتب هندسي في دبي قدّم خدمات تصميم لمبنى يقع في الدوحة. أين مكان توريد هذه الخدمة؟',
+ ['في قطر، لأن خدمات العقار يكون مكان توريدها مكان العقار','في الإمارات، لأنها مكان إقامة المورد','في مكان إقامة العميل أياً كان','خارج دول المجلس'],
+ 'خدمات العقار من <b>الحالات الخاصة</b> (المادة 14): العبرة بـ <b>مكان العقار</b> لا بإقامة المورد. والقاعدة العامة (إقامة المورد) لا تُطبق متى وُجدت حالة خاصة.',
+ 'الوحدة 3.2 · الفصل 12: مكان التوريد (المادة 14 من المشروع)'),
+S('2k4','class','M32','وزعت شركة هدايا تسويقية قيمة كل منها 650 ريالاً على 30 عميلاً خلال السنة، مع توثيق كامل. ما معالجتها؟',
+ ['توريد مفترض على أساس التكلفة، لأن الهدية تجاوزت 500 ريال للعميل','ليست توريداً مفترضاً لأن المجموع أقل من 50,000 ريال','توريد معفى','خارج النطاق لأنها بلا مقابل'],
+ 'الشروط <b>مجتمعة</b>: المجموع 650 × 30 = 19,500 أقل من 50,000، لكن <b>650 تتجاوز حد 500 ريال للعميل</b>، فيتخلف شرط ويُعامل التوزيع كتوريد <b>مفترض</b> على أساس التكلفة.',
+ 'الوحدة 3.2 · الفصل 12: التوريد المفترض (المادة 2 من اللائحة)'),
+S('2k5','class','M32','تاجر مسجّل باع سبائك ذهب استثمارية نقاوتها 99.9%. ما معالجة التوريد؟',
+ ['توريد بنسبة الصفر','توريد خاضع بنسبة 5%','توريد معفى بلا حق خصم','يُطبق عليه نظام هامش الربح'],
+ 'توريد المعادن الاستثمارية (الذهب والفضة والبلاتين) بنقاوة <b>99% فأكثر</b>، وأول توريد لها، من حالات <b>نسبة الصفر</b>. ولا يُطبق نظام الهامش على المعادن الثمينة والأحجار الكريمة.',
+ 'الوحدة 3.2 · الفصل 18: نسبة الصفر والإعفاء'),
+S('2k6','class','M32','باع فرد مجموعته الفنية الخاصة التي اقتناها لهوايته على مدى سنوات. هل يُعد خاضعاً للضريبة عن هذا البيع؟',
+ ['لا، لأنه لا يمارس نشاطاً اقتصادياً مستمراً بهدف الدخل','نعم، لأن قيمة المجموعة تتجاوز 364,000 ريال','نعم، ويطبق نظام هامش الربح','نعم، بنسبة الصفر'],
+ 'الخاضع للضريبة يمارس <b>نشاطاً اقتصادياً</b> مستمراً ومنتظماً بهدف الدخل، <b>بصفة مستقلة</b>. وبيع الفرد مقتنياته الخاصة ليس نشاطاً اقتصادياً، كما أن الشركة القابضة السلبية والموظف بعقد عمل ليسا خاضعين.',
+ 'الوحدة 3.2 · الفصل 9: الإطار العام ونطاق الخضوع'),
+S('2k7','class','M32','بنك يحصّل هامش فائدة على القروض التي يمنحها. ما المعالجة المرجحة لهذا التوريد؟',
+ ['توريد معفى من الخدمات المالية، ولا تُخصم مدخلاته المرتبطة به','توريد بنسبة الصفر','توريد خاضع بنسبة 5% مع حق الخصم','خارج النطاق لأنه عائد مالي'],
+ 'من أبرز صور الإعفاء <b>بعض الخدمات المالية</b>، فلا ضريبة على العميل ولا خصم للمدخلات المرتبطة. لذا يحتاج البنك الذي يقدم أيضاً خدمات خاضعة إلى <b>نسبة خصم جزئي</b> لمدخلاته المشتركة.',
+ 'الوحدة 3.2 · الفصل 18: نسبة الصفر والإعفاء'),
+S('2k8','class','M4','مجموعة كيانها الرئيسي النهائي في قطر، ولها تابعة في ولاية سعرها الفعلي 0% لا تطبق ضريبة دنيا محلية مؤهلة. كيف يُفرض الحد الأدنى على دخل التابعة؟',
+ ['بقاعدة إدراج الدخل (IIR) لدى الكيان الرئيسي في قطر','بالضريبة الدنيا التكميلية المحلية القطرية على التابعة','بقاعدة الأرباح غير الخاضعة في قطر','لا يُفرض شيء لأن التابعة خارج قطر'],
+ 'الكيان الرئيسي في قطر تلزمه <b>IIR</b> (المادة 23 مكرراً/1) باحتساب الضريبة التكميلية على الدخل منخفض الضريبة لكياناته <b>الأجنبية</b>، بالقدر الذي لم يخضع لضريبة دنيا محلية مؤهلة في ولايتها. أما DMTT القطرية فتخص الكيانات <b>داخل</b> قطر.',
+ 'الوحدة 4 · الفصل 3: قاعدة إدراج الدخل'),
+S('2k9','class','M4','مجموعة دولية بلغت إيراداتها المجمعة 800 مليون يورو في سنة واحدة فقط من السنوات الأربع السابقة، و700 مليون في كل من الثلاث الأخرى. ما وضعها؟',
+ ['خارج النطاق، لأن العتبة يجب أن تتحقق في سنتين على الأقل من الأربع','ضمن النطاق لأنها تجاوزت العتبة مرة','ضمن النطاق لأن متوسطها قريب من العتبة','ضمن النطاق إذا اختارت ذلك'],
+ 'العتبة <b>750 مليون يورو في سنتين على الأقل</b> من السنوات الأربع السابقة، ولا يكفي تحققها مرة واحدة ولا يُعتد بالمتوسط. ويُعاد الاختبار لكل سنة مالية، فقد تدخل المجموعة النطاق لاحقاً.',
+ 'الوحدة 4 · الفصل 2: اختبار الإيرادات'),
+S('2k10','class','M4','كيان يملك فيه الكيان الرئيسي النهائي 25% ويبقى مجمّعاً في بياناته المالية. ما تصنيفه؟',
+ ['كيان تأسيسي مملوك لأقلية، يُحسب له السعر الفعلي والضريبة التكميلية بشكل مستقل','مشروع مشترك','كيان رئيسي مملوك جزئياً','كيان مستثنى'],
+ '<b>الكيان المملوك لأقلية</b>: حصة الكيان الرئيسي النهائي <b>30% أو أقل</b> مع بقائه مجمّعاً، فيُحسب له السعر الفعلي والضريبة التكميلية <b>بشكل مستقل</b>. أما المشروع المشترك فحصته 50% فأكثر ويُحتسب بحقوق الملكية.',
+ 'الوحدة 4 · الفصل 2: المشروع المشترك والكيان المملوك لأقلية'),
+S('2k11','class','M4','شراكة قانونية مملوكة لمجموعة تتمتع بالشفافية الضريبية في الولاية التي أُنشئت فيها، فلا تُعامل مكلفاً مستقلاً ويُنسب دخلها لشركائها. ما تصنيفها؟',
+ ['كيان ممرر (شفاف ضريبياً)','كيان مستثنى','كيان عديم الجنسية','كيان رئيسي وسيط'],
+ 'الكيان <b>الممرر</b> شفاف ضريبياً في ولاية إنشائه، فلا يُعامل مكلفاً مستقلاً ويُنسب دخله إلى مالكيه، والشراكات مثاله الشائع. وتصنيفه يحدد إلى أي ولاية يُنسب دخله في الحساب.',
+ 'الوحدة 4 · الفصل 2: الكيانات الممررة والشفافة ضريبياً'),
+S('2k12','class','M4','مجموعة دخلت نطاق القواعد العالمية قبل ثلاث سنوات، ولها كيانات تأسيسية في خمس ولايات، وقيمة أصولها الملموسة خارج الولاية المرجعية 40 مليون يورو، ولا يملكها كيان رئيسي يطبق قاعدة إدراج دخل مؤهلة. ما وضعها؟',
+ ['مؤهلة لاستبعاد النشاط الدولي في المرحلة الأولية من الضريبة الدنيا التكميلية المحلية','غير مؤهلة لأن عدد ولاياتها يتجاوز الحد','غير مؤهلة لأن أصولها تتجاوز 10 ملايين يورو','مؤهلة للحد الأدنى للاستبعاد بصفة دائمة'],
+ 'شروط الاستبعاد: <b>5 سنوات</b> كحد أقصى من أول سنة في النطاق، و<b>6 ولايات</b> كحد أقصى، وأصول ملموسة خارج الولاية المرجعية <b>لا تتجاوز 50 مليون يورو</b>، وألا يملكها كيان رئيسي يطبق IIR مؤهلة. والحالة تستوفيها كلها (3 سنوات، و5 ولايات، و40 مليوناً).',
+ 'الوحدة 4 · الفصل 4: استبعاد النشاط الدولي في المرحلة الأولية'),
+S('2k13','class','M4','كيان مقيم ضريبياً في ولايتين لا تربطهما اتفاقية لتجنب الازدواج. أين يُحدد موقعه لأغراض الركيزة الثانية؟',
+ ['في الولاية التي سُددت فيها أعلى قيمة من الضرائب المشمولة، ثم التي تحقق أكبر استبعاد لجوهر النشاط','في الولاية التي أُنشئ فيها دائماً','في الولايتين معاً بالتناصف','في ولاية قضائية عديمة الجنسية'],
+ 'الكيان <b>مزدوج الإقامة</b>: تُحل الازدواجية أولاً بالاتفاقية إن وُجدت، وإلا فالأولوية لولاية <b>أعلى ضرائب مشمولة مسددة</b>، ثم لولاية <b>أكبر استبعاد لجوهر النشاط</b>. وقواعد الموقع مستقلة عن مفاهيم القانون المحلي.',
+ 'الوحدة 4 · الفصل 3: قواعد تحديد الموقع'),
+
+T('2t1','calc','M32','الوحدة 3.2 · الفصل 14: الخصم الجزئي',function(){
+ var d=pick([4,5,8,10,20,25]),n=R(1,d-1),u=pick([10000,20000,50000]),tot=d*u,tx=n*u,ex=tot-tx,a=R(2,8)*25000,c=R(2,15)*4000,rat=n/d,rec=c*rat;
+ return {q:'خاضع للضريبة له توريدات مختلطة في السنة الماضية: توريدات خاضعة '+M(tx)+'، وتوريدات معفاة '+M(ex)+'، وبيع أصل رأسمالي '+M(a)+' (والمبالغ دون الضريبة). وضريبة مدخلاته المشتركة هذه السنة '+M(c)+'. كم القابل للخصم من المدخلات المشتركة؟',
+ o:[M(rec),M(c),M(c*(tx+a)/(tot+a)),M(c-rec)],
+ ex:'نسبة الخصم = التوريدات المانحة للخصم ÷ كل التوريدات، <b>دون الأصول الرأسمالية</b>: '+F(tx)+' ÷ '+F(tot)+' = '+P(rat*100)+'. والقابل للخصم = '+F(c)+' × '+P(rat*100)+' = <b>'+M(rec)+'</b>. وإدخال بيع الأصل الرأسمالي في النسبة خطأ يرفعها.'};}),
+T('2t2','calc','M32','الوحدة 3.2 · الفصل 13: الاحتساب العكسي',function(){
+ var x=R(4,60)*20000,r=pick([60,70,75,80,90]),vat=x*0.05,ded=vat*r/100;
+ return {q:'شركة مسجلة نسبة خصمها '+r+'% (لها توريدات خاضعة وأخرى معفاة)، تلقت خدمات استشارية تخدم النشاطين من مورد غير مقيم غير مسجّل بقيمة '+M(x)+'. كم صافي الضريبة الذي تتحمله الشركة بالاحتساب العكسي؟',
+ o:[M(vat-ded),M(0),M(vat),M(ded)],
+ ex:'تحتسب الشركة مخرجات قدرها '+F(vat)+' (5% من '+F(x)+')، وتخصم منها مدخلات بنسبة خصمها: '+F(vat)+' × '+r+'% = '+F(ded)+'. فالصافي = '+F(vat)+' − '+F(ded)+' = <b>'+M(vat-ded)+'</b>. ويكون الأثر صفراً فقط عند الخصم الكامل.'};}),
+T('2t3','calc','M32','الوحدة 3.2 · الفصل 19: نظام هامش الربح',function(){
+ var k=R(10,300)*10,mg=k*105,b=R(20,150)*1000,s=b+mg,t=k*5;
+ return {q:'تاجر سيارات مستعملة اشترى سيارة من فرد غير مسجّل بمبلغ '+M(b)+'، وباعها بمبلغ '+M(s)+' شاملاً الضريبة، مطبقاً نظام هامش الربح. كم ضريبة القيمة المضافة المستحقة؟',
+ o:[M(t),M(s*5/105),M(mg*0.05),M(s*0.05)],
+ ex:'الضريبة على <b>الهامش</b> لا على السعر كله، والهامش شامل للضريبة: الهامش = '+F(s)+' − '+F(b)+' = '+F(mg)+'، والضريبة = '+F(mg)+' × 5 ÷ 105 = <b>'+M(t)+'</b>.'};}),
+T('2t4','calc','M32','الوحدة 3.2 · الفصل 22: الجزاءات (المادة 41)',function(){
+ var t=R(5,80)*2000,m=R(1,5),dd=R(3,25),mo=m+1,c=Math.min(t*0.02*mo,t);
+ return {q:'ضريبة صافية مستحقة قدرها '+M(t)+' سُددت متأخرة '+MW(m)+' و'+dd+' يوماً. كم جزاء التأخير في السداد؟',
+ o:[M(c),M(t*0.02*m),M(t*0.05*mo),M(t*0.25)],
+ ex:'جزاء التأخير في السداد <b>2% عن كل شهر أو جزء منه</b>، بحد مبلغ الضريبة. فالأيام الـ '+dd+' تُحسب شهراً كاملاً، وعدد الأشهر المحسوبة '+mo+': '+F(t)+' × 2% × '+mo+' = <b>'+M(c)+'</b>.'};}),
+T('2t5','calc','M32','الوحدة 3.2 · الفصل 22: الجزاءات (المادة 41)',function(){
+ var d=Math.random()<0.45?R(4,38)*1000:R(5,60)*5000,q=d*0.25,c=Math.max(q,10000),low=q<10000;
+ return {q:'اكتشفت الهيئة أن بيانات خاطئة في إقرار القيمة المضافة لإحدى الفترات أدت إلى نقص الضريبة الصافية بمبلغ '+M(d)+'. كم الجزاء المستحق قبل أي تخفيض بالتصحيح الطوعي؟',
+ o:[M(c),low?M(q):M(10000),M(d*0.5),M(d)],
+ ex:'جزاء البيانات الخاطئة التي نقصت بها الضريبة الصافية <b>25% من الفرق، بحد أدنى 10,000 ريال لكل فترة</b>: '+F(d)+' × 25% = '+F(q)+(low?'، وهو أقل من الحد الأدنى فيُطبق <b>10,000 ريال</b>':' = <b>'+M(c)+'</b>')+'. ونسبة 50% تخص جزاء ضريبة الدخل، ويجوز تخفيض الجزاء بالتصحيح الطوعي.'};}),
+T('2t6','calc','M32','الوحدة 3.2 · الفصل 17: قيمة التوريد',function(){
+ var v=R(10,80)*10000,x=R(2,20)*1000,base=v+x,t=base*0.05;
+ return {q:'استورد تاجر سيارة قيمتها '+M(v)+'، ودفع عليها رسوماً جمركية ومصاريف أخرى قدرها '+M(x)+'. كم ضريبة القيمة المضافة عند الاستيراد؟',
+ o:[M(t),M(v*0.05),M(base*5/105),M(x*0.05)],
+ ex:'وعاء الضريبة عند الاستيراد يشمل القيمة <b>والرسوم الجمركية والمصاريف</b>: '+F(v)+' + '+F(x)+' = '+F(base)+'، والضريبة = '+F(base)+' × 5% = <b>'+M(t)+'</b>. وتستحق في تاريخ استحقاق الرسوم الجمركية.'};}),
+T('2t7','calc','M4','الوحدة 4 · الفصل 3: المعادلات الأساسية',function(){
+ var i=R(4,16)*5000000,r=pick([8,9,10,11,12,13]),s=R(1,9)*2000000;if(s>=i)return null;
+ var tx=i*r/100,x=i-s,tut=x*(15-r)/100;
+ return {q:'بيانات ولاية قضائية بعد التجميع:',d:[['صافي الدخل وفق القواعد العالمية',E(i)],['الضرائب المشمولة المعدلة',E(tx)],['استبعاد الدخل على أساس جوهر النشاط',E(s)]],q2:'كم الضريبة التكميلية المستحقة؟',
+ o:[E(tut),E(i*(15-r)/100),E(x*0.15),E(x*r/100)],
+ ex:'السعر الفعلي = '+F(tx)+' ÷ '+F(i)+' = '+r+'%، فنسبة الضريبة التكميلية = 15% − '+r+'% = '+(15-r)+'%. والربح الفائض = '+F(i)+' − '+F(s)+' = '+F(x)+'. فالضريبة التكميلية = '+F(x)+' × '+(15-r)+'% = <b>'+E(tut)+'</b>.'};}),
+T('2t8','calc','M4','الوحدة 4 · الملحق أ: استبعاد الدخل على أساس جوهر النشاط',function(){
+ var p=R(10,80)*1000000,a=R(20,300)*1000000,s=p*0.096+a*0.076;
+ return {q:'كيانات مجموعة في قطر لسنة 2025: تكاليف رواتب مؤهلة '+M(p)+'، وصافي القيمة الدفترية للأصول الملموسة المؤهلة '+M(a)+'. كم إجمالي استبعاد الدخل على أساس جوهر النشاط؟',
+ o:[M(s),M((p+a)*0.05),M(p*0.076+a*0.096),M(p*0.098+a*0.078)],
+ ex:'نسب 2025: <b>9.6%</b> للرواتب و<b>7.6%</b> للأصول: ('+F(p)+' × 9.6%) + ('+F(a)+' × 7.6%) = '+F(p*0.096)+' + '+F(a*0.076)+' = <b>'+M(s)+'</b>. وتنخفض النسبتان تدريجياً إلى 5% بحلول 2033، و9.8% و7.8% نسبتا 2024.'};}),
+T('2t9','calc','M4','الوحدة 4 · الفصل 4: الاختبار الكمي للملاذ الآمن الانتقالي',function(){
+ var y=pick([2025,2026]),th=y===2025?16:17,pr=R(3,15)*4000000,rr=pick([14.5,15,15.5,16.25,16.5,16.75,17.25,17.5,18]);if(rr===th)return null;
+ var tx=pr*rr/100,ok=rr>=th,w=100*tx/(pr+tx),wok=w>=th,V=function(b){return b?'تستوفي الاختبار':'لا تستوفي الاختبار';};
+ return {q:'مجموعة في قطر صافي ربحها قبل الضريبة في تقريرها المؤهل لكل بلد على حدة '+E(pr)+'، وضرائبها المشمولة المبسطة '+E(tx)+'، عن السنة المالية '+y+'. ما سعرها الفعلي المبسط، وهل تستوفي اختبار السعر الفعلي المبسط في الملاذ الآمن الانتقالي؟',
+ o:[P(rr)+' · '+V(ok),P(rr)+' · '+V(!ok),P(w)+' · '+V(wok),P(w)+' · '+V(!wok)],
+ ex:'السعر الفعلي المبسط = الضرائب المشمولة المبسطة ÷ الربح قبل الضريبة: '+F(tx)+' ÷ '+F(pr)+' = <b>'+P(rr)+'</b>. والحد الانتقالي لسنة '+y+' هو <b>'+th+'%</b> (16% لسنة 2025 و17% لسنة 2026)، فالمجموعة <b>'+V(ok)+'</b>. ولا يكفي تجاوز 15% وحده في هذا الاختبار.'};}),
+T('2t10','calc','M4','الوحدة 4 · الفصل 3: الضريبة الدنيا التكميلية المحلية',function(){
+ var own=pick([55,60,65,70,80]),x=R(4,40)*1000000,r=pick([8,9,10,11,12]),tut=x*(15-r)/100;
+ return {q:'كيان تأسيسي في قطر تملك المجموعة '+own+'% منه، وسعره الفعلي '+r+'%، وربحه الفائض بعد استبعاد جوهر النشاط '+M(x)+'. كم الضريبة الدنيا التكميلية المحلية المستحقة عليه في قطر؟',
+ o:[M(tut),M(tut*own/100),M(x*0.15*own/100),M(x*0.15)],
+ ex:'DMTT تُطبق على <b>100%</b> من الأرباح الفائضة للكيان التأسيسي <b>حتى وإن لم يكن مملوكاً بالكامل</b>: '+F(x)+' × (15% − '+r+'%) = <b>'+M(tut)+'</b>. وتخصيص الحصة بنسبة الملكية يخص قاعدة إدراج الدخل لا DMTT.'};}),
+T('2t11','calc','M4','الوحدة 4 · الملحق ج: الجزاءات (الفصل السابع مكرر)',function(){
+ var d=R(95,420),t=R(5,60)*50000,m=R(1,5),raw=d*500,pf=Math.min(raw,180000),pp=t*0.02*m,tot=pf+pp;
+ return {q:'تأخر كيان معين محلي '+d+' يوماً في تقديم إقرار الضريبة الدنيا التكميلية المحلية، وتأخر في سداد ضريبة قدرها '+M(t)+' مدة '+(m===1?'شهر واحد':(m===2?'شهرين':m+' أشهر'))+'، ولا ينطبق عليه الإعفاء الانتقالي. كم مجموع جزاءي التأخير في التقديم والسداد؟',
+ o:[M(tot),M(Math.min(raw,45000)+pp),M(pf+t*0.05*m),M(pf)],
+ ex:'جزاء التأخير في التقديم <b>500 ريال يومياً بحد 180,000</b>: '+d+' × 500 = '+F(raw)+(raw>180000?'، فيُطبق الحد 180,000':'')+'. وجزاء التأخير في السداد <b>2% من الضريبة عن كل شهر</b>: '+F(t)+' × 2% × '+m+' = '+F(pp)+'. المجموع = <b>'+M(tot)+'</b>. وحد 45,000 يخص إقرار القيمة المضافة.'};})
+];
+
+/* ================= LEVEL 3 bank ================= */
+var B3=[
+S('3c1','concept','M4','وفق المادة 8.2.2 (ب) من قرار مجلس الوزراء رقم 2 لسنة 2026، كيف تخرج مجموعة من الملاذ الآمن الانتقالي عند ظهور ظروف تؤثر في أهليتها؟',
+ ['بإجراء رسمي: تخطر الهيئة الكيان خلال 36 شهراً من تقديم إقرار المعلومات، ويُمنح 6 أشهر للإثبات، ثم يصدر قرار السحب إذا أخفق','تلقائياً عند أول إخفاق في أي اختبار دون إخطار','بقرار من الكيان المعين المحلي نفسه','بعد 12 شهراً من نهاية السنة المالية دون إجراء'],
+ '«الخروج» <b>ليس تلقائياً</b>: تخطر الهيئة الكيان المسؤول خلال <b>36 شهراً</b> من تقديم إقرار المعلومات، ويُمنح <b>6 أشهر</b> لإثبات أن الظروف لم تؤثر جوهرياً في الأهلية، ولا يصدر قرار السحب إلا عند الإخفاق. ومبدأ «الخروج لمرة واحدة يعني الخروج للأبد» يبقى سارياً عبر هذه الآلية.',
+ 'الوحدة 4 · الفصل 4: آلية الخروج من الملاذ الآمن (المادة 8.2.2 من القرار)'),
+S('3c2','concept','M4','على أي ملاذ آمن ينطبق مبدأ «الخروج لمرة واحدة يعني الخروج للأبد»؟',
+ ['الملاذ الآمن الانتقالي للتقارير لكل بلد على حدة','الحد الأدنى للاستبعاد فقط','جميع الملاذات والاستبعادات دون استثناء','استبعاد النشاط الدولي في المرحلة الأولية فقط'],
+ 'ينطبق على <b>الملاذ الانتقالي للتقارير لكل بلد على حدة</b>: إذا فشلت ولاية في الاختبارين في أي سنة استُبعدت منه في السنوات اللاحقة. أما <b>الحد الأدنى للاستبعاد</b> فملاذ دائم يُعاد تقييمه سنوياً ولا ينطبق عليه هذا المبدأ.',
+ 'الوحدة 4 · الفصل 4: الملاذ الآمن الانتقالي'),
+S('3c3','concept','M4','متى تُعد ضريبة الاستقطاع على أرباح الأسهم «ضريبة مشمولة معدلة»؟',
+ ['فقط إذا كان الدخل المرتبط بها مدرجاً في حسابات الإطار، فإن استُبعدت أرباح الأسهم لم تُعد ضريبتها مشمولة','دائماً، لأنها ضريبة على الدخل','أبداً، لأنها تُقتطع من المنبع','فقط إذا فُرضت في قطر'],
+ 'ضريبة الاستقطاع مشمولة <b>بشرط ارتباطها بدخل مُدرج</b>. فإذا استُبعدت أرباح الأسهم كتسوية لدخل الإطار (أرباح أسهم مستبعدة)، لم تُعد ضريبة الاستقطاع عليها مشمولة، وإلا لارتفع البسط دون دخل مقابل في المقام.',
+ 'الوحدة 4 · الفصل 3: معالجة ضرائب الاستقطاع من المنبع'),
+S('3c4','concept','M4','ما المقصود بـ «الاختبار النوعي» في الملاذ الآمن الانتقالي؟',
+ ['أن يكون التقرير لكل بلد على حدة «مؤهلاً»: معداً من البيانات المجمعة أو المنفصلة وفق معيار محاسبي مقبول، وقابلاً للتحقق بشكل موثوق ومتسق','أن تكون الإيرادات أقل من 10 ملايين يورو','أن يكون للمجموعة موظفون في كل ولاية','أن يحصل الكيان على شهادة امتثال من الهيئة'],
+ 'الاختبار <b>النوعي</b> يركز على <b>جودة البيانات</b>: تقرير مؤهل من البيانات المالية المجمعة للكيان الرئيسي النهائي أو المنفصلة لكل كيان وفق معيار مقبول، قابل للتحقق. أما الاختبار <b>الكمي</b> فيُستوفى بأحد ثلاثة: الحد الأدنى، أو السعر المبسط، أو الأرباح الروتينية.',
+ 'الوحدة 4 · الفصل 4: الاختبار النوعي'),
+S('3c5','concept','M4','كيف تُعامل الكيانات القابضة المملوكة لكيانات مستثناة؟',
+ ['تُلحق بالمستثناة إذا مُلكت بنسبة 95% فأكثر وعملت حصرياً لصالحها، أو بنسبة 85% فأكثر وكان معظم دخلها أرباح أسهم أو مكاسب ملكية مستبعدة','تُعد دائماً كيانات تأسيسية خاضعة','تُستثنى إذا مُلكت بأي نسبة','تُستثنى إذا كانت إيراداتها أقل من 750 مليون يورو'],
+ 'يُلحق الإطار بالكيانات المستثناة بعض القابضة وفق اختبارين: <b>95%</b> ملكية مع العمل حصرياً لصالحها، أو <b>85%</b> ملكية مع كون معظم الدخل أرباح أسهم أو مكاسب ملكية مستبعدة. ويجوز للمجموعة <b>اختيار</b> معاملة كيان مستثنى ككيان تأسيسي.',
+ 'الوحدة 4 · الفصل 2: الكيانات المستثناة'),
+S('3c6','concept','M32','متى تخضع ضريبة مدخلات أصل لنظام تسوية الأصول الرأسمالية، وما فترة التسوية؟',
+ ['إذا زادت قيمة الأصل على 5 ملايين ريال، على 10 سنوات للعقار و5 سنوات للمنقول وغير الملموس','لكل أصل مهما كانت قيمته، على 3 سنوات','إذا زادت قيمته على مليون ريال، على 10 سنوات لكل الأصول','للعقار فقط، على 20 سنة'],
+ 'يخضع للتسوية الأصل الذي تزيد قيمته على <b>5 ملايين</b>: <b>10 سنوات</b> لغير المنقول و<b>5 سنوات</b> للمنقول وغير الملموس. والتسوية السنوية = (ضريبة الشراء ÷ عدد السنوات) × (النسبة الفعلية − النسبة الأولية).',
+ 'الوحدة 3.2 · الفصل 14: الأصول الرأسمالية'),
+S('3c7','concept','M32','متى تستحق الضريبة في الاحتساب العكسي؟',
+ ['في أسبق: إصدار الفاتورة أو التسجيل في الدفاتر أو السداد، وبحد أقصى 12 شهراً بين الأشخاص المرتبطين','في تاريخ تقديم الإقرار التالي فقط','عند تسجيل المورد غير المقيم في قطر','بعد 90 يوماً من تلقي الخدمة'],
+ 'في الاحتساب العكسي تستحق الضريبة في <b>أسبق</b>: الفاتورة، أو <b>التسجيل في الدفاتر</b>، أو السداد. ولا يجوز أن يتأخر الاستحقاق بين المرتبطين أكثر من <b>12 شهراً</b>، منعاً لتأجيل الضريبة بترك المبالغ غير مسددة.',
+ 'الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق'),
+S('3c8','concept','M32','ما أسس حساب «نسبة الخصم» للمدخلات المشتركة؟',
+ ['التوريدات المانحة للخصم ÷ كل التوريدات للسنة الماضية، دون الضريبة، لثلاث منازل عشرية، مع استبعاد الأصول الرأسمالية','كل التوريدات ÷ التوريدات المعفاة للسنة الحالية','نسبة عدد الموظفين في النشاط الخاضع','نسبة يحددها الخاضع بحرية دون أساس'],
+ 'نسبة الخصم = <b>التوريدات المانحة للخصم ÷ كل التوريدات</b>، على أساس <b>السنة الماضية</b>، <b>دون الضريبة</b>، لثلاث منازل عشرية، و<b>تُستبعد</b> الأصول الرأسمالية. وتُطبق على المدخلات المشتركة فقط، أما المباشرة فتتبع التوريد الذي ترتبط به.',
+ 'الوحدة 3.2 · الفصل 14: الخصم الجزئي'),
+S('3c9','concept','M32','أي مما يلي من صور التهرب الضريبي في مشروع قانون القيمة المضافة؟',
+ ['تخفيض التوريدات بأكثر من 30%، أو التأخر عمداً في التسجيل أكثر من 180 يوماً، أو عدم الإقرار عمداً أكثر من سنة','التأخر في تقديم الإقرار يوماً واحداً','الخطأ غير المتعمد في تصنيف توريد','طلب استرداد فائض مدخلات مستحق'],
+ 'من صور التهرب (المادتان 43 و44): تزوير المستندات أو إخفاء الرقم الضريبي، والفواتير المزورة، وتخفيض التوريدات بأكثر من <b>30%</b>، والتأخر عمداً في التسجيل أكثر من <b>180 يوماً</b>، وعدم الإقرار عمداً أكثر من <b>سنة</b>. والعقوبة مع ضريبة مستحقة حبس حتى 3 سنوات أو غرامة حتى 3 أمثال الضريبة أو كلتاهما.',
+ 'الوحدة 3.2 · الفصل 22: التهرب الضريبي (المواد 43 إلى 45)'),
+S('3c10','concept','M32','ما وضع الممثل الضريبي بعد انتهاء تعيينه؟',
+ ['يبقى مسؤولاً عن معاملات فترة تمثيله، وينهي غير المقيم التعيين بإخطار قبل 30 يوماً','تنتهي مسؤوليته فوراً عن كل المعاملات السابقة','تنتقل مسؤوليته تلقائياً إلى الهيئة','يبقى مسؤولاً عن غير المقيم مدى الحياة'],
+ 'الممثل الضريبي يتولى التزامات غير المقيم ويبقى <b>مسؤولاً عن فترة تمثيله</b> حتى بعد انتهائها. وينهي غير المقيم التعيين بإخطار قبل <b>30 يوماً</b>، أو يطلبه الممثل وتبت الهيئة خلال 30 يوماً، مع الحفاظ على السرية أثناء التمثيل وبعده.',
+ 'الوحدة 3.2 · الفصل 20: الممثل الضريبي (المادتان 51 و52 من اللائحة)'),
+
+S('3k1','class','M32','مكتب محاماة مقيم في قطر قدّم استشارة لشركة خاضعة مسجلة في السعودية. أين مكان توريد الخدمة وفق المادة 13؟',
+ ['ليس قطر، لأن العميل خاضع مسجّل في دولة عضو أخرى فيُستثنى من قاعدة إقامة المورد','في قطر دائماً لأن المورد مقيم فيها','في قطر بنسبة الصفر لأنها تصدير خدمات','في الدولة التي يحددها العقد بحرية'],
+ 'الأصل في الخدمات مكان <b>إقامة المورد</b>، فخدمة المورد القطري تقع في قطر <b>ما لم يكن العميل خاضعاً مسجلاً في دولة عضو أخرى</b>. والعميل هنا مسجّل في السعودية، فلا يكون مكان التوريد قطر، ويحتسب العميل الضريبة هناك.',
+ 'الوحدة 3.2 · الفصل 12: مكان توريد الخدمات (المادة 13)'),
+S('3k2','class','M32','شركة أجنبية تقدّم خدمة بث إلكتروني يستخدمها مشترك فعلياً في قطر. ما قاعدة مكان التوريد؟',
+ ['مكان الاستعمال الفعلي للخدمة، فيكون في قطر','مكان إقامة المورد خارج قطر','مكان الخادم الذي يستضيف الخدمة','مكان إصدار الفاتورة'],
+ 'الخدمات الإلكترونية من <b>الحالات الخاصة</b> (المادة 14): العبرة بـ <b>مكان الاستعمال الفعلي</b>، فتُربط الضريبة بمكان الاستهلاك. ومثلها خدمات العقار (مكان العقار) والنقل (مكان بدء النقل).',
+ 'الوحدة 3.2 · الفصل 12: مكان التوريد (المادة 14 من المشروع)'),
+S('3k3','class','M32','شركة في دولة عضو تورّد الغاز لمصنع في قطر غير مسجّل للضريبة يستهلكه فعلياً فيها. أين مكان التوريد؟',
+ ['في قطر، لأن الاستهلاك الفعلي فيها','في دولة المورد، لأنها مكان إقامته','لا مكان له لأن الغاز ليس سلعة','في دولة المورد بنسبة الصفر'],
+ 'الغاز والنفط والمياه والكهرباء (المادة 12): مكان التوريد قطر إذا وُرّدت <b>لتاجر خاضع فيها</b>، أو لغيره وكان <b>الاستهلاك الفعلي فيها</b>. والطاقة بأنواعها <b>سلع</b> وفق التعريف.',
+ 'الوحدة 3.2 · الفصل 12: مكان التوريد (المادة 12 من المشروع)'),
+S('3k4','class','M32','أصدر متجر قسيمة شراء بقيمة 500 ريال يمكن استبدالها بأي من سلعه الخاضعة لنسب مختلفة، فلا تُعرف ضريبتها عند الإصدار. متى تستحق الضريبة؟',
+ ['عند استبدال القسيمة بالسلع، لأنها قسيمة غير محددة','عند إصدار القسيمة وبيعها','عند انتهاء صلاحية القسيمة فقط','لا تستحق ضريبة على القسائم مطلقاً'],
+ 'القسيمة <b>المحددة</b> (الغرض الواحد) يُعرف مكانها وضريبتها عند الإصدار فتستحق <b>عنده</b>، أما <b>غير المحددة</b> فتستحق ضريبتها <b>عند الاستبدال</b> بالسلع أو الخدمات (المادتان 12 و13 من اللائحة).',
+ 'الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق'),
+S('3k5','class','M32','شركة تشغّل أجهزة بيع آلي للمشروبات في مبانٍ مكتبية. متى تستحق الضريبة على مبيعات الأجهزة؟',
+ ['في تاريخ تفريغ الآلة من النقود','عند كل عملية بيع بالضبط','في نهاية الفترة الضريبية','عند شراء المشروبات من المورد'],
+ 'أجهزة البيع الآلي حالة خاصة: الاستحقاق في <b>تاريخ تفريغ الآلة من النقود</b>، لتعذر إصدار فاتورة لكل عملية. ومن الحالات الخاصة أيضاً الإيجار التمويلي (أسبق الحيازة أو السداد أو الفاتورة) والسلع على سبيل التجربة.',
+ 'الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق (المادتان 12 و13 من اللائحة)'),
+S('3k6','class','M32','تاجر اشترى سيارة مستعملة من فرد غير مسجّل، ثم أجرى عليها تعديلاً جوهرياً غيّر طبيعتها قبل بيعها. هل يطبق نظام هامش الربح؟',
+ ['لا، لأن السلعة خضعت لتعديل جوهري غيّر طبيعتها، فتُحسب الضريبة بالقاعدة العامة','نعم، لأنها اشتُريت من شخص غير مسجّل','نعم، ويُحسب الهامش بعد خصم تكلفة التعديل','نعم، بنسبة الصفر'],
+ 'نظام الهامش <b>لا يُطبق</b> على سلعة خضعت لإصلاح أو تعديل جوهري <b>غيّر طبيعتها</b>، ولا على المعادن الثمينة والأحجار الكريمة واللؤلؤ غير المنظوم، فتُحسب الضريبة بالقاعدة العامة على كامل القيمة.',
+ 'الوحدة 3.2 · الفصل 19: نظام هامش الربح'),
+S('3k7','class','M32','عقد صيانة سنوي بقيمة 12,000 ريال يُسدد بدفعات شهرية قدرها 1,000 ريال. متى تستحق الضريبة؟',
+ ['عن كل دفعة بأسبق تاريخ استحقاقها أو فاتورتها أو تحصيلها، ومرة كل 12 شهراً على الأقل','مرة واحدة على 12,000 عند توقيع العقد','مرة واحدة في نهاية العقد','عند تقديم الإقرار الربعي فقط'],
+ '<b>التوريدات المستمرة</b>: تستحق الضريبة عن <b>كل دفعة</b> بأسبق تاريخ الاستحقاق أو الفاتورة أو التحصيل، ومرة على الأقل كل <b>12 شهراً</b>. فالضريبة على كل 1,000 في تاريخها: 50 ريالاً شهرياً.',
+ 'الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق (المادتان 12 و13 من اللائحة)'),
+S('3k8','class','M4','مجموعة ألفا: الكيان الرئيسي النهائي في المملكة المتحدة ويطبق قاعدة إدراج دخل مؤهلة، ويملك «ألفا الشرق الأوسط» في قطر (سعرها الفعلي 10%)، التي تملك بدورها «ألفا البحرين» (سعرها الفعلي 0%). كيف يُعالج دخل ألفا البحرين منخفض الضريبة؟',
+ ['يخضع لقاعدة إدراج الدخل لدى الكيان الرئيسي النهائي في المملكة المتحدة وفق الترتيب التنازلي، فلا تفرض قطر IIR إضافية','تفرض قطر عليه قاعدة إدراج الدخل لأن الكيان الوسيط فيها','تفرض قطر عليه الضريبة الدنيا التكميلية المحلية','لا يخضع لأي ضريبة تكميلية لأن البحرين لا تفرض ضريبة دخل'],
+ 'قاعدة إدراج الدخل تعمل <b>من الأعلى إلى الأسفل</b>: الكيان الرئيسي النهائي في المملكة المتحدة يطبق IIR مؤهلة، فيسبق الكيان الوسيط القطري. ولو لم تطبق دولة الكيان الأم IIR مؤهلة لانتقل تطبيقها إلى الوسيط في قطر. أما ألفا الشرق الأوسط نفسها فتفرض عليها قطر DMTT لرفع سعرها من 10% إلى 15%.',
+ 'الوحدة 4 · الملحق ب: الحالة 2'),
+S('3k9','class','M4','صندوق استثمار عقاري مدرج في البورصة تملك منه مجموعة قطرية 60%، وليس هو الكيان الرئيسي النهائي. كيف يُصنَّف؟',
+ ['كيان تأسيسي يخضع للقواعد الخاصة بالكيانات الاستثمارية، وتُدرج إيراداته في عتبة النطاق','كيان مستثنى لأنه أداة استثمار عقاري','مشروع مشترك','كيان ممرر'],
+ 'استثناء أدوات الاستثمار العقاري وصناديق الاستثمار <b>لا ينطبق إلا إذا كانت هي الكيان الرئيسي النهائي</b>. والصندوق هنا مملوك 60% وليس رئيسياً نهائياً، فهو <b>كيان تأسيسي</b> يخضع للقواعد الخاصة بالكيانات الاستثمارية في الحساب.',
+ 'الوحدة 4 · الملحق ب: الحالة 3'),
+S('3k10','class','M4','كيان تأسيسي لمجموعة قطرية في ولاية سعرها الفعلي 10%، وتطبق تلك الولاية ضريبة دنيا تكميلية محلية مؤهلة (QDMTT). هل تفرض قطر قاعدة إدراج الدخل عليه؟',
+ ['لا، لأن الضريبة المحلية المؤهلة في ولايته تسبق IIR وتغطي الفرق','نعم، دائماً بنسبة 5%','نعم، بالإضافة إلى ضريبة الولاية المحلية','لا، لأن 10% أعلى من الحد الأدنى'],
+ 'IIR تُطبق فقط <b>بالقدر الذي لم يخضع فيه الدخل لضريبة دنيا محلية مؤهلة</b>. فإذا طبقت ولاية الكيان QDMTT (كفرنسا والمملكة المتحدة في حالة QNB) جُمعت التكميلية محلياً، فلا IIR إضافية من قطر. ولو لم تكن مؤهلة لطبقت قطر IIR على فرق 5%.',
+ 'الوحدة 4 · الملحق ج: دراسة حالة QNB'),
+S('3k11','class','M4','كيان لا يمكن ربطه بأي ولاية قضائية وفق قواعد الموقع. كيف يُعامل دخله؟',
+ ['يُجمع في «ولاية قضائية عديمة الجنسية» منفصلة لحساب السعر الفعلي والضريبة التكميلية','يُضاف إلى دخل ولاية الكيان الرئيسي النهائي','يُستبعد من الحسابات كلياً','يُوزع بالتساوي على ولايات المجموعة'],
+ 'الكيان <b>عديم الجنسية</b> يُجمع دخله في «ولاية قضائية عديمة الجنسية» <b>منفصلة</b>، فيُحسب لها سعر فعلي وضريبة تكميلية مستقلان، ولا يُخلط دخله بولاية أخرى.',
+ 'الوحدة 4 · الفصل 3: قواعد تحديد الموقع'),
+S('3k12','class','M4','منشأة دائمة لكيان في المجموعة، لا توجد بشأنها اتفاقية ضريبية سارية. كيف يُحدد موقعها؟',
+ ['على أساس خضوعها للضريبة على صافي الدخل في الولاية المعنية، وإن تعذر فبمحل ممارسة النشاط الفعلي','في ولاية الكيان المالك لها دائماً','في الولاية التي أُنشئ فيها الكيان الرئيسي النهائي','في ولاية قضائية عديمة الجنسية'],
+ 'موقع المنشأة الدائمة يُحدد <b>وفق الاتفاقية السارية</b>، فإن لم توجد فبحسب <b>خضوعها للضريبة على صافي الدخل</b> في الولاية، وإن تعذر فبمحل <b>النشاط الفعلي</b>. وتُعامل المنشأة الدائمة معاملة الكيان التأسيسي.',
+ 'الوحدة 4 · الفصل 3: قواعد تحديد الموقع'),
+S('3k13','class','M4','مجموعة دخلت النطاق قبل سنتين، ولها كيانات تأسيسية في 8 ولايات، وأصولها الملموسة خارج الولاية المرجعية 30 مليون يورو. هل تستفيد من استبعاد النشاط الدولي في المرحلة الأولية؟',
+ ['لا، لأن عدد ولاياتها يتجاوز الحد الأقصى البالغ 6 ولايات','نعم، لأن أصولها أقل من 50 مليون يورو','نعم، لأنها لم تتجاوز 5 سنوات','نعم، بصفة دائمة'],
+ 'الشروط <b>مجتمعة</b>: 6 ولايات كحد أقصى، وأصول لا تتجاوز 50 مليون يورو خارج الولاية المرجعية، و5 سنوات كحد أقصى، وألا يملكها كيان رئيسي يطبق IIR مؤهلة. ووجودها في <b>8 ولايات</b> يُسقط الاستبعاد رغم تحقق باقي الشروط.',
+ 'الوحدة 4 · الفصل 4: استبعاد النشاط الدولي في المرحلة الأولية'),
+S('3k14','class','M4','شركة الخليج للبتروكيماويات (الكيان الرئيسي النهائي في قطر) تملك 55% من شركة سعودية تُحتسب بطريقة حقوق الملكية. كيف تُعامل الشركة السعودية؟',
+ ['مشروع مشترك: يُحسب له سعر فعلي وضريبة تكميلية منفصلان، وتُخصص حصة المجموعة 55% من أي ضريبة تكميلية','كيان تأسيسي مملوك بالكامل يُجمع مع قطر','كيان مستثنى لا تشمله الحسابات','كيان مملوك لأقلية'],
+ 'ملكية 50% فأكثر مع الاحتساب بحقوق الملكية = <b>مشروع مشترك</b>، يخضع لحساب سعر فعلي وضريبة تكميلية <b>منفصلين</b>، وتُخصص <b>حصة المجموعة (55%)</b> من أي ضريبة تكميلية على مستوى الكيان الرئيسي النهائي في قطر.',
+ 'الوحدة 4 · الملحق ب: الحالة 1'),
+
+T('3t1','calc','M32','الوحدة 3.2 · الفصل 14: نظام الأصول الرأسمالية',function(){
+ var mov=Math.random()<0.5,yrs=mov?5:10,vat=R(3,30)*(mov?100000:200000),a=pick([40,50,60,70,80,90,100]),b=pick([30,40,50,60,70,80,90,100]);if(a===b)return null;
+ var adj=vat/yrs*(b-a)/100,abs=Math.abs(adj),df=Math.abs(b-a),pay=adj<0;
+ var D1=pay?'تسددها الشركة للهيئة':'خصم إضافي لصالح الشركة',D2=pay?'خصم إضافي لصالح الشركة':'تسددها الشركة للهيئة';
+ return {q:'اشترت شركة أصلاً '+(mov?'منقولاً (معدات)':'غير منقول (مبنى)')+' تزيد قيمته على 5 ملايين ريال، ودفعت عليه ضريبة مدخلات قدرها '+M(vat)+'. كانت نسبة استخدامه في التوريدات المانحة للخصم عند الشراء '+a+'%، وأصبحت في إحدى سنوات التسوية '+b+'%. كم تسوية تلك السنة؟',
+ o:[M(abs)+' '+D1,M(abs)+' '+D2,M(vat*df/100)+' '+D1,M(vat/(mov?10:5)*df/100)+' '+D1],
+ ex:'فترة التسوية '+yrs+' سنوات '+(mov?'للأصل المنقول':'للأصل غير المنقول')+'. التسوية = (ضريبة الشراء ÷ '+yrs+') × (النسبة الفعلية − الأولية) = ('+F(vat)+' ÷ '+yrs+') × ('+b+'% − '+a+'%) = '+(pay?'−':'')+F(abs)+'. '+(pay?'انخفض الاستخدام الخاضع، فتسدد الشركة للهيئة <b>'+M(abs)+'</b>.':'ارتفع الاستخدام الخاضع، فتستحق الشركة خصماً إضافياً قدره <b>'+M(abs)+'</b>.')};}),
+T('3t2','calc','M32','الوحدة 3.2 · الفصل 14: الخصم الجزئي',function(){
+ var d=pick([4,5,8,10,20]),n=R(1,d-1),u=pick([20000,40000,50000]),tot=d*u,tx=n*u,ex=tot-tx,a=R(2,8)*20000,dt=R(3,30)*1000,de=R(2,15)*1000,c=R(2,12)*8000,rat=n/d,ok=dt+c*rat;
+ return {q:'بيانات خاضع للضريبة له توريدات مختلطة (المبالغ دون الضريبة، وأرقام التوريدات للسنة الماضية):',
+ d:[['توريدات خاضعة',M(tx)],['توريدات معفاة',M(ex)],['بيع أصل رأسمالي',M(a)],['ضريبة مدخلات مرتبطة مباشرة بالتوريدات الخاضعة',M(dt)],['ضريبة مدخلات مرتبطة مباشرة بالتوريدات المعفاة',M(de)],['ضريبة مدخلات مشتركة',M(c)]],
+ q2:'كم إجمالي ضريبة المدخلات القابلة للخصم هذه السنة؟',
+ o:[M(ok),M(dt+c),M(dt+de+c*rat),M(dt+c*(tx+a)/(tot+a))],
+ ex:'المدخلات المباشرة للخاضعة تُخصم بالكامل ('+F(dt)+')، والمباشرة للمعفاة لا تُخصم. ونسبة الخصم = '+F(tx)+' ÷ '+F(tot)+' = '+P(rat*100)+' (دون بيع الأصل الرأسمالي)، فالقابل من المشتركة = '+F(c)+' × '+P(rat*100)+' = '+F(c*rat)+'. المجموع = '+F(dt)+' + '+F(c*rat)+' = <b>'+M(ok)+'</b>.'};}),
+T('3t3','calc','M32','الوحدة 3.2 · الفصل 14: الضريبة المستحقة وضريبة المدخلات',function(){
+ var s1=R(10,60)*10000,s2=R(5,40)*10000,s3=R(2,20)*10000,i1=R(4,40)*1000,i2=R(1,8)*500,i3=R(1,6)*500,out=s1*0.05,net=out-i1;if(net===0)return null;
+ function NV(v){return v>0?M(v)+' مستحقة السداد':(v<0?'فائض '+F(-v)+' ريال قابل للاسترداد':'لا شيء (صفر)');}
+ return {q:'بيانات خاضع للضريبة عن الربع (المبالغ دون الضريبة):',
+ d:[['مبيعات محلية بالنسبة الأساسية',M(s1)],['صادرات بنسبة الصفر',M(s2)],['إيجارات سكنية معفاة',M(s3)],['ضريبة مدخلات على مشتريات للمبيعات المحلية والصادرات',M(i1)],['ضريبة مدخلات على صيانة العقار السكني المؤجر',M(i2)],['ضريبة مدخلات على عشاء عمل لعملاء',M(i3)]],
+ q2:'كم صافي الضريبة عن الربع؟',
+ o:[NV(net),NV(out-i1-i2-i3),NV((s1+s2)*0.05-i1),NV(out-i1-i2)],
+ ex:'المخرجات: 5% على المبيعات المحلية فقط = '+F(out)+'، فالصادرات صفرية والإيجار السكني معفى. والقابل للخصم ضريبة المشتريات للمبيعات والصادرات ('+F(i1)+') وحدها، أما صيانة السكن المعفى وعشاء العمل (ترفيه) فلا تُخصمان. الصافي = '+F(out)+' − '+F(i1)+' = <b>'+NV(net)+'</b>.'};}),
+T('3t4','calc','M32','الوحدة 3.2 · الفصل 16: تاريخ الاستحقاق (المادة 19)',function(){
+ var x=R(10,80)*10000,pp=pick([20,25,30,40,60]),adv=x*pp/100,y=2027;
+ return {q:'عقد توريد معدات بقيمة '+M(x)+' دون الضريبة. دفع العميل '+pp+'% منها مقدماً في '+DT(UD(y,2,R(5,25)))+'، وسُلّمت المعدات في '+DT(UD(y,3,R(2,20)))+'، وصدرت الفاتورة في '+DT(UD(y,4,R(1,28)))+'. كم الضريبة التي تُدرج في إقرار الربع الأول (يناير إلى مارس)؟',
+ o:[M(adv*0.05),M(x*0.05),M(0),M((x-adv)*0.05)],
+ ex:'تستحق الضريبة في <b>أسبق</b>: التوريد أو الفاتورة أو استلام المقابل <b>ولو جزئياً</b>. فالدفعة المقدمة في مارس تُنشئ الاستحقاق على الجزء المدفوع: '+F(adv)+' × 5% = <b>'+M(adv*0.05)+'</b> في الربع الأول. ويستحق الباقي ('+F((x-adv)*0.05)+') في أبريل بالتسليم، ولا تؤخره الفاتورة المتأخرة.'};}),
+T('3t5','calc','M32','الوحدة 3.2 · الفصل 22: الجزاءات (المادة 41)',function(){
+ var t=R(10,90)*5000,d=R(95,170),m=R(1,4),dd=R(2,25),mo=m+1,pf=Math.min(d*500,45000),pp=Math.min(t*0.02*mo,t),tot=pf+pp;
+ return {q:'خاضع للضريبة صافي ضريبته عن فترة ربعية '+M(t)+'. قدّم الإقرار متأخراً '+d+' يوماً، وسدد الضريبة متأخراً '+MW(m)+' و'+dd+' يوماً. كم مجموع جزاءي التأخير في تقديم الإقرار والسداد؟',
+ o:[M(tot),M(d*500+pp),M(pf+t*0.02*m),M(pf+t*0.05*mo)],
+ ex:'جزاء الإقرار: '+d+' × 500 = '+F(d*500)+'، يتجاوز الحد فيُطبق <b>45,000</b> لكل فترة. وجزاء السداد 2% عن كل شهر <b>أو جزء منه</b>، فالأشهر المحسوبة '+mo+': '+F(t)+' × 2% × '+mo+' = '+F(pp)+'. المجموع = <b>'+M(tot)+'</b>.'};}),
+T('3t6','calc','M32','الوحدة 3.2 · الفصل 14: الديون المعدومة',function(){
+ var N=R(20,200)*1000,U=R(1,N/1000-1)*1000,inv=N*1.05,paid=(N-U)*1.05,un=U*1.05;
+ return {q:'أصدر مورد مسجّل فاتورة بمبلغ '+M(inv)+' شاملاً الضريبة (5%) وسدد ضريبتها، وحصّل من العميل '+M(paid)+' فقط. وبعد مضي أكثر من 12 شهراً على نهاية الفترة، وجهود تحصيل موثقة، شطب الباقي وأخطر العميل. كم الضريبة التي يجوز له تسويتها عن الدين المعدوم؟',
+ o:[M(U*0.05),M(un*0.05),M(N*0.05),M(un)],
+ ex:'الباقي غير المحصّل شامل الضريبة = '+F(inv)+' − '+F(paid)+' = '+F(un)+'، وضريبته = '+F(un)+' × 5 ÷ 105 = <b>'+M(U*0.05)+'</b>. وتُسوّى الضريبة على الجزء غير المحصّل فقط، ويلتزم العميل بتسوية ما خصمه مقابله.'};}),
+T('3t7','calc','M32','الوحدة 3.2 · الفصل 19: نظام هامش الربح',function(){
+ var b=R(20,300)*1050,mg=R(5,80)*1050,s=b+mg,full=s*5/105,marg=mg*5/105,save=b*5/105;
+ return {q:'تاجر تحف اشترى قطعة أثرية من فرد غير مسجّل بمبلغ '+M(b)+' وباعها بمبلغ '+M(s)+' شاملاً الضريبة. كم الوفر في الضريبة إذا طبّق نظام هامش الربح بدلاً من حسابها على السعر كاملاً؟',
+ o:[M(save),M(marg),M(full),M(b*0.05)],
+ ex:'على السعر كاملاً: '+F(s)+' × 5 ÷ 105 = '+F(full)+'. وبنظام الهامش: ('+F(s)+' − '+F(b)+') × 5 ÷ 105 = '+F(marg)+'. الوفر = '+F(full)+' − '+F(marg)+' = <b>'+M(save)+'</b>، وهو ضريبة سعر الشراء التي لم يكن ممكناً خصمها، فيتجنب النظام تراكمها.'};}),
+T('3t8','calc','M4','الوحدة 4 · الملحق أ: الحالة الأساسية لسنة 2025',function(){
+ var p=R(10,60)*1000000,a=R(20,250)*1000000,sb=p*0.096+a*0.076,i=R(4,20)*10000000,r=pick([7,8,9,10,11,12,13]),tx=i*r/100;if(sb>=i||p===a)return null;
+ var x=i-sb,tut=x*(15-r)/100;
+ return {q:'بيانات كيانات مجموعة في قطر للسنة المالية 2025:',
+ d:[['صافي الدخل وفق القواعد العالمية',M(i)],['الضرائب المشمولة المعدلة',M(tx)],['تكاليف الرواتب المؤهلة',M(p)],['صافي القيمة الدفترية للأصول الملموسة المؤهلة',M(a)]],
+ q2:'كم الضريبة الدنيا التكميلية المحلية المستحقة؟',
+ o:[M(tut),M(i*(15-r)/100),M((i-(p+a)*0.05)*(15-r)/100),M((i-(p*0.076+a*0.096))*(15-r)/100)],
+ ex:'السعر الفعلي = '+F(tx)+' ÷ '+F(i)+' = '+r+'%، فالنسبة التكميلية = '+(15-r)+'%. واستبعاد جوهر النشاط = ('+F(p)+' × 9.6%) + ('+F(a)+' × 7.6%) = '+F(sb)+'. والربح الفائض = '+F(i)+' − '+F(sb)+' = '+F(x)+'. والضريبة = '+F(x)+' × '+(15-r)+'% = <b>'+M(tut)+'</b>.'};}),
+T('3t9','calc','M4','الوحدة 4 · الفصل 4: الحد الأدنى للاستبعاد',function(){
+ var rv=[R(25,40)*300000,R(25,40)*300000,R(25,40)*300000],pf=[R(2,14)*75000,R(2,14)*75000,R(2,14)*75000];
+ var ar=(rv[0]+rv[1]+rv[2])/3,ap=(pf[0]+pf[1]+pf[2])/3;if(ar===10000000||ap===1000000)return null;
+ var ok=ar<10000000&&ap<1000000,c3=rv[2]<10000000&&pf[2]<1000000,V=function(b){return b?'مؤهلة':'غير مؤهلة';};
+ return {q:'بيانات ولاية قضائية لمجموعة في النطاق:',
+ d:[['2023',E(rv[0])+' إيرادات · '+E(pf[0])+' دخل'],['2024',E(rv[1])+' إيرادات · '+E(pf[1])+' دخل'],['2025 (السنة الحالية)',E(rv[2])+' إيرادات · '+E(pf[2])+' دخل']],
+ q2:'ما متوسطا الإيرادات والدخل، وهل تتأهل الولاية للحد الأدنى للاستبعاد عن 2025؟',
+ o:[E(ar)+' و'+E(ap)+' · '+V(ok),E(ar)+' و'+E(ap)+' · '+V(!ok),E(rv[2])+' و'+E(pf[2])+' · '+V(c3),E(rv[2])+' و'+E(pf[2])+' · '+V(!c3)],
+ ex:'الحد الأدنى للاستبعاد يُقاس بـ <b>متوسط</b> السنة الحالية والسنتين السابقتين: متوسط الإيرادات = '+E(ar)+' (يجب أن يقل عن 10 ملايين يورو)، ومتوسط الدخل = '+E(ap)+' (يجب أن يقل عن مليون يورو). فالولاية <b>'+V(ok)+'</b>. وهو ملاذ دائم يُعاد تقييمه سنوياً، ولا ينطبق عليه مبدأ «الخروج للأبد».'};}),
+T('3t10','calc','M4','الوحدة 4 · الفصل 4: اختبار الأرباح الروتينية',function(){
+ var y=pick([2025,2026]),rp=y===2025?0.096:0.094,ra=y===2025?0.076:0.074,orp=y===2025?0.094:0.096,ora=y===2025?0.074:0.076;
+ var p=R(5,40)*1000000,a=R(10,150)*1000000,sb=p*rp+a*ra,pr=sb+pick([-1,1])*R(1,20)*100000;if(pr<=0)return null;
+ var s2=p*orp+a*ora,s3=(p+a)*0.05,V=function(b){return b?'تستوفي الاختبار':'لا تستوفي الاختبار';};
+ return {q:'ولاية قضائية لمجموعة في السنة المالية '+y+': الربح قبل الضريبة في التقرير المؤهل '+E(pr)+'، وتكاليف الرواتب المؤهلة '+E(p)+'، والأصول الملموسة المؤهلة '+E(a)+'. ما استبعاد جوهر النشاط، وهل تستوفي اختبار الأرباح الروتينية في الملاذ الآمن الانتقالي؟',
+ o:[E(sb)+' · '+V(pr<=sb),E(sb)+' · '+V(pr>sb),E(s2)+' · '+V(pr<=s2),E(s3)+' · '+V(pr<=s3)],
+ ex:'نسبتا '+y+': '+(rp*100).toFixed(1)+'% للرواتب و'+(ra*100).toFixed(1)+'% للأصول، فاستبعاد جوهر النشاط = ('+F(p)+' × '+(rp*100).toFixed(1)+'%) + ('+F(a)+' × '+(ra*100).toFixed(1)+'%) = '+E(sb)+'. واختبار الأرباح الروتينية يُستوفى إذا <b>لم تتجاوز الأرباح هذا المبلغ</b>، والربح '+E(pr)+'، فالولاية <b>'+V(pr<=sb)+'</b>.'};}),
+T('3t11','calc','M4','الوحدة 4 · الملحق أ: أثر التوسع في الاستثمار',function(){
+ var p=R(20,60)*1000000,a1=R(50,200)*1000000,a2=a1+R(5,40)*10000000,i=R(10,30)*10000000,r=pick([8,9,10,11,12]),tx=i*r/100;
+ var sb2=p*0.096+a2*0.076;if(sb2>=i)return null;
+ var da=a2-a1,dsb=da*0.076,save=dsb*(15-r)/100;
+ return {q:'مجموعة في قطر لسنة 2025: صافي الدخل وفق القواعد العالمية '+M(i)+'، والضرائب المشمولة المعدلة '+M(tx)+'، والرواتب المؤهلة '+M(p)+'. ارتفعت الأصول الملموسة المؤهلة باستثمار جديد من '+M(a1)+' إلى '+M(a2)+'. بكم تنخفض الضريبة الدنيا التكميلية المحلية بسبب هذا الاستثمار؟',
+ o:[M(save),M(dsb),M(da*(15-r)/100),M(da*0.05*(15-r)/100)],
+ ex:'السعر الفعلي '+r+'% لا يتغير بالاستثمار، فالنسبة التكميلية '+(15-r)+'%. والزيادة في الأصول '+F(da)+' × 7.6% = '+F(dsb)+' زيادة في SBIE، تُنقص الربح الفائض بالمبلغ نفسه. فالوفر = '+F(dsb)+' × '+(15-r)+'% = <b>'+M(save)+'</b>.'};}),
+T('3t12','calc','M4','الوحدة 4 · الفصل 3: قاعدة إدراج الدخل',function(){
+ var i=R(4,30)*5000000,s=R(1,8)*2500000,r=pick([0,3,5,8,9,10,12]),o=pick([60,70,75,80,90]);if(s>=i)return null;
+ var tx=i*r/100,x=i-s,tut=x*(15-r)/100,iir=tut*o/100;
+ return {q:'شركة تابعة في ولاية لا تطبق ضريبة دنيا محلية مؤهلة، يملك الكيان الرئيسي النهائي في قطر '+o+'% منها:',
+ d:[['صافي الدخل وفق القواعد العالمية',E(i)],['الضرائب المشمولة المعدلة',E(tx)],['استبعاد جوهر النشاط',E(s)],['نسبة ملكية الكيان الرئيسي',o+'%']],
+ q2:'كم الضريبة التكميلية التي يحتسبها الكيان الرئيسي في قطر بقاعدة إدراج الدخل؟',
+ o:[E(iir),E(tut),E(tut*(100-o)/100),E(i*(15-r)/100*o/100)],
+ ex:'السعر الفعلي = '+r+'%، فالنسبة التكميلية '+(15-r)+'%. والربح الفائض = '+F(i)+' − '+F(s)+' = '+F(x)+'، والضريبة التكميلية للولاية = '+F(x)+' × '+(15-r)+'% = '+F(tut)+'. وبقاعدة إدراج الدخل تُخصص <b>حصة الكيان الرئيسي</b> بحسب ملكيته: '+F(tut)+' × '+o+'% = <b>'+E(iir)+'</b>، بخلاف DMTT التي تُطبق على 100%.'};}),
+T('3t13','calc','M4','الوحدة 4 · الفصل 3: حساب السعر الفعلي على مستوى الولاية',function(){
+ var a=R(2,8),r1=R(16,24),r2=R(0,8),IA=a*10000000,IB=(10-a)*10000000,TA=IA*r1/100,TB=IB*r2/100,e10=a*r1+(10-a)*r2,s=R(1,6)*5000000,base=100000000-s;
+ var tut=e10<150?base*(150-e10)/1000:0;
+ return {q:'كيانان تأسيسيان لمجموعة في قطر للسنة المالية 2025:',
+ d:[['الكيان (أ): صافي الدخل',M(IA)],['الكيان (أ): الضرائب المشمولة',M(TA)],['الكيان (ب): صافي الدخل',M(IB)],['الكيان (ب): الضرائب المشمولة',M(TB)],['استبعاد جوهر النشاط للولاية',M(s)]],
+ q2:'كم الضريبة الدنيا التكميلية المحلية على الولاية؟',
+ o:[M(tut),M(IB*(15-r2)/100),e10<150?M(100000000*(150-e10)/1000):M(Math.max(IB-s,0)*(15-r2)/100),M(base*(15-r2)/100)],
+ ex:'السعر الفعلي يُحسب <b>مجمعاً على مستوى الولاية</b> لا لكل كيان: ('+F(TA)+' + '+F(TB)+') ÷ 100,000,000 = '+P(e10/10)+'. '+(e10<150?'وهو أقل من 15%، فالربح الفائض = 100,000,000 − '+F(s)+' = '+F(base)+'، والضريبة = '+F(base)+' × '+P(15-e10/10)+' = <b>'+M(tut)+'</b>.':'وهو لا يقل عن 15%، فلا ضريبة تكميلية رغم انخفاض سعر الكيان (ب) منفرداً إلى '+r2+'%: <b>لا شيء</b>.')};}),
+T('3t14','calc','M4','الوحدة 4 · الفصل 3: معالجة ضرائب الاستقطاع من المنبع',function(){
+ var i=R(4,12)*10000000,r=pick([8,9,10,11,12,13]),ta=i*r/100,w=R(2,20)*100000,s=R(1,5)*2000000,x=i-s,tut=x*(15-r)/100;
+ var wr=(ta+w)/i,wt=wr<0.15?x*(0.15-wr):0;
+ return {q:'بيانات ولاية قضائية لمجموعة في النطاق:',
+ d:[['صافي الدخل وفق القواعد العالمية (بعد استبعاد أرباح أسهم مستبعدة)',E(i)],['إجمالي الضرائب المسجلة على الدخل',E(ta+w)],['منها: ضريبة استقطاع على أرباح الأسهم المستبعدة',E(w)],['استبعاد جوهر النشاط',E(s)]],
+ q2:'كم الضريبة التكميلية؟',
+ o:[E(tut),E(wt),E(i*(15-r)/100),E(x*(15-r)/100+w)],
+ ex:'أرباح الأسهم مستبعدة من دخل الإطار، فضريبة الاستقطاع عليها <b>ليست مشمولة</b>: الضرائب المشمولة المعدلة = '+F(ta+w)+' − '+F(w)+' = '+F(ta)+'، والسعر الفعلي = '+F(ta)+' ÷ '+F(i)+' = '+r+'%. والربح الفائض = '+F(i)+' − '+F(s)+' = '+F(x)+'، فالضريبة = '+F(x)+' × '+(15-r)+'% = <b>'+E(tut)+'</b>.'};}),
+T('3t15','calc','M4','الوحدة 4 · الفصل 5: المواعيد النهائية للتقديم',function(){
+ var ym=pick([[2026,2],[2026,5],[2026,8],[2025,11]]),y=ym[0],m=ym[1],end=EOM(y,m);
+ return {q:'مجموعة سنتها المالية الأولى في نطاق الإطار تنتهي في '+DT(end)+'، وعيّنت كياناً معيناً محلياً في قطر. ما آخر موعد لتقديم إقرار الضريبة الدنيا التكميلية المحلية عن هذه السنة؟',
+ o:[DT(MPLUS(y,m,18)),DT(MPLUS(y,m,15)),DT(MPLUS(y,m,4)),DT(MPLUS(y,m,12))],
+ ex:'يقدّم الكيان المعين المحلي إقرارات DMTT وIIR <b>في موعد إقرار معلومات القواعد العالمية نفسه</b>، وهو 15 شهراً عموماً و<b>18 شهراً لسنة الانتقال الأولى</b>: '+DT(end)+' + 18 شهراً = <b>'+DT(MPLUS(y,m,18))+'</b>. و4 أشهر مهلة إقرار ضريبة الدخل العادية.'};})
+];
+
+var LEVELS=[
+ {n:1,name:'المستوى الأول',tag:'أساسي',desc:'الحدود والمواعيد والتعاريف الأساسية في القيمة المضافة والركيزة الثانية، وتصنيف التوريدات والكيانات، وحسابات من خطوة واحدة.',bank:B1,quota:{calc:4,concept:6,class:5}},
+ {n:2,name:'المستوى الثاني',tag:'متوسط',desc:'تطبيق قواعد الخصم والمكان والجزاءات، والنطاق والأولوية والملاذات، وحسابات من خطوتين مثل الخصم الجزئي والضريبة التكميلية.',bank:B2,quota:{calc:4,concept:6,class:5}},
+ {n:3,name:'المستوى الثالث',tag:'متقدم',desc:'حالات مركّبة في الأصول الرأسمالية والاستحقاق والهامش، وهياكل المجموعات وقاعدة إدراج الدخل، وحسابات بعدة خطوات بجوهر النشاط والملاذات.',bank:B3,quota:{calc:7,concept:3,class:5}}
+];
+
+/* ================= GUIDE ================= */
+var FOCUS=[
+ ['القيمة المضافة: ضريبة على كل مرحلة','تُفرض 5% في كل حلقة من سلسلة التوريد، ويخصم كل خاضع ما دفعه على مشترياته فيورّد الفرق فقط، فيستقر العبء على المستهلك النهائي. ولم تُطبق في قطر بعد، ويُتوقع تطبيقها من 2027 وفق مشروع القانون ولائحته والاتفاقية الموحدة.','منتج يبيع بـ 100 + 5، ومصنع بـ 180 + 9 يورّد 4، وتاجر بـ 200 + 10 يورّد 1: الحصيلة 10 = 5% من 200.'],
+ ['الأرقام التي لا تُنسى',[['5%','النسبة الأساسية للقيمة المضافة'],['364,000','حد التسجيل الإلزامي'],['182,000','حد التسجيل الاختياري'],['28 يوماً','الإقرار الربعي (45 للمجموعة)'],['5 ÷ 105','الضريبة من سعر شامل لها'],['500 · 45,000','تأخير إقرار القيمة المضافة: يومياً · الحد'],['25%','بيانات خاطئة، بحد أدنى 10,000'],['5 ملايين','حد الأصل الرأسمالي'],['750 مليون يورو','عتبة الركيزة الثانية'],['15%','الحد الأدنى للسعر الفعلي'],['9.6% · 7.6%','جوهر النشاط 2025: رواتب · أصول'],['16% · 17%','السعر المبسط 2025 · 2026'],['10 ملايين · مليون','الحد الأدنى: إيرادات · دخل'],['15 · 18 شهراً','إقرار المعلومات · سنة الانتقال']],'تأخير إقرار القيمة المضافة 120 يوماً: 60,000 تتجاوز الحد، فالجزاء 45,000. وسعر فعلي 10% على ربح فائض 24 مليون يورو: ضريبة تكميلية 1.2 مليون.'],
+ ['الصفر أم الإعفاء؟ السؤال هو الخصم','نسبة الصفر (التصدير، والنقل الدولي، والمعادن الاستثمارية 99%) تمنح حق خصم المدخلات وقد ينشأ فائض مسترد. والإعفاء (بعض الخدمات المالية، والعقار السكني) بلا خصم فتصبح المدخلات تكلفة. وخارج النطاق (الرواتب، والأرباح، ومعاملات المجموعة الضريبية) ليس توريداً أصلاً.','مُصدّر مدخلاته 45,000 ومخرجاته المحلية 20,000: فائض 25,000 يسترده. ومؤجر سكني يتحمل ضريبة الصيانة.'],
+ ['التسجيل: حدّان وما يُحتسب','إلزامي فوق 364,000 من التوريدات الخاضعة خلال 12 شهراً سابقة أو متوقعة، ويُطلب خلال 30 يوماً. واختياري من 182,000 توريدات أو مصروفات. ويُحتسب الأساسي والصفري، ويُستبعد بيع الأصل الرأسمالي والمعفى والواردات المسددة ضريبتها في الجمارك.','استشارات 300,000 + صادرات 80,000 = 380,000: تسجيل إلزامي، ولا يُضاف إليها بيع أصل أو إيجار سكني.'],
+ ['أين ومتى تُفرض الضريبة؟','السلع: مكان وضعها تحت التصرف أو بدء نقلها (المادة 10). والخدمات: إقامة المورد أصلاً (المادة 13)، وحالات خاصة: العقار مكانه، والنقل بدايته، والإلكترونية مكان استعمالها (المادة 14). والاستحقاق بأسبق: التوريد أو الفاتورة أو المقابل ولو جزئياً (المادة 19).','دفعة مقدمة 30 يوليو وتسليم 2 أغسطس وفاتورة 6 أغسطس: يستحق الجزء المدفوع في يوليو والباقي في 2 أغسطس.'],
+ ['الخصم: شروط ونسبة وتسوية','الخصم يحتاج تسجيلاً وتوريداً وفاتورة صالحة، ويسقط بعد 5 سنوات. ولا خصم للترفيه ومزايا الموظفين والاستخدام الشخصي. والمشتركة تُخصم بنسبة الخصم (السنة الماضية، و3 منازل، ودون الأصول الرأسمالية). والأصل فوق 5 ملايين يُسوّى على 10 سنوات للعقار و5 للمنقول.','خاضعة 350,000 ومعفاة 50,000: نسبة 87.5%، فمن مشتركة 80,000 يُخصم 70,000.'],
+ ['الاحتساب العكسي والهامش','في الاحتساب العكسي يحتسب العميل المسجّل الضريبة بدل المورد غير المقيم، فيدرجها مخرجات ويخصمها مدخلات، والأثر صفر عند الخصم الكامل. وفي نظام الهامش تُحسب الضريبة على الفرق بين البيع والشراء للسلع المستعملة المشتراة من غير مسجّل: الهامش × 5 ÷ 105.','خدمات 100,000 من الخارج: 5,000 مخرجات و5,000 مدخلات. وسيارة شُريت بـ 100 وبيعت بـ 200: ضريبة ≈ 4.76.'],
+ ['جزاءات القيمة المضافة والتهرب','التسجيل المتأخر 10,000، وتأخير الإقرار 500 يومياً بحد 45,000 للفترة، وتأخير السداد 2% عن كل شهر أو جزء منه بحد الضريبة، والبيانات الخاطئة 25% من الفرق بحد أدنى 10,000. والتهرب: حبس حتى 3 سنوات أو غرامة حتى 3 أمثال الضريبة أو كلتاهما، والتصالح بنصف الحد الأقصى.','ضريبة 50,000 تأخرت شهراً و10 أيام: شهران × 2% = 2,000 ريال.'],
+ ['BEPS والركيزتان: لا تخلط بينهما','مشروع BEPS (2015) بـ 15 محوراً، أربعة منها معايير دنيا (5 و6 و13 و14)، وقطر عضو في الإطار الشامل (أكثر من 145 دولة). الركيزة الأولى تعيد تخصيص حقوق الفرض لولايات الأسواق ولم تدخل حيز النفاذ، والثانية حد أدنى 15% مطبق في قطر من 1 يناير 2025.','«لمن يحق فرض الضريبة؟» = الأولى. «ما الحد الأدنى؟» = الثانية.'],
+ ['النطاق: اختباران متلازمان','بُعد دولي (كيان أو منشأة دائمة خارج ولاية الكيان الرئيسي النهائي) وإيرادات مجمعة 750 مليون يورو أو أكثر في سنتين على الأقل من الأربع السابقة. ويُعاد الاختبار كل سنة، وتُحتسب إيرادات الكيانات المستثناة، وقواعد الاندماج والانقسام تمنع التحايل على العتبة.','مجموعة محلية بمليار يورو: خارج النطاق. ومجموعة في 16 دولة بـ 600 مليون: خارج النطاق.'],
+ ['صنّف الكيان قبل أن تحسب','الكيان الرئيسي النهائي مرجع الإيرادات، والوسيط والمملوك جزئياً قد يطبقان IIR. والتأسيسي يشمل المنشأة الدائمة. والمشروع المشترك 50% فأكثر بحقوق الملكية، والمملوك لأقلية 30% أو أقل. والمستثناة (حكومية، ودولية، وغير ربحية، وتقاعد، واستثمار وعقاري إن كانت رئيسية نهائية) خارج الحساب داخل العتبة.','صندوق تقاعد المجموعة: مستثنى، وإيراداته في عتبة 750 مليوناً.'],
+ ['سلّم الأولوية: محلي ثم أم ثم احتياطي','DMTT في قطر أولاً على 100% من أرباح كياناتها الفائضة، ثم IIR لدى الكيان الرئيسي في قطر على الكيانات الأجنبية بقدر ما لم تغطه QDMTT أو IIR أعلى، وتعمل من الأعلى إلى الأسفل. وUTPR شبكة أمان أخيرة لم تطبقها قطر.','تابعة في ولاية 0% بلا QDMTT: IIR في قطر. وفي فرنسا مع QDMTT: لا IIR من قطر.'],
+ ['الضريبة التكميلية في أربع خطوات','السعر الفعلي = الضرائب المشمولة المعدلة ÷ صافي الدخل، مجمعاً على مستوى الولاية. والنسبة = 15% − السعر الفعلي. والربح الفائض = صافي الدخل − استبعاد جوهر النشاط (9.6% من الرواتب و7.6% من الأصول في 2025). والضريبة = الربح الفائض × النسبة. والقيمة المضافة والجمارك ليست ضرائب مشمولة.','30 مليوناً وضرائب 3 ملايين: 10%، ونسبة 5%، وSBIE 6 ملايين، فربح فائض 24 مليوناً وضريبة 1.2 مليون يورو.'],
+ ['الملاذات الآمنة والامتثال','الملاذ الانتقالي لكل بلد على حدة (للسنوات التي تبدأ حتى 31 ديسمبر 2026 ولا تنتهي بعد 30 يونيو 2028) باختبار نوعي واختبار كمي: الحد الأدنى، أو السعر المبسط 16% ثم 17%، أو الأرباح الروتينية، و«من خرج لا يعود». والحد الأدنى للاستبعاد دائم. ولا يعفي أي ملاذ من التسجيل والإقرار خلال 15 شهراً (18 للسنة الأولى) عبر الكيان المعين المحلي.','ربح 30 مليوناً وضرائب مبسطة 5 ملايين: 16.67% تتجاوز 16%، فتستوفي اختبار 2025.']
+];
+var TERMS=[
+ ['ضريبة القيمة المضافة','M32','ضريبة على استيراد وتوريد السلع والخدمات في كل مرحلة من الإنتاج والتوزيع، يخصم فيها كل خاضع ضريبة مدخلاته فيستقر العبء على المستهلك النهائي.','تاجر يحصّل 10 من عميله ويخصم 9 دفعها لمورده، فيورّد 1.'],
+ ['الخاضع للضريبة','M32','شخص يمارس نشاطاً اقتصادياً مستمراً بصفة مستقلة بهدف الدخل، ومسجّل أو ملزم بالتسجيل.','شركة تجارة مسجلة خاضعة، أما الموظف بعقد عمل والقابضة السلبية فلا.'],
+ ['التوريد','M32','نقل ملكية السلع أو حق التصرف فيها كمالك، أو أداء الخدمات، مقابل عوض في إطار النشاط.','بيع أجهزة لعميل، أو تقديم استشارة بأتعاب.'],
+ ['ضريبة المخرجات','M32','الضريبة المفروضة بالنسبة السارية على قيمة التوريدات الخاضعة التي يقوم بها الخاضع.','مبيعات 200,000 × 5% = 10,000 مخرجات.'],
+ ['ضريبة المدخلات','M32','الضريبة التي يتحملها الخاضع على ما يتلقاه أو يستورده لأغراض نشاطه، وتُخصم بشروط.','ضريبة 5,000 على مشتريات بضاعة بفاتورة صالحة.'],
+ ['التوريد بنسبة الصفر','M32','توريد خاضع بنسبة 0% كالتصدير والنقل الدولي والمعادن الاستثمارية، ويمنح حق خصم المدخلات.','تصدير بضائع للهند خلال 90 يوماً بمستندات جمركية.'],
+ ['التوريد المعفى','M32','توريد لا تُفرض عليه الضريبة ولا يمنح حق خصم المدخلات المرتبطة به.','تأجير شقق سكنية، وبعض الخدمات المالية.'],
+ ['خارج النطاق','M32','معاملات ليست توريداً أصلاً، فلا تدخل حساب الضريبة.','الرواتب، وتوزيع الأرباح، ومعاملات أعضاء المجموعة الضريبية.'],
+ ['التوريد المفترض','M32','حالات يعدّها القانون توريداً خاضعاً رغم غياب المقابل، متى سبق خصم ضريبة المدخلات.','هدية 650 ريالاً لعميل تتجاوز حد 500.'],
+ ['التوريد الواحد','M32','توريد له مكون رئيسي وأخرى ثانوية بسعر واحد، فيأخذ كله معالجة المكون الرئيسي.','تذكرة طيران دولية تشمل الوجبات: نسبة الصفر على الكل.'],
+ ['الاحتساب العكسي','M32','آلية يحتسب بها العميل المسجّل الضريبة ويصرّح بها بدل المورد غير المقيم.','خدمات 100,000 من لندن: 5,000 مخرجات و5,000 مدخلات.'],
+ ['حدّا التسجيل','M32','إلزامي فوق 364,000 من التوريدات الخاضعة خلال 12 شهراً، واختياري من 182,000 توريدات أو مصروفات.','توقعات 250,000: تسجيل اختياري.'],
+ ['المجموعة الضريبية','M32','أشخاص مرتبطون بالسيطرة يُسجَّلون كشخص واحد، ومعاملاتهم الداخلية خارج النطاق، وإقرارهم خلال 45 يوماً.','خدمات بين شركتين في المجموعة الضريبية لا ضريبة عليها.'],
+ ['تعليق التسجيل','M32','إيقاف التسجيل مؤقتاً لمن يقتصر على توريدات بنسبة الصفر 12 شهراً ولا يتلقى توريدات بالاحتساب العكسي.','مُصدّر لا يبيع محلياً يطلب التعليق.'],
+ ['الفاتورة المبسطة','M32','فاتورة ببيانات أقل، جائزة حتى 1,000 ريال أو إذا كان العميل غير خاضع.','قرطاسية لفرد بـ 800 ريال شاملة الضريبة.'],
+ ['مكان التوريد','M32','قواعد تحدد الدولة التي تفرض الضريبة: للسلع (المادة 10)، والخدمات (المادة 13)، والحالات الخاصة (المادة 14).','تصميم مبنى في الدوحة من مكتب في دبي: في قطر.'],
+ ['تاريخ الاستحقاق','M32','أسبق التواريخ: التوريد، أو الفاتورة، أو استلام المقابل كلياً أو جزئياً.','دفعة مقدمة 30% في مارس: تستحق ضريبتها في مارس.'],
+ ['قيمة التوريد','M32','المقابل دون القيمة المضافة، شاملاً النفقات والرسوم والضريبة الانتقائية، ودون الدعم والخصومات الموثقة.','سلعة 1,000 بخصم عضوية 20%: الوعاء 800 والضريبة 40.'],
+ ['نسبة الخصم','M32','التوريدات المانحة للخصم ÷ كل التوريدات للسنة الماضية، دون الأصول الرأسمالية، تُطبق على المدخلات المشتركة.','350,000 ÷ 400,000 = 87.5%.'],
+ ['نظام الأصول الرأسمالية','M32','تعديل خصم ضريبة أصل يزيد على 5 ملايين حسب استخدامه الفعلي، على 10 سنوات للعقار و5 للمنقول.','12,000,000 ÷ 5 × (40% − 50%) = −240,000 تُسدد.'],
+ ['الدين المعدوم','M32','مبلغ لم يحصّله المورد، فيجوز له تسوية ضريبته بعد 12 شهراً من نهاية الفترة بشروط.','باقي غير محصّل 63,000 شامل: تسوية 3,000.'],
+ ['نظام هامش الربح','M32','نظام اختياري يحسب الضريبة على هامش بيع السلع المستعملة المؤهلة لا على كامل السعر.','شراء 100 وبيع 200: ضريبة 100 × 5 ÷ 105 ≈ 4.76.'],
+ ['الممثل الضريبي','M32','شخص مسجّل لدى الهيئة يتولى التزامات غير المقيم ويبقى مسؤولاً عن فترة تمثيله.','شركة أجنبية تعيّن ممثلاً بتوكيل رسمي.'],
+ ['تآكل القاعدة ونقل الأرباح (BEPS)','M4','استراتيجيات تستغل الفجوات بين الأنظمة لنقل الأرباح من مكان النشاط الحقيقي إلى ولايات منخفضة الضريبة، وواجهها مشروع من 15 محوراً (2015).','إتاوات ملكية فكرية تُدفع لتابعة في ولاية لا تفرض ضريبة.'],
+ ['الإطار الشامل','M4','تجمع يضم أكثر من 145 دولة يعمل على قدم المساواة لتطوير معايير BEPS ومتابعتها، وقطر عضو فيه.','جميع دول مجلس التعاون انضمت إليه.'],
+ ['الركيزة الأولى','M4','إعادة تخصيص 25% من الأرباح فوق عتبة الربحية لولايات الأسواق، للمجموعات فوق 20 مليار يورو وربحية 10%، ولم تدخل حيز النفاذ.','تُعرض مفاهيمياً فقط دون حساب.'],
+ ['الركيزة الثانية','M4','نظام الضريبة الدنيا العالمية الذي يضمن سعراً فعلياً لا يقل عن 15% للمجموعات الكبرى في كل ولاية.','مطبقة في قطر من 1 يناير 2025.'],
+ ['مجموعة الكيانات متعددة الجنسيات','M4','مجموعة لها كيان أو منشأة دائمة واحدة على الأقل خارج ولاية الكيان الرئيسي النهائي.','شركة قطرية لها فرع في سنغافورة.'],
+ ['الكيان الرئيسي النهائي','M4','الكيان الأعلى الذي يملك حصصاً مسيطرة ولا يملكه كيان آخر بحصة مسيطرة، ويُعد البيانات المجمعة.','QNB في الدوحة بالنسبة لمجموعته.'],
+ ['الكيان التأسيسي','M4','أي كيان أو منشأة دائمة يُجمع في البيانات المجمعة للكيان الرئيسي النهائي، عدا المستثنى.','شركة تابعة مملوكة 100% في سنغافورة.'],
+ ['المشروع المشترك','M4','كيان يملك فيه الكيان الرئيسي النهائي 50% فأكثر ويُحتسب بحقوق الملكية، ويُحسب منفصلاً.','شركة سعودية مملوكة 55%.'],
+ ['الكيان المملوك لأقلية','M4','كيان يملك فيه الكيان الرئيسي النهائي 30% أو أقل مع بقائه مجمّعاً، فيُحسب له السعر والضريبة مستقلين.','حصة 25% في شركة مجمّعة.'],
+ ['الكيان الممرر','M4','كيان شفاف ضريبياً في ولاية إنشائه، يُنسب دخله إلى مالكيه، والشراكات مثاله الشائع.','شراكة في لوكسمبورغ مملوكة 100%.'],
+ ['الكيانات المستثناة','M4','كيانات حكومية ودولية وغير ربحية وصناديق تقاعد، وصناديق استثمار وعقارية إن كانت رئيسية نهائية؛ خارج الحساب داخل العتبة.','صندوق خيري إيراداته 80 مليوناً: يُحتسب في العتبة فقط.'],
+ ['الضريبة الدنيا التكميلية المحلية (DMTT)','M4','ضريبة على الأرباح الفائضة للكيانات المحلية ترفع سعرها الفعلي إلى 15%، وتُطبق أولاً على 100% من الأرباح.','كيان قطري بسعر 9%: DMTT بنسبة 6%.'],
+ ['قاعدة إدراج الدخل (IIR)','M4','تُلزم الكيان الرئيسي في قطر باحتساب الضريبة التكميلية على دخل كياناته الأجنبية منخفض الضريبة.','تابعة في الكويت بسعر 10% بلا QDMTT مؤهلة.'],
+ ['قاعدة الأرباح غير الخاضعة (UTPR)','M4','آلية احتياطية توزع الضريبة غير المحصلة على ولايات أخرى بصيغة الرواتب والأصول، ولم تطبقها قطر.','طبقها الاتحاد الأوروبي والمملكة المتحدة واليابان.'],
+ ['السعر الفعلي للضريبة','M4','الضرائب المشمولة المعدلة ÷ صافي الدخل وفق القواعد العالمية، مجمعاً على مستوى الولاية.','3 ملايين ÷ 30 مليوناً = 10%.'],
+ ['الضرائب المشمولة المعدلة','M4','الضرائب على الدخل أو الأرباح بعد تعديلها، ولا تشمل القيمة المضافة والرسوم الجمركية.','ضريبة الدخل وضريبة الأنشطة الاجتماعية والرياضية 2.5%.'],
+ ['استبعاد جوهر النشاط (SBIE)','M4','خصم تقديري من الدخل يعادل نسبة من الرواتب والأصول الملموسة المؤهلة، 9.6% و7.6% في 2025 وصولاً إلى 5% في 2033.','رواتب 40 مليوناً وأصول 120 مليوناً: 12.96 مليون.'],
+ ['الربح الفائض','M4','صافي الدخل وفق القواعد العالمية بعد خصم استبعاد جوهر النشاط، وهو وعاء الضريبة التكميلية.','30 مليوناً − 6 ملايين = 24 مليوناً.'],
+ ['الملاذ الآمن الانتقالي','M4','إعفاء مؤقت يخفض الضريبة التكميلية لولاية إلى الصفر عند استيفاء اختبار نوعي واختبار كمي، ومن خرج منه لا يعود.','سعر مبسط 16.67% في 2025 يتجاوز 16%.'],
+ ['الحد الأدنى للاستبعاد','M4','ملاذ دائم لولاية متوسط إيراداتها أقل من 10 ملايين يورو ومتوسط دخلها أقل من مليون يورو لثلاث سنوات.','متوسط إيرادات 9 ملايين ودخل 600,000: مؤهلة.'],
+ ['استبعاد النشاط الدولي الأولي','M4','استبعاد من DMTT لخمس سنوات للمجموعات في 6 ولايات كحد أقصى وأصول خارج الولاية المرجعية لا تتجاوز 50 مليون يورو.','5 ولايات وأصول 40 مليوناً: مؤهلة.'],
+ ['إقرار معلومات القواعد العالمية','M4','إقرار يحدد الكيانات والهيكل والملاذات وبيانات حساب السعر الفعلي والضريبة التكميلية، خلال 15 شهراً (18 لسنة الانتقال).','سنة تنتهي 31 ديسمبر 2025 (الأولى): الموعد 30 يونيو 2027.'],
+ ['الكيان المعين المحلي','M4','كيان تعيّنه المجموعة في قطر للوفاء بالتسجيل والإخطار والتقديم، ونقطة الاتصال أمام الهيئة.','«المستقبل قطر» تقدّم الإقرارات عن المجموعة.']
+];
+
+var UNITL={M32:'الوحدة 3.2',M4:'الوحدة 4',MB:'الوحدتان 3.2 و4'};
+var LAWS=[
+ {k:'مشروع قانون',u:'M32',t:'مشروع قانون ضريبة القيمة المضافة',d:'مبني على الاتفاقية الموحدة لدول المجلس، ويُتوقع تطبيقه من 2027، والأحكام قابلة للتغيير عند صدوره.',a:[
+  ['المادة 2','نطاق الخضوع','تُفرض الضريبة على سبيل الحصر على: توريد السلع والخدمات من الخاضع في قطر، وتلقي العميل الخاضع سلعاً وخدمات بالاحتساب العكسي، واستيراد السلع من أي شخص.','استيراد فرد لسلعة يخضع للضريبة ولو لم يكن مسجلاً.'],
+  ['المادة 6','التوريد المفترض','يُعد توريداً خاضعاً رغم غياب المقابل: التنازل عن السلع لغير غايات النشاط، والاحتفاظ بها بعد التوقف، والتوريد دون مقابل، وتغيير الاستخدام، متى سبق خصم ضريبتها. والقيمة التكلفة أو السوقية.','شركة أهدت جهازاً سبق خصم ضريبته لمديرها.'],
+  ['المادة 10','مكان توريد السلع','في قطر إذا وُضعت السلع تحت تصرف العميل فيها دون نقل، أو بدأ نقلها منها، أو رُكّبت فيها، أو كانت فيها عند بدء النقل ولم يثبت نقلها لدولة عضو.','آلات تُركّب في مصنع بالدوحة: في قطر.'],
+  ['المادة 12','الغاز والنفط والمياه والكهرباء','في قطر إذا وُرّدت لتاجر خاضع فيها، أو لغيره وكان الاستهلاك الفعلي فيها.','غاز لمصنع غير مسجّل يستهلكه في قطر.'],
+  ['المادة 13','مكان توريد الخدمات','الأصل إقامة المورد: المورد المقيم في قطر (ما لم يكن العميل خاضعاً مسجلاً في دولة عضو أخرى)، والمورد غير المقيم مع عميل خاضع في قطر، والمورد من خارج المجلس مع عميل مقيم غير خاضع.','استشارة من الدوحة لشركة مسجلة في السعودية: ليست في قطر.'],
+  ['المادة 14','حالات خاصة لمكان التوريد','العبرة بالتنفيذ أو الاستعمال: خدمات العقار في مكانه، والنقل في مكان بدئه، والخدمات الإلكترونية في مكان الاستعمال الفعلي، وتأجير وسائل النقل لغير خاضع في مكان وضعها تحت تصرفه.','تصميم مبنى في الدوحة من مكتب في دبي: في قطر.'],
+  ['المادة 15','الاستيراد','مكان الاستيراد قطر إذا كانت منفذ الدخول الأول إلى دول المجلس أو مكان الإفراج من التعليق الجمركي، وتستحق الضريبة عند استحقاق الرسوم الجمركية.','سيارة 200,000 + رسوم 10,000: ضريبة 10,500.'],
+  ['المادة 17','قيمة التوريد','المقابل دون الضريبة، شاملاً النفقات والرسوم والضرائب الأخرى ومنها الانتقائية، وغير النقدي بقيمته السوقية، وبين المرتبطين بالسوقية بشروط. ويُستبعد الدعم والخصومات الموثقة والتعويضات.','سلعة 1,000 بخصم 20%: الوعاء 800.'],
+  ['المادة 19','تاريخ الاستحقاق','أسبق تاريخ بين التوريد وإصدار الفاتورة واستلام المقابل كلياً أو جزئياً، وفي المستمرة لكل دفعة ومرة كل 12 شهراً على الأقل.','دفعة مقدمة في مارس وتسليم في أبريل: جزء في مارس والباقي في أبريل.'],
+  ['المادة 21','توسعة الصفر والإعفاء','يجوز لمجلس الوزراء إضافة قطاعات إلى نسبة الصفر أو الإعفاء، خاصة التعليم والصحة والعقار والخدمات المالية.','قرار مستقبلي بإخضاع خدمات تعليمية لنسبة الصفر.'],
+  ['المادة 28','التسجيل الإلزامي','يلزم التسجيل كل مقيم تتجاوز توريداته الخاضعة 364,000 خلال 12 شهراً أو يُتوقع ذلك، وغير المقيم الذي يقوم بتوريدات خاضعة في قطر ويلزمه سداد ضريبتها.','توريدات معتد بها 380,000: تسجيل إلزامي خلال 30 يوماً.'],
+  ['المادة 29','الإقرار الضريبي','إقرار عن كل فترة ربع سنوية بالتوريدات الأساسية والصفرية والمعفاة، والاحتساب العكسي، والمدخلات القابلة للخصم، والصافي المستحق أو المسترد.','إقرار الربع الأول يُقدَّم خلال 28 يوماً من 31 مارس.'],
+  ['المادة 32','الفاتورة الضريبية','يلتزم الخاضع بإصدار فاتورة ضريبية عن توريداته وتقديمها وفق ضوابط اللائحة، ويجوز إصدارها إلكترونياً أو بعملة أجنبية مع بيان الضريبة بالريال.','فاتورة كاملة برقم العميل الضريبي ليخصمها.'],
+  ['المادة 34','صلاحيات الفحص','دعوة الخاضع للمناقشة، وطلب البيانات خلال 20 يوماً، والزيارات الميدانية، والاطلاع على الأنظمة، وحجز نسخ السجلات، مع إخطار قبل 15 يوماً إلا عند الاشتباه الجدي بالتهرب.','فحص ميداني مفاجئ عند الاشتباه في مبيعات نقدية غير مصرّح بها.'],
+  ['المادة 38','الربط','الإقرار ربط ذاتي، وللهيئة الربط بالتعديل أو بالتقدير عند غياب الإقرار أو السجلات، مع مهلة تذكير حتى 30 يوماً، وتجوز إعادة الربط عند ظهور معلومات جديدة.','ربط تقديري من بيانات نقاط البيع.'],
+  ['المادة 41','الجزاءات الإدارية','التسجيل المتأخر 10,000، والمخالفات الإجرائية 10,000 لكل حالة، وتأخير الإقرار 500 يومياً بحد 45,000، وتأخير السداد 2% شهرياً بحد الضريبة، والبيانات الخاطئة المنقصة للضريبة 25% بحد أدنى 10,000.','تأخير 120 يوماً: 45,000 لا 60,000.'],
+  ['المواد 43–45','التهرب وعقوبته','من صوره تخفيض التوريدات بأكثر من 30%، والتأخر عمداً في التسجيل أكثر من 180 يوماً، وعدم الإقرار عمداً أكثر من سنة. والعقوبة مع ضريبة مستحقة حبس حتى 3 سنوات أو غرامة حتى 3 أمثالها أو كلتاهما، وتتضاعف عند العود خلال 5 سنوات.','فواتير مزورة لخصم مدخلات وهمية.'],
+  ['المادتان 47 و48','الدعوى والتصالح','لا تُرفع الدعوى إلا بطلب كتابي من رئيس الهيئة، ويجوز التصالح مقابل نصف الحد الأقصى للغرامة مع الضريبة والجزاءات.','تهرب بضريبة 100,000: تصالح بـ 150,000 + الضريبة والجزاءات.']]},
+ {k:'مشروع لائحة',u:'M32',t:'مشروع اللائحة التنفيذية لقانون القيمة المضافة',d:'تفصّل الهدايا والاستحقاق الخاص والفواتير والتسجيل والممثل الضريبي والمواعيد.',a:[
+  ['المادة 2','الهدايا والعينات','لا تُعد توريداً مفترضاً إذا لم تتجاوز 500 ريال لكل عميل و50,000 للجميع سنوياً، بغرض تسويقي، مع توثيق الكمية والقيمة وحفظ المستندات.','20 عميلاً × 400 ريال = 8,000: ليست توريداً مفترضاً.'],
+  ['المادتان 12 و13','حالات الاستحقاق الخاصة','المستمرة لكل دفعة، والتجربة بأسبق القبول أو انتهاء التجربة أو 12 شهراً، والإيجار التمويلي بأسبق الحيازة أو السداد أو الفاتورة، والبيع الآلي عند تفريغ الآلة، والقسيمة المحددة عند الإصدار وغير المحددة عند الاستبدال.','عقد صيانة 12,000 بدفعات شهرية: الضريبة على كل 1,000.'],
+  ['المادة 14','إصدار الفاتورة','خلال 15 يوماً من الشهر التالي لشهر الاستحقاق، وللعميل غير الخاضع في تاريخ التوريد أو استلام المقابل أيهما أسبق، والعينات المجانية تحمل عبارة «عينات مجانية».','استحقاق في مايو: الفاتورة حتى 15 يونيو.'],
+  ['المواد 15–18','أنواع الفواتير','الذاتية يصدرها العميل بشروط، والملخصة لتوريدات شهر لعميل واحد، والكاملة للعميل الخاضع برقمه، والمبسطة حتى 1,000 ريال أو لغير الخاضع، وكشف الحساب المصرفي كمستند بديل.','قرطاسية لفرد بـ 800 ريال: فاتورة مبسطة.'],
+  ['المادة 36','التسجيل الإلزامي','الطلب خلال 30 يوماً من نهاية الشهر الذي تجاوز فيه الحد، أو من بدايته إذا كان التجاوز متوقعاً، وتُعرض الشهادة في مكان بارز.','تجاوز الحد في أبريل: الطلب حتى 30 مايو.'],
+  ['المادة 39','تعليق التسجيل','لمن يقتصر على توريدات بنسبة الصفر 12 شهراً ولا يتلقى توريدات بالاحتساب العكسي، وتبت الهيئة خلال 30 يوماً، وتُعلّق الإقرارات والخصم.','مُصدّر بلا مبيعات محلية.'],
+  ['المادة 41','المجموعة الضريبية','أشخاص مرتبطون بالسيطرة يُعاملون كشخص واحد، ومعاملاتهم الداخلية خارج النطاق، وإقرار موحد لتوريداتهم الخارجية.','خدمات بين شركتين في المجموعة: لا ضريبة.'],
+  ['المادتان 51 و52','الممثل الضريبي','شروط النزاهة والتأمين والتوكيل، وبت الهيئة خلال 30 يوماً، ويبقى مسؤولاً عن فترة تمثيله، وينتهي التعيين بإخطار قبل 30 يوماً.','ممثل مسؤول عن ضريبة فترة سابقة لانتهاء تعيينه.'],
+  ['المادتان 54 و56','مواعيد الإقرار والسداد','الإقرار والسداد خلال 28 يوماً من نهاية الفترة، و45 يوماً لإقرار المجموعة الضريبية، مع وجوب تصحيح الأخطاء المكتشفة.','ربع ينتهي 30 يونيو: الموعد 28 يوليو.'],
+  ['المادة 62','حفظ السجلات','10 سنوات من نهاية السنة، وتمتد عند وجود نزاع أو فحص أو ربط لم يكتمل.','سجلات 2027 تُحفظ حتى نهاية 2037 على الأقل.']]},
+ {k:'اتفاقية',u:'M32',t:'الاتفاقية الموحدة لضريبة القيمة المضافة لدول مجلس التعاون',d:'الأساس الخليجي المشترك الذي تُصدر كل دولة تشريعها الوطني على أساسه.',a:[
+  ['النسب','5% و0%','النسبة الأساسية 5%، ونسبة الصفر لحالات محددة كالتصدير والنقل الدولي والمعادن الاستثمارية، مع إعفاءات لبعض الخدمات المالية والعقار السكني.','سعر 105 شامل: ضريبته 5.'],
+  ['التطبيق الخليجي','دول طبقت ودول لم تطبق','طبقتها السعودية والإمارات 2018، والبحرين 2019، وعُمان 2021، ولم تطبقها قطر والكويت بعد.','قطر يُتوقع أن تطبقها من 2027.'],
+  ['بين الدول الأعضاء','الاحتساب العكسي','يُطبق الاحتساب العكسي عند تلقي سلع أو خدمات من مقيم في دولة عضو أخرى، وعند تلقي خدمات من غير مقيم في دول المجلس.','خدمات من مورد سعودي لشركة مسجلة في قطر.']]},
+ {k:'قانون',u:'M4',t:'القانون رقم 22 لسنة 2024 (الفصل السابع مكرر من قانون الضريبة على الدخل)',d:'أضاف الحد الأدنى العالمي والمحلي للضرائب إلى قانون الضريبة على الدخل رقم 24 لسنة 2018، ويسري على السنوات التي تبدأ في أو بعد 1 يناير 2025.',a:[
+  ['المادة 23 مكرراً','آلية فرض الضريبة','تمكّن قطر من فرض ضريبة تكميلية عندما يكون السعر الفعلي في الولاية أقل من 15%، وتُطبق الضريبة الدنيا التكميلية المحلية أولاً، ثم قاعدة إدراج الدخل على المتبقي.','كيان قطري بسعر 9%: DMTT ترفعه إلى 15%.'],
+  ['المادة 23 مكرراً/1','قاعدة إدراج الدخل','«تطبق قاعدة إدراج الدخل على مجموعات الكيانات متعددة الجنسيات العاملة في الدولة»: يلتزم الكيان الرئيسي في قطر باحتساب الضريبة التكميلية على دخل كياناته الأجنبية منخفض الضريبة وجمعها.','تابعة في الكويت بسعر 10% بلا QDMTT مؤهلة: IIR على الأم في قطر.'],
+  ['السريان','1 يناير 2025','تسري الآليتان للسنوات المالية التي تبدأ في أو بعد 1 يناير 2025، والهيئة العامة للضرائب مسؤولة عن الامتثال والتطبيق.','سنة تبدأ 1 يوليو 2025: خاضعة.'],
+  ['العلاقة بالقانون القائم','إضافي لا بديل','يُطبق الإطار بالإضافة إلى أحكام قانون الضريبة على الدخل ولا يحل محلها، ويشمل كيانات المناطق الخاصة ضمن مجموعات النطاق.','شركة في مركز قطر للمال ضمن مجموعة في النطاق تخضع للإطار.'],
+  ['الجزاءات','عدم الامتثال','500 ريال عن كل يوم تأخير في التقديم بحد 180,000، و2% من الضريبة المستحقة عن كل شهر تأخير في السداد، و20,000 ريال لعدم التسجيل.','تأخير 100 يوم في الإقرار: 50,000 ريال.'],
+  ['الإعفاء الانتقالي','من الجزاءات','للسنوات التي تبدأ في أو قبل 31 ديسمبر 2026 دون ما ينتهي بعد 30 يونيو 2028، متى أثبتت المجموعة تدابير معقولة وأنظمة مناسبة بحسن نية.','نواقص إجرائية في السنة الأولى رغم أنظمة معقولة: يُنظر في الإعفاء.']]},
+ {k:'قرار',u:'M4',t:'قرار مجلس الوزراء رقم 2 لسنة 2026 بضوابط تطبيق الضريبة الدنيا العالمية والمحلية',d:'نُشر في 12 فبراير 2026، ويفصّل النطاق والتصنيف والحساب والملاذات والامتثال، ويُسمى مع القانون «إطار العمل للركيزة الثانية في قطر».',a:[
+  ['المادة 1','النطاق','مجموعة متعددة الجنسيات بإيرادات مجمعة 750 مليون يورو أو أكثر في سنتين على الأقل من السنوات الأربع السابقة، من بيانات الكيان الرئيسي النهائي، شاملة إيرادات الكيانات المستثناة.','820 مليوناً في ثلاث من أربع سنوات: ضمن النطاق.'],
+  ['تصنيف الكيانات','تعريفات خاصة','الرئيسي النهائي والوسيط والمملوك جزئياً، والتأسيسي والمنشأة الدائمة، والمشروع المشترك (50% فأكثر) والمملوك لأقلية (30% أو أقل)، والممرر، والمستثناة واختبارا 95% و85% للقابضة.','قابضة مملوكة 95% لصندوق تقاعد وتعمل لصالحه: تُلحق بالمستثناة.'],
+  ['الحساب','الدخل والضرائب وجوهر النشاط','الدخل يبدأ من صافي الدخل المحاسبي مع تعديلات (أرباح الأسهم المستبعدة، والنفقات غير المسموح بها، والسعر المحايد)، ثم الضرائب المشمولة المعدلة، ثم استبعاد جوهر النشاط.','ضريبة استقطاع على أرباح أسهم مستبعدة لا تُحتسب مشمولة.'],
+  ['الملاذات','الانتقالي والدائم والأولي','الملاذ الانتقالي لكل بلد على حدة باختبار نوعي وكمي، والحد الأدنى للاستبعاد الدائم، واستبعاد النشاط الدولي الأولي لخمس سنوات (6 ولايات و50 مليون يورو).','إيرادات 8 ملايين وخسارة: تستوفي اختبار الحد الأدنى.'],
+  ['المادة 8.2.2 (ب)','الخروج من الملاذ الآمن','تخطر الهيئة الكيان خلال 36 شهراً من تقديم إقرار المعلومات بالظروف المؤثرة، ويُمنح 6 أشهر للإثبات، ولا يصدر قرار السحب إلا عند إخفاقه.','الخروج إجراء إداري رسمي لا تلقائي.'],
+  ['الامتثال','الإقرارات والمواعيد','التسجيل، والإخطار، وإقرار معلومات القواعد العالمية خلال 15 شهراً (18 لسنة الانتقال)، وإقرارات DMTT وIIR في الموعد نفسه عبر الكيان المعين المحلي، وسداد المستحق.','سنة أولى تنتهي 31 ديسمبر 2025: الموعد 30 يونيو 2027.']]},
+ {k:'معايير دولية',u:'M4',t:'وثائق منظمة التعاون الاقتصادي والتنمية ومجموعة العشرين',d:'مشروع BEPS، والقواعد النموذجية العالمية لمكافحة تآكل القاعدة (GloBE)، ووثائق الركيزة الأولى.',a:[
+  ['BEPS 2015','15 محوراً','مبدأ فرض الضريبة حيث تُمارس الأنشطة وتُخلق القيمة، في 15 محوراً منها أربعة معايير دنيا: 5 (الممارسات الضارة)، و6 (إساءة الاتفاقيات)، و13 (التقرير لكل بلد)، و14 (تسوية المنازعات).','المحور 13 أساس الملاذ الآمن الانتقالي.'],
+  ['الإطار الشامل','أكثر من 145 دولة','تجمع يعمل على قدم المساواة لتطوير المعايير ومتابعتها، وقطر عضو فيه وترأس رئيس الهيئة وفدها في الاجتماع السنوي السابع عشر.','جميع دول مجلس التعاون انضمت إليه.'],
+  ['القواعد النموذجية','المادة 2.1: قاعدة إدراج الدخل','تفرض ضريبة تكميلية على الدخل منخفض الضريبة في الكيانات التابعة، ويُعترف فيها بالضريبة المحلية المؤهلة فتُستبعد من حساب IIR وUTPR في الدول الأخرى.','QDMTT فرنسية: لا IIR من قطر على QNB فرنسا.'],
+  ['الركيزة الأولى','لم تُطبق','إعادة تخصيص 25% من الأرباح فوق عتبة ربحية 10% للمجموعات فوق 20 مليار يورو لولايات الأسواق، وتستلزم اتفاقية متعددة الأطراف لم تُفتح للتوقيع.','تُعرض مفاهيمياً فقط.'],
+  ['UTPR','شبكة الأمان الأخيرة','تُفعَّل إذا لم تغطِّ DMTT ولا IIR الضريبة التكميلية، فتوزعها على ولايات أخرى بصيغة الرواتب والأصول الملموسة، وطبقها الاتحاد الأوروبي والمملكة المتحدة واليابان.','قطر لم تطبقها حتى إعداد المادة.']]},
+ {k:'قاعدة حساب',u:'M4',t:'معادلات الركيزة الثانية',d:'تُطبق بالتسلسل، وكل معادلة مدخل للتي تليها.',a:[
+  ['المعادلة 1','السعر الفعلي','السعر الفعلي = الضرائب المشمولة المعدلة ÷ صافي الدخل وفق القواعد العالمية، مجمعاً على مستوى الولاية لا لكل كيان.','3,000,000 ÷ 30,000,000 = 10%.'],
+  ['المعادلة 2','نسبة الضريبة التكميلية','النسبة = 15% − السعر الفعلي، ولا ضريبة إذا لم يقل السعر عن 15%.','15% − 10% = 5%.'],
+  ['المعادلة 3','استبعاد جوهر النشاط','SBIE = (نسبة الرواتب × الرواتب المؤهلة) + (نسبة الأصول × صافي القيمة الدفترية للأصول الملموسة المؤهلة).','40 مليوناً × 9.6% + 120 مليوناً × 7.6% = 12.96 مليون.'],
+  ['المعادلة 4','الربح الفائض','الربح الفائض = صافي الدخل − استبعاد جوهر النشاط.','60 مليوناً − 12.96 مليون = 47.04 مليون.'],
+  ['المعادلة 5','الضريبة التكميلية','الضريبة = الربح الفائض × نسبة الضريبة التكميلية، وفي DMTT على 100% من الربح، وفي IIR بحصة الكيان الرئيسي.','47.04 مليون × 6% = 2,822,400 ريال.'],
+  ['جدول النسب','من 2024 إلى 2033','الرواتب: 9.8% (2024) و9.6% (2025) و9.4% (2026) و9.2% (2027) و9.0% (2028) ثم تنخفض إلى 5% في 2033. والأصول: 7.8% و7.6% و7.4% و7.2% و7.0% ثم إلى 5% في 2033.','رواتب 50 مليوناً: 4.8 مليون في 2025 و2.5 مليون من 2033.']]}
+];
+
+function renderLaws(){
+ var box=$('laws'); box.innerHTML='';
+ LAWS.forEach(function(law,li){
+  var el=document.createElement('article'); el.className='law';
+  var pid='lawp'+li;
+  el.innerHTML='<div class="lawh"><span class="art">'+esc(law.k)+'</span><h3>'+esc(law.t)+'</h3><span class="tt src">'+UNITL[law.u]+'</span></div>'+
+   '<p class="lawd">'+esc(law.d)+'</p>'+
+   '<div class="chips" role="group" aria-label="'+esc(law.t)+'">'+law.a.map(function(a,i){return '<button type="button" class="chip" aria-expanded="false" aria-controls="'+pid+'" data-i="'+i+'"><b>'+esc(a[0])+'</b><span>'+esc(a[1])+'</span></button>';}).join('')+'</div>'+
+   '<div class="artpanel" id="'+pid+'" hidden></div>';
+  var panel=el.querySelector('.artpanel'), chips=el.querySelectorAll('.chip');
+  [].forEach.call(chips,function(c){c.addEventListener('click',function(){
+   var open=c.getAttribute('aria-expanded')==='true';
+   [].forEach.call(chips,function(x){x.setAttribute('aria-expanded','false');});
+   if(open){panel.hidden=true;return;}
+   var a=law.a[+c.getAttribute('data-i')];
+   c.setAttribute('aria-expanded','true');
+   panel.innerHTML='<h4>'+esc(a[0])+': '+esc(a[1])+'</h4><p>'+esc(a[2])+'</p><p class="eg">'+esc(a[3])+'</p>';
+   panel.hidden=false;
+   try{panel.scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}
+  });});
+  box.appendChild(el);
+ });
+}
+
+/* ================= state ================= */
+var KEY='tax-quiz-32-4-v1';
+var store={done:{},seen:{},last:{}};
+try{var raw=localStorage.getItem(KEY); if(raw){var p=JSON.parse(raw); if(p&&typeof p==='object'){store.done=p.done||{};store.seen=p.seen||{};store.last=p.last||{};}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
+var cur=null, from='home';
+var $=function(id){return document.getElementById(id);};
+var L=['أ','ب','ج','د'];
+function show(id){['home','guide','quiz','result'].forEach(function(s){$(s).hidden=(s!==id);}); window.scrollTo(0,0);}
+function unlocked(n){return true;}
+
+function make(item){
+ if(!item.gen) return {id:item.id,t:item.t,s:item.s,q:item.q,o:item.o.slice(),a:0,ex:item.ex,ref:item.ref};
+ for(var k=0;k<40;k++){
+  var g=item.gen(); if(!g) continue;
+  var ok=g.o.length===4&&g.o.every(function(v,i,a){return a.indexOf(v)===i;});
+  if(ok) return {id:item.id,t:item.t,s:item.s,q:g.q,d:g.d,q2:g.q2,o:g.o,a:0,ex:g.ex,ref:item.ref};
+ }
+ return null;
+}
+function draw(n){
+ var lv=LEVELS[n-1], seen=store.seen[n]||{}, last=store.last[n]||[], chosen=[];
+ Object.keys(lv.quota).forEach(function(t){
+  var pool=lv.bank.filter(function(b){return b.t===t;}).map(function(b){return {b:b,k:(last.indexOf(b.id)>-1?1000:0)+(seen[b.id]||0)*10+Math.random()*9};});
+  pool.sort(function(x,y){return x.k-y.k;});
+  var need=lv.quota[t],i=0;
+  while(need>0&&i<pool.length){var m=make(pool[i].b); if(m){chosen.push(m);need--;} i++;}
+ });
+ var ord=shuffle(chosen.length), qs=ord.map(function(i){return chosen[i];});
+ store.seen[n]=seen; qs.forEach(function(q){seen[q.id]=(seen[q.id]||0)+1;});
+ store.last[n]=qs.map(function(q){return q.id;}); save();
+ return qs;
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+ var box=$('levels'); box.innerHTML='';
+ LEVELS.forEach(function(lv){
+  var open=unlocked(lv.n), d=store.done[lv.n];
+  var el=document.createElement('div'); el.className='lv'+(open?'':' locked');
+  var st=d?'<span class="st done num">'+d.score+'/15</span>':(open?'':'<span class="st lock">مقفل</span>');
+  var btn=open?'<button class="btn'+(d?'':' primary')+'" type="button">'+(d?'إعادة':'ابدأ')+'</button>':'';
+  el.innerHTML='<span class="n">'+lv.n+'</span><div class="info"><h2>'+lv.name+'<small>'+lv.tag+'</small></h2><p>'+lv.desc+'</p></div><div class="act">'+st+btn+'</div>';
+  if(open) el.querySelector('button').addEventListener('click',function(){start(lv.n);});
+  box.appendChild(el);
+ });
+}
+
+/* ---------- guide ---------- */
+var gUnit='all';
+function renderGuide(){
+ $('focus').innerHTML=FOCUS.map(function(f){var body=Array.isArray(f[1])?'<div class="nums">'+f[1].map(function(n){return '<div><b>'+esc(n[0])+'</b><span>'+esc(n[1])+'</span></div>';}).join('')+'</div>':'<p class="rule">'+esc(f[1])+'</p>';return '<li><h3>'+esc(f[0])+'</h3>'+body+'<p class="eg">'+esc(f[2])+'</p></li>';}).join('');
+ renderTerms();
+ renderLaws();
+}
+function norm(s){return s.replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase().trim();}
+function renderTerms(){
+ var v=norm($('g-q').value||''), n=0;
+ var html=TERMS.filter(function(t){return (gUnit==='all'||t[1]===gUnit)&&(!v||norm(t[0]+' '+t[2]).indexOf(v)>-1);}).map(function(t){n++;return '<article class="term"><div class="top"><h3>'+esc(t[0])+'</h3><span class="tt src">'+SRC[t[1]]+'</span></div><p>'+esc(t[2])+'</p><p class="eg">'+esc(t[3])+'</p></article>';}).join('');
+ $('terms').innerHTML=html; $('g-empty').hidden=n>0;
+}
+function openGuide(src){from=src; show('guide');}
+$('open-guide').addEventListener('click',function(){openGuide('home');});
+$('g-back').addEventListener('click',function(){if(from==='result')show('result');else{renderHome();show('home');}});
+function tab(name){['focus','terms','laws'].forEach(function(n){$('tab-'+n).setAttribute('aria-pressed',String(n===name));$('pane-'+n).hidden=(n!==name);});}
+$('tab-focus').addEventListener('click',function(){tab('focus');});
+$('tab-terms').addEventListener('click',function(){tab('terms');});
+$('tab-laws').addEventListener('click',function(){tab('laws');});
+$('g-q').addEventListener('input',renderTerms);
+[].forEach.call(document.querySelectorAll('[data-u]'),function(b){b.addEventListener('click',function(){gUnit=b.getAttribute('data-u');[].forEach.call(document.querySelectorAll('[data-u]'),function(x){x.setAttribute('aria-pressed',String(x===b));});renderTerms();});});
+
+/* ---------- quiz ---------- */
+function stemHTML(q){var s=esc(q.q); if(q.d){s+='<table class="data">'+q.d.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>';}).join('')+'</table><div style="margin-top:8px">'+esc(q.q2)+'</div>';} return s;}
+function start(n){
+ var lv=LEVELS[n-1], qs=draw(n);
+ cur={n:n,qs:qs,order:qs.map(function(q){return shuffle(q.o.length);}),ans:qs.map(function(){return null;}),i:0};
+ $('q-title').innerHTML=lv.name+'<small>'+lv.tag+'</small>';
+ var sh=$('q-sheet'); sh.innerHTML='';
+ qs.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.textContent=i+1;b.setAttribute('aria-label','السؤال '+(i+1));b.addEventListener('click',function(){cur.i=i;renderQ();});sh.appendChild(b);});
+ show('quiz'); renderQ();
+}
+function answered(){return cur.ans.filter(function(x){return x!==null;}).length;}
+function renderQ(){
+ var q=cur.qs[cur.i], ord=cur.order[cur.i], N=cur.qs.length;
+ $('q-meta').innerHTML='<span class="qn">السؤال '+(cur.i+1)+' من '+N+'</span><span class="tt '+q.t+'">'+TYPE[q.t]+'</span>';
+ $('q-stem').innerHTML=stemHTML(q);
+ var box=$('q-opts'); box.innerHTML='';
+ ord.forEach(function(oi,pos){
+  var b=document.createElement('button'); b.type='button'; b.className='opt'; b.setAttribute('role','radio');
+  b.setAttribute('aria-checked',String(cur.ans[cur.i]===oi));
+  b.innerHTML='<span class="l">'+L[pos]+'</span><span>'+esc(q.o[oi])+'</span>';
+  b.addEventListener('click',function(){cur.ans[cur.i]=oi; renderQ();});
+  box.appendChild(b);
+ });
+ [].forEach.call($('q-sheet').children,function(b,i){b.classList.toggle('ans',cur.ans[i]!==null);b.classList.toggle('cur',i===cur.i);});
+ var a=answered();
+ $('q-bar').style.width=(a/N*100)+'%';
+ $('q-prev').disabled=cur.i===0;
+ $('q-next').disabled=cur.i===N-1;
+ $('q-finish').disabled=a<N;
+ $('q-hint').textContent=a+' / '+N;
+}
+$('q-prev').addEventListener('click',function(){if(cur.i>0){cur.i--;renderQ();}});
+$('q-next').addEventListener('click',function(){if(cur.i<cur.qs.length-1){cur.i++;renderQ();}});
+$('q-home').addEventListener('click',function(){renderHome();show('home');});
+$('q-finish').addEventListener('click',function(){if(answered()===cur.qs.length) finish();});
+
+/* ---------- result ---------- */
+function finish(){
+ var lv=LEVELS[cur.n-1], N=cur.qs.length, score=0, by={calc:[0,0],concept:[0,0],class:[0,0]};
+ cur.qs.forEach(function(q,i){var ok=cur.ans[i]===q.a; if(ok)score++; by[q.t][1]++; if(ok)by[q.t][0]++;});
+ store.done[cur.n]={score:score}; save();
+ var pct=Math.round(score/N*100), pass=pct>=70;
+ $('r-score').innerHTML='<div class="ring" style="--p:'+pct+'"><div><b class="num">'+score+'/'+N+'</b><small class="num">'+pct+'%</small></div></div>'+
+  '<h2>'+lv.name+'</h2>'+
+  '<span class="verdict '+(pass?'pass':'fail')+'">'+(pass?'ناجح':'غير ناجح (أقل من 70%)')+'</span>'+
+  '<div class="bytype">'+Object.keys(by).filter(function(k){return by[k][1];}).map(function(k){return '<span>'+TYPE[k]+': <b class="num">'+by[k][0]+'/'+by[k][1]+'</b></span>';}).join('')+'</div>';
+ var act=$('r-actions'); act.innerHTML='';
+ function addBtn(txt,cls,fn){var b=document.createElement('button');b.type='button';b.className='btn'+(cls?' '+cls:'');b.textContent=txt;b.addEventListener('click',fn);act.appendChild(b);}
+ if(cur.n<3) addBtn('المستوى التالي','primary',function(){start(cur.n+1);});
+ addBtn('إعادة','',function(){start(cur.n);});
+ addBtn('الدليل','',function(){openGuide('result');});
+ addBtn('الرئيسية','',function(){renderHome();show('home');});
+ var fin=$('r-final');
+ if(cur.n===3&&store.done[1]&&store.done[2]){
+  var tot=0, rows=LEVELS.map(function(l){var s=store.done[l.n].score;tot+=s;return '<tr><td>'+l.name+'</td><td>'+l.tag+'</td><td class="num">'+s+'/15</td><td class="num">'+Math.round(s/15*100)+'%</td></tr>';}).join('');
+  fin.innerHTML='<h3>المجموع</h3><table><thead><tr><th>المستوى</th><th>الصعوبة</th><th>آخر درجة</th><th>النسبة</th></tr></thead><tbody>'+rows+'<tr><td><b>المجموع</b></td><td></td><td class="num"><b>'+tot+'/45</b></td><td class="num"><b>'+Math.round(tot/45*100)+'%</b></td></tr></tbody></table>';
+  fin.hidden=false;
+ } else fin.hidden=true;
+ var list=$('r-list'); list.innerHTML='';
+ cur.qs.forEach(function(q,i){
+  var ok=cur.ans[i]===q.a, ord=cur.order[i], lt=function(oi){return L[ord.indexOf(oi)];};
+  var it=document.createElement('article'); it.className='ri'+(ok?'':' wrong'); it.setAttribute('data-ok',ok?'1':'0');
+  it.innerHTML='<div class="meta"><span class="qn">السؤال '+(i+1)+'</span><span class="mark '+(ok?'y':'n')+'">'+(ok?'إجابة صحيحة':'إجابة خاطئة')+'</span><span class="tt '+q.t+'">'+TYPE[q.t]+'</span><span class="tt src">'+SRC[q.s]+'</span></div>'+
+   '<div class="stem">'+stemHTML(q)+'</div>'+
+   '<div class="ans">'+(ok?'':'<div class="yours bad"><b>إجابتك ('+lt(cur.ans[i])+')</b><span>'+esc(q.o[cur.ans[i]])+'</span></div>')+
+   '<div class="right"><b>الإجابة الصحيحة ('+lt(q.a)+')</b><span>'+esc(q.o[q.a])+'</span></div></div>'+
+   '<div class="ex"><b class="h">الشرح: </b>'+q.ex+'</div><div class="ref">'+esc(q.ref)+'</div>';
+  list.appendChild(it);
+ });
+ $('r-wrong').checked=false; applyFilter();
+ show('result');
+}
+function applyFilter(){var only=$('r-wrong').checked;[].forEach.call($('r-list').children,function(c){c.hidden=only&&c.getAttribute('data-ok')==='1';});}
+$('r-wrong').addEventListener('change',applyFilter);
+
+$('reset').addEventListener('click',function(){store={done:{},seen:{},last:{}};save();renderHome();});
+renderGuide(); renderHome(); show('home');
+window.__QUIZ__={LEVELS:LEVELS,make:make,draw:draw,store:store};
+})();
+</script>
+</body>
+</html>
